@@ -11,6 +11,16 @@
     header { padding:30px clamp(18px,5vw,64px) 24px; background:#fff; border-bottom:1px solid var(--line); }
     h1 { margin:0 0 10px; font-size:clamp(24px,3vw,36px); line-height:1.18; }
     p { margin:0; color:var(--muted); line-height:1.7; }
+    .page-guide { display:grid; grid-template-columns:minmax(0,.9fr) minmax(0,1.35fr); gap:14px; max-width:1450px; margin:22px 0 14px; }
+    .guide-block { min-width:0; padding:17px 19px; border:1px solid var(--line); border-radius:8px; background:#f8fafb; }
+    .part-tag { display:inline-flex; align-items:center; min-height:24px; padding:2px 9px; border-radius:999px; background:#e9eef5; color:#334155; font-size:12px; font-weight:700; letter-spacing:0; }
+    .guide-block h2 { margin:10px 0 8px; padding:0; border:0; font-size:17px; line-height:1.4; }
+    .guide-block p { margin-top:8px; font-size:14px; line-height:1.75; }
+    .listen-note { max-width:1450px; margin:0 0 13px; padding:13px 16px; border-left:3px solid #175cd3; background:#f8fafb; font-size:14px; line-height:1.75; }
+    .overview-note { max-width:1450px; margin:0 0 18px; font-size:13px; }
+    .part-heading { display:flex; align-items:flex-start; gap:12px; max-width:1450px; margin:22px 0 10px; }
+    .part-heading h2 { margin:0; padding:0; border:0; font-size:16px; line-height:1.55; }
+    .part-heading p { margin-top:5px; font-size:13px; }
     .prompts { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; max-width:1450px; margin-top:18px; }
     .prompt { padding:13px 15px; border:1px solid var(--line); border-radius:6px; background:#f8fafb; }
     .prompt strong { display:block; margin-bottom:5px; font-size:13px; color:var(--ink); }
@@ -40,13 +50,31 @@
     .section-note { padding:14px 16px 0; font-size:13px; }
     .tier-title { margin-top:30px; }
     audio { display:block; width:100%; height:38px; }
-    @media(max-width:800px){ .prompts,.tier-prompts{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.mode{border-right:0;border-bottom:1px solid var(--line)}.mode:last-child{border-bottom:0} }
+    @media(max-width:800px){ .page-guide,.prompts,.tier-prompts{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.mode{border-right:0;border-bottom:1px solid var(--line)}.mode:last-child{border-bottom:0} }
   </style>
 </head>
 <body>
   <header>
     <h1>A–F 音色｜语义表达三档</h1>
-    <p>全部音色均按 F → E → D → C → B → A 倒序排列。下半部分“语义表达三档”都按意群和信息层级处理，每条音频包含 6 个句尾吸气和 3 个较长逗号后的吸气，共 9 个吸气点。较短的逗号分句只保留原有停顿，不再插入吸气；数字里的逗号也不会插入呼吸。句尾先保留辅音释放，再按短、中、长语句明显调整吸气长度，吸完直接接下一段，不截断词尾，也不改变已生成的重音和语调。</p>
+    <div class="page-guide">
+      <article class="guide-block">
+        <span class="part-tag">第一部分</span>
+        <h2>无提示词、中文提示词与英文提示词</h2>
+        <p>沿用阿里老师的方法，分别使用无提示词、阿里老师的中文提示词和英文提示词，为 6 个音色生成对应音频。</p>
+      </article>
+      <article class="guide-block">
+        <span class="part-tag">第二部分</span>
+        <h2>语义表达三档｜按词意与句意重新生成</h2>
+        <p>“语义表达三档｜按词意与句意重新生成”是我对提示词做了优化，将音色表现力分为“克制专业”“表达增强”“高能现场”三个版本。经测试，英文提示词效果更好，因此这部分 6 个音色的对应音频均使用我编写的英文提示词生成。</p>
+        <p>此外，第二部分还加入了喘气声。这一问题在阿里老师提供的模型反馈中尚未得到解决，因此这部分声音是我自行训练模型后生成的。从目前效果看，喘气声的训练应该已经达到了模型边界。</p>
+      </article>
+    </div>
+    <p class="listen-note">在审听顺序上，建议从 F 版开始，按 F 到 A 倒序试听。F 版是在融合经典女主持与体育播报音色后，经过修改迭代形成的版本；E 版由我此前自主搜集的同部门女主持老师音色，与电视节目女主持音色融合而成。D、C、B、A 四版则是通过提示词让模型生成的音色，自然度和表现力相对不如前两个版本。</p>
+    <p class="overview-note">全部音色均按 F → E → D → C → B → A 倒序排列。下半部分“语义表达三档”都按意群和信息层级处理，每条音频包含 6 个句尾吸气和 3 个较长逗号后的吸气，共 9 个吸气点。较短的逗号分句只保留原有停顿，不再插入吸气；数字里的逗号也不会插入呼吸。句尾先保留辅音释放，再按短、中、长语句明显调整吸气长度，吸完直接接下一段，不截断词尾，也不改变已生成的重音和语调。</p>
+    <div class="part-heading">
+      <span class="part-tag">第一部分</span>
+      <div><h2>无提示词、中文提示词与英文提示词</h2><p>以下为这一部分使用的中文和英文提示词；无提示词版本不使用任何 instruction。</p></div>
+    </div>
     <div class="prompts">
       <div class="prompt"><strong>中文 instruction</strong><p>请用英语播报，像一位专业的体育新闻主播：语速适中、沉稳自信；句子之间自然停顿换气，带有真人说话的呼吸感；整体抑扬顿挫、语调有起伏——比分、数字、关键球员名字和比赛结果适当重读，铺垫和过渡信息轻读带过；段落收尾的句子略微放缓，沉稳收束。</p></div>
       <div class="prompt"><strong>English instruction</strong><p>Speak in English like a professional sports news anchor: steady, confident pacing; breathe naturally and pause briefly between sentences; use clear rise and fall in intonation — stress scores, numbers, key player names and results, keep transitional and background details light, and ease into a calm finish.</p></div>
@@ -82,7 +110,7 @@
     const app=document.querySelector("#app");
     for(const [code,voice] of voices){
       const section=document.createElement("section");
-      section.innerHTML=`<h2>${voice}</h2><div class="script">${script.map(line=>`<p>${line}</p>`).join("")}</div><div class="grid"></div>`;
+      section.innerHTML=`<h2>第一部分｜${voice}｜无提示词与提示词对照</h2><div class="script">${script.map(line=>`<p>${line}</p>`).join("")}</div><div class="grid"></div>`;
       const grid=section.querySelector(".grid");
       for(const [mode,cls] of modes){
         const item=document.createElement("div");
@@ -95,7 +123,7 @@
 
     const tierIntro=document.createElement("section");
     tierIntro.className="tier-title";
-    tierIntro.innerHTML=`<h2>语义表达三档｜按词意与句意重新生成</h2>
+    tierIntro.innerHTML=`<h2>第二部分｜语义表达三档｜按词意与句意重新生成</h2>
       <p class="section-note">三档都按意群重读，并选择性加入自然吸气。6 个完整句尾都会呼吸；逗号则只有较长分句才呼吸，短于或等于 12 个词的逗号分句只保留原有停顿，因此 medals, 和 Elsewhere in the pool, 不再插入吸气。句尾先保留 160 ms 辅音释放，再播放真实吸气，之后直接接下一段；不在单词、姓名或数字中间切气。短句使用约 0.18 s 吸气并获得 80 ms 留白；中等长度使用约 0.32 s 吸气、160 ms 留白；长句使用约 0.54 s 吸气、260 ms 留白。三种吸气保持同一响度。“高能现场”已直接整合受控增强：每个音高帧相对原声最多提升约 2.3 个半音，重点词目标最多约 2.2 个半音，并对超高音区做平滑压缩与轨迹平滑，避免尖叫、怪叫和粗糙边缘；不使用重点词音量增益，不改变整段语速，随后继续做句间响度锁定、轻度压缩、统一母带和自然呼吸。</p>
       <div class="tier-prompts">${tiers.map(([key,label,cls,cn,en])=>`<article class="tier-prompt"><h3>${label}</h3><div class="meta">${key} · rate ${key==='controlled'?'0.96':key==='expressive'?'1.03':'1.05'}</div><strong>中文提示词</strong><p>${cn}</p><strong>English prompt · 实际送模</strong><p>${en}</p></article>`).join("")}</div>`;
     app.appendChild(tierIntro);
@@ -103,7 +131,7 @@
     const tierDir = "tier";
     for(const [code,voice] of voices){
       const section=document.createElement("section");
-      section.innerHTML=`<h2>${voice}｜语义表达三档</h2><div class="script">${script.map(line=>`<p>${line}</p>`).join("")}</div><div class="grid"></div>`;
+      section.innerHTML=`<h2>第二部分｜${voice}｜语义表达三档</h2><div class="script">${script.map(line=>`<p>${line}</p>`).join("")}</div><div class="grid"></div>`;
       const grid=section.querySelector(".grid");
       for(const [key,label,cls] of tiers){
         const item=document.createElement("div");
