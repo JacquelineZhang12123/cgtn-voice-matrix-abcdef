@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>A–F 音色｜选择性语义气口 + 语义表达三档</title>
+  <title>A–F 音色｜语义表达三档 + 高能夸张增强</title>
   <style>
     :root { color-scheme: light; --ink:#17202a; --muted:#65717e; --line:#d9e0e6; --page:#f4f6f8; --red:#b42318; --blue:#175cd3; --green:#067647; }
     * { box-sizing: border-box; }
@@ -28,6 +28,7 @@
     .script p { margin:0 0 8px; }
     .script p:last-child { margin-bottom:0; }
     .grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); }
+    .grid.four { grid-template-columns:repeat(4,minmax(0,1fr)); }
     .mode { min-width:0; padding:13px 14px 16px; border-right:1px solid var(--line); }
     .mode:last-child { border-right:0; }
     .name { display:flex; align-items:center; gap:7px; margin-bottom:9px; font-size:13px; font-weight:700; }
@@ -40,12 +41,13 @@
     .section-note { padding:14px 16px 0; font-size:13px; }
     .tier-title { margin-top:30px; }
     audio { display:block; width:100%; height:38px; }
-    @media(max-width:800px){ .prompts,.tier-prompts{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.mode{border-right:0;border-bottom:1px solid var(--line)}.mode:last-child{border-bottom:0} }
+    @media(max-width:1100px){ .grid.four{grid-template-columns:repeat(2,minmax(0,1fr))} }
+    @media(max-width:800px){ .prompts,.tier-prompts{grid-template-columns:1fr}.grid,.grid.four{grid-template-columns:1fr}.mode{border-right:0;border-bottom:1px solid var(--line)}.mode:last-child{border-bottom:0} }
   </style>
 </head>
 <body>
   <header>
-    <h1>A–F 音色｜选择性语义气口 + 语义表达三档</h1>
+    <h1>A–F 音色｜语义表达三档 + 高能夸张增强</h1>
     <p>全部音色均按 F → E → D → C → B → A 倒序排列。下半部分“语义表达三档”都按意群和信息层级处理，每条音频包含 6 个句尾吸气和 3 个较长逗号后的吸气，共 9 个吸气点。较短的逗号分句只保留原有停顿，不再插入吸气；数字里的逗号也不会插入呼吸。句尾先保留辅音释放，再按短、中、长语句明显调整吸气长度，吸完直接接下一段，不截断词尾，也不改变已生成的重音和语调。</p>
     <div class="prompts">
       <div class="prompt"><strong>中文 instruction</strong><p>请用英语播报，像一位专业的体育新闻主播：语速适中、沉稳自信；句子之间自然停顿换气，带有真人说话的呼吸感；整体抑扬顿挫、语调有起伏——比分、数字、关键球员名字和比赛结果适当重读，铺垫和过渡信息轻读带过；段落收尾的句子略微放缓，沉稳收束。</p></div>
@@ -96,14 +98,15 @@
     const tierIntro=document.createElement("section");
     tierIntro.className="tier-title";
     tierIntro.innerHTML=`<h2>语义表达三档｜按词意与句意重新生成</h2>
-      <p class="section-note">三档都按意群重读，并选择性加入自然吸气。6 个完整句尾都会呼吸；逗号则只有较长分句才呼吸，短于或等于 12 个词的逗号分句只保留原有停顿，因此 medals, 和 Elsewhere in the pool, 不再插入吸气。句尾先保留 160 ms 辅音释放，再播放真实吸气，之后直接接下一段；不在单词、姓名或数字中间切气。短句使用约 0.18 s 吸气并获得 80 ms 留白；中等长度使用约 0.32 s 吸气、160 ms 留白；长句使用约 0.54 s 吸气、260 ms 留白。三种吸气保持同一响度。高能现场版为整段连续生成，重点词通过音高焦点、重读音节和局部语速突出，不使用重点词音量增益；各句先做响度匹配，再做轻度压缩与统一母带，不对音频做时间拉伸、切片或帧重排，因此不会改变共振峰或制造双声。整体参数为 0.96 / 1.03 / 1.05。</p>
+      <p class="section-note">三档都按意群重读，并选择性加入自然吸气。6 个完整句尾都会呼吸；逗号则只有较长分句才呼吸，短于或等于 12 个词的逗号分句只保留原有停顿，因此 medals, 和 Elsewhere in the pool, 不再插入吸气。句尾先保留 160 ms 辅音释放，再播放真实吸气，之后直接接下一段；不在单词、姓名或数字中间切气。短句使用约 0.18 s 吸气并获得 80 ms 留白；中等长度使用约 0.32 s 吸气、160 ms 留白；长句使用约 0.54 s 吸气、260 ms 留白。三种吸气保持同一响度。新增的“高能现场·夸张增强”保留原声的频谱包络与音色，只扩大重点词与次要信息的音高落差，不使用重点词音量增益，不改变整段语速；随后继续做句间响度锁定、轻度压缩、统一母带和自然呼吸，因此不会通过提高音量、叠音或拆帧制造刺激感。整体参数为 0.96 / 1.03 / 1.05。</p>
       <div class="tier-prompts">${tiers.map(([key,label,cls,cn,en])=>`<article class="tier-prompt"><h3>${label}</h3><div class="meta">${key} · rate ${key==='controlled'?'0.96':key==='expressive'?'1.03':'1.05'}</div><strong>中文提示词</strong><p>${cn}</p><strong>English prompt · 实际送模</strong><p>${en}</p></article>`).join("")}</div>`;
     app.appendChild(tierIntro);
 
     const tierDir = "tier";
+    const enhancedDir = "tier2";
     for(const [code,voice] of voices){
       const section=document.createElement("section");
-      section.innerHTML=`<h2>${voice}｜语义表达三档</h2><div class="script">${script.map(line=>`<p>${line}</p>`).join("")}</div><div class="grid"></div>`;
+      section.innerHTML=`<h2>${voice}｜语义表达三档 + 高能夸张增强</h2><div class="script">${script.map(line=>`<p>${line}</p>`).join("")}</div><div class="grid four"></div>`;
       const grid=section.querySelector(".grid");
       for(const [key,label,cls] of tiers){
         const item=document.createElement("div");
@@ -111,6 +114,10 @@
         item.innerHTML=`<div class="name">${label}</div><audio controls preload="metadata" src="${tierDir}/${code}_${label}.mp3?v=20261211-0500"></audio>`;
         grid.appendChild(item);
       }
+      const enhanced=document.createElement("div");
+      enhanced.className="mode l3";
+      enhanced.innerHTML=`<div class="name">高能现场·夸张增强</div><audio controls preload="metadata" src="${enhancedDir}/${code}_高能现场_夸张增强.mp3?v=20261211-0615"></audio>`;
+      grid.appendChild(enhanced);
       app.appendChild(section);
     }
   </script>
