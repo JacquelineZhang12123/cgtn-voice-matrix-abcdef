@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>A–F 音色｜选择性语义气口 + 语义表达三档</title>
+  <style>
+    :root { color-scheme: light; --ink:#17202a; --muted:#65717e; --line:#d9e0e6; --page:#f4f6f8; --red:#b42318; --blue:#175cd3; --green:#067647; }
+    * { box-sizing: border-box; }
+    body { margin:0; background:var(--page); color:var(--ink); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif; }
+    header { padding:30px clamp(18px,5vw,64px) 24px; background:#fff; border-bottom:1px solid var(--line); }
+    h1 { margin:0 0 10px; font-size:clamp(24px,3vw,36px); line-height:1.18; }
+    p { margin:0; color:var(--muted); line-height:1.7; }
+    .prompts { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; max-width:1450px; margin-top:18px; }
+    .prompt { padding:13px 15px; border:1px solid var(--line); border-radius:6px; background:#f8fafb; }
+    .prompt strong { display:block; margin-bottom:5px; font-size:13px; color:var(--ink); }
+    .prompt p { font-size:13px; line-height:1.58; }
+    .tier-prompts { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; padding:16px; }
+    .tier-prompt { min-width:0; padding:15px; border:1px solid var(--line); border-radius:6px; background:#f8fafb; }
+    .tier-prompt h3 { margin:0 0 7px; font-size:15px; }
+    .tier-prompt .meta { margin-bottom:10px; font-size:12px; color:var(--muted); }
+    .tier-prompt strong { display:block; margin:10px 0 4px; font-size:12px; }
+    .tier-prompt p { font-size:13px; line-height:1.58; }
+    main { padding:24px clamp(14px,3vw,44px) 52px; }
+    section { max-width:1450px; margin:0 auto 16px; background:#fff; border:1px solid var(--line); border-radius:8px; overflow:hidden; }
+    h2 { margin:0; padding:13px 16px; font-size:16px; border-bottom:1px solid var(--line); }
+    .script { padding:13px 16px; background:#fbfcfd; border-bottom:1px solid var(--line); color:#3b4652; font-size:13px; line-height:1.62; }
+    .script p { margin:0 0 8px; }
+    .script p:last-child { margin-bottom:0; }
+    .grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); }
+    .mode { min-width:0; padding:13px 14px 16px; border-right:1px solid var(--line); }
+    .mode:last-child { border-right:0; }
+    .name { display:flex; align-items:center; gap:7px; margin-bottom:9px; font-size:13px; font-weight:700; }
+    .name::before { content:""; width:7px; height:7px; border-radius:50%; background:var(--red); }
+    .cn .name::before { background:var(--blue); }
+    .en .name::before { background:var(--green); }
+    .l1 .name::before { background:#175cd3; }
+    .l2 .name::before { background:#b54708; }
+    .l3 .name::before { background:#b42318; }
+    .section-note { padding:14px 16px 0; font-size:13px; }
+    .tier-title { margin-top:30px; }
+    audio { display:block; width:100%; height:38px; }
+    @media(max-width:800px){ .prompts,.tier-prompts{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.mode{border-right:0;border-bottom:1px solid var(--line)}.mode:last-child{border-bottom:0} }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>A–F 音色｜选择性语义气口 + 语义表达三档</h1>
+    <p>全部音色均按 F → E → D → C → B → A 倒序排列。下半部分“语义表达三档”都按意群和信息层级处理，每条音频包含 6 个句尾吸气和 3 个较长逗号后的吸气，共 9 个吸气点。较短的逗号分句只保留原有停顿，不再插入吸气；数字里的逗号也不会插入呼吸。句尾先保留辅音释放，再按短、中、长语句明显调整吸气长度，吸完直接接下一段，不截断词尾，也不改变已生成的重音和语调。</p>
+    <div class="prompts">
+      <div class="prompt"><strong>中文 instruction</strong><p>请用英语播报，像一位专业的体育新闻主播：语速适中、沉稳自信；句子之间自然停顿换气，带有真人说话的呼吸感；整体抑扬顿挫、语调有起伏——比分、数字、关键球员名字和比赛结果适当重读，铺垫和过渡信息轻读带过；段落收尾的句子略微放缓，沉稳收束。</p></div>
+      <div class="prompt"><strong>English instruction</strong><p>Speak in English like a professional sports news anchor: steady, confident pacing; breathe naturally and pause briefly between sentences; use clear rise and fall in intonation — stress scores, numbers, key player names and results, keep transitional and background details light, and ease into a calm finish.</p></div>
+    </div>
+  </header>
+  <main id="app"></main>
+  <script>
+    const voices = [
+      ["F","融合女声 F｜Tina+ESPN 体育现场版"],["E","融合女声 E"],["D","温柔亲切女声 D"],
+      ["C","明亮干练女声 C"],["B","低沉微沙女声 B"],["A","暖厚从容女声 A"]
+    ];
+    const modes = [["无instruction","none"],["中文instruction","cn"],["英文instruction","en"]];
+    const tiers = [
+      ["controlled","克制专业","l1",
+       "请像资深体育主播那样克制、可信地播报，但不要把句子读成平均的一串词。先划分意群和信息层级：“Six world records、three gold medals、the first woman、silver、bronze”以及 Kate Douglass、Leon Marchand、Lani Pallister、Yu Yiting、Li Bingjie 等姓名和关键数字是主信息，要在词组内部重读、放慢并做清楚的音高落点；地点、日期、赛事名称和普通过渡属于次信息，轻快带过。主信息前只做很短的语义停顿，不在冠词、介词或形容词与名词之间切断。句内节奏有快有慢，音高变化适中，避免每个词同样用力，避免念稿感，句尾自然降调。",
+       "Read like a restrained, credible senior sports anchor, but do not deliver the script as an even string of equal words. First group each sentence into meaningful phrases and rank the information. Treat six world records, three gold medals, the first woman, silver, bronze, the athlete names Kate Douglass, Leon Marchand, Lani Pallister, Yu Yiting and Li Bingjie, and the key times as primary information: slow down inside those phrases, stress the operative words, and give them a clear pitch landing. Keep locations, dates, the championship name and ordinary transitions as secondary information and move through them more lightly. Put only a brief semantic pause before primary information; never break between an article, preposition or adjective and the noun it belongs to. Let the pace change inside sentences, keep pitch movement moderate, avoid equal stress on every word, sound conversational rather than read, and finish every sentence with a clean falling tone."],
+      ["expressive","表达增强","l2",
+       "请用明显更有戏剧对比的北美英语体育播报，但重点来自语义层级，不是把整段读快。开场明亮、有向前推进感；“Six world records、three gold medals、the first woman、silver、bronze”、关键运动员姓名和时间数字是主信息，要在完整词组内放慢、加重并拉开音高；地点、赛事全称、日期、插入语和普通连接信息轻快带过。主信息前做短促停顿，但绝不能把冠词、介词、姓名或数字拆开。通过次要信息轻快、重点信息沉稳重读制造反差，音高范围更大、语气更兴奋但不喊叫，句尾干净降调。",
+       "Deliver a clearly more dramatic North American English sports broadcast, but create the drama through semantic hierarchy rather than reading the whole passage faster. Open with brightness and forward drive. Treat six world records, three gold medals, the first woman, silver, bronze, the key athlete names, and the key times as primary information: slow down inside complete phrases, add strong word stress, and widen the pitch movement. Keep locations, the full championship name, dates, parenthetical details and ordinary connectors as secondary information and move through them lightly. Use a brief pause before primary information, but never split an article, preposition, name or number from the words it belongs to. Build contrast through light, quick secondary information versus slower, weighted emphasis on primary information. Use a wider pitch range and more excited delivery without shouting. Keep every word articulate and finish with a clean falling tone."],
+      ["high","高能现场","l3",
+       "请用高能但音色高度统一的北美英语体育播报，像同一位主持人在现场连续完成整段播报。整体必须连贯、流畅，意群之间自然衔接，不能逐词停顿或机械地一个词一个词念。从头到尾保持同一个人、同一套音色、同一录音空间，不能切换声线，不能出现第二层声音、回声、叠字或单词重叠；每个词只读一次。这一档要比“表达增强”有明显更大的语音语调范围和速度反差：地点、日期、赛事全称、背景、过渡和从句用更轻、更快、连贯的次信息语流快速带过；“Six world records、three gold medals、the first woman、silver、bronze”以及关键运动员姓名、奖牌结果和关键时间数字要通过提高音高焦点、适度拉长重读音节和局部放慢来突出，形成清楚的重音峰，不要依靠提高音量，整段响度必须保持均匀。重点词组前可以做短促的语义停顿，但重点词内部必须连贯。用较大的音高起伏和快慢相差明显的意群制造现场感，不要全程匀速，也不要全程加速。加强重读时仍保持同一音色，不喊叫、不突然升八度、不制造双声；每个辅音和词尾完整，句尾干净降调。",
+       "Deliver a high-energy North American English sports broadcast, but keep one perfectly consistent speaker identity from the first word to the last. The whole read must flow smoothly in connected thought groups; do not pause between individual words or sound word-by-word. Do not switch vocal timbre, do not introduce a second voice, echo, chorus, doubled syllable or overlapping word, and say every word only once. This tier must have a clearly wider pitch range and stronger speed contrast than the expressive tier. Move briskly and lightly in one continuous stream through locations, dates, the full championship name, setup, transitions and subordinate clauses. For six world records, three gold medals, the first woman, silver, bronze, the key athlete names, medal results and important times, create unmistakable stress peaks through pitch focus, moderate vowel lengthening and local slowing. Do not increase loudness for emphasis and keep the overall level even. A short semantic pause may precede a key phrase, but the key words themselves must stay connected and smooth. Build the live-event feel through large pitch movement and meaning-driven fast-slow contrast, not through constant speed, constant acceleration, screaming or sudden octave jumps. Preserve the same timbre while adding emphasis. Keep every consonant and word ending complete, and finish each sentence with a clean falling tone."]
+    ];
+    const script = [
+      "Six world records were broken on Tuesday during the opening day of the World Aquatics Swimming Championships at Beijing's Water Cube.",
+      "The United States captured three gold medals, all in world-record times.",
+      "Kate Douglass lowered her own mark in the women's 200-meter individual medley to two minutes, 0.55 seconds, while the US men's and women's four-by-100-meter freestyle relay teams set new global standards.",
+      "American Gretchen Walsh added a fourth US record in the women's 50-meter butterfly semifinals.",
+      "Elsewhere in the pool, France's Leon Marchand broke the world record to win the men's 200-meter individual medley, and Australia's Lani Pallister became the first woman to swim under three minutes, 50 seconds in the short-course 400-meter freestyle.",
+      "Host nation China picked up two medals on the opening night.",
+      "Yu Yiting took silver in an Asian-record time behind Douglass in the 200-meter medley, and Li Bingjie claimed bronze in the women's 400-meter freestyle."
+    ];
+    const app=document.querySelector("#app");
+    for(const [code,voice] of voices){
+      const section=document.createElement("section");
+      section.innerHTML=`<h2>${voice}</h2><div class="script">${script.map(line=>`<p>${line}</p>`).join("")}</div><div class="grid"></div>`;
+      const grid=section.querySelector(".grid");
+      for(const [mode,cls] of modes){
+        const item=document.createElement("div");
+        item.className=`mode ${cls}`;
+        item.innerHTML=`<div class="name">${mode}</div><audio controls preload="metadata" src="${code}_${mode}_带呼吸.mp3?v=20261210-2312"></audio>`;
+        grid.appendChild(item);
+      }
+      app.appendChild(section);
+    }
+
+    const tierIntro=document.createElement("section");
+    tierIntro.className="tier-title";
+    tierIntro.innerHTML=`<h2>语义表达三档｜按词意与句意重新生成</h2>
+      <p class="section-note">三档都按意群重读，并选择性加入自然吸气。6 个完整句尾都会呼吸；逗号则只有较长分句才呼吸，短于或等于 12 个词的逗号分句只保留原有停顿，因此 medals, 和 Elsewhere in the pool, 不再插入吸气。句尾先保留 160 ms 辅音释放，再播放真实吸气，之后直接接下一段；不在单词、姓名或数字中间切气。短句使用约 0.18 s 吸气并获得 80 ms 留白；中等长度使用约 0.32 s 吸气、160 ms 留白；长句使用约 0.54 s 吸气、260 ms 留白。三种吸气保持同一响度。高能现场版为整段连续生成，重点词通过音高焦点、重读音节和局部语速突出，不使用重点词音量增益；各句先做响度匹配，再做轻度压缩与统一母带，不对音频做时间拉伸、切片或帧重排，因此不会改变共振峰或制造双声。整体参数为 0.96 / 1.03 / 1.05。</p>
+      <div class="tier-prompts">${tiers.map(([key,label,cls,cn,en])=>`<article class="tier-prompt"><h3>${label}</h3><div class="meta">${key} · rate ${key==='controlled'?'0.96':key==='expressive'?'1.03':'1.05'}</div><strong>中文提示词</strong><p>${cn}</p><strong>English prompt · 实际送模</strong><p>${en}</p></article>`).join("")}</div>`;
+    app.appendChild(tierIntro);
+
+    const tierDir = "tier";
+    for(const [code,voice] of voices){
+      const section=document.createElement("section");
+      section.innerHTML=`<h2>${voice}｜语义表达三档</h2><div class="script">${script.map(line=>`<p>${line}</p>`).join("")}</div><div class="grid"></div>`;
+      const grid=section.querySelector(".grid");
+      for(const [key,label,cls] of tiers){
+        const item=document.createElement("div");
+        item.className=`mode ${cls}`;
+        item.innerHTML=`<div class="name">${label}</div><audio controls preload="metadata" src="${tierDir}/${code}_${label}.mp3?v=20261211-0500"></audio>`;
+        grid.appendChild(item);
+      }
+      app.appendChild(section);
+    }
+  </script>
+</body>
+</html>
