@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>A–F 音色｜语义表达三档</title>
+  <title>F / E / G 音色｜语义表达三档</title>
   <style>
     :root { color-scheme: light; --ink:#17202a; --muted:#65717e; --line:#d9e0e6; --page:#f4f6f8; --red:#b42318; --blue:#175cd3; --green:#067647; }
     * { box-sizing: border-box; }
@@ -68,16 +68,16 @@
 </head>
 <body>
   <header>
-    <h1>A–F 音色｜语义表达三档</h1>
+    <h1>F / E / G 音色｜语义表达三档</h1>
     <div class="page-guide">
       <article class="guide-block">
         <h2>语义表达三档｜按词意与句意重新生成</h2>
-        <p>本页将音色表现力分为“克制专业”“表达增强”“高能现场”三个版本。经测试，英文提示词效果更好，因此 6 个音色的对应音频均使用英文提示词生成。</p>
+        <p>本页将音色表现力分为“克制专业”“表达增强”“高能现场”三个版本。经测试，英文提示词效果更好，因此 F、E、G 三个音色的对应音频均使用英文提示词生成。</p>
         <p>此外，音频中加入了自然喘气声。这一问题在阿里老师提供的模型反馈中尚未得到解决，因此这部分声音是我自行训练模型后生成的。从目前效果看，喘气声的训练已经达到模型边界。</p>
       </article>
     </div>
-    <p class="listen-note">在审听顺序上，建议从 F 版开始，按 F 到 A 倒序试听。F 版是在融合经典女主持与体育播报音色后，经过修改迭代形成的版本；E 版由我此前自主搜集的同部门女主持老师音色，与电视节目女主持音色融合而成。D、C、B、A 四版则是通过提示词让模型生成的音色，自然度和表现力相对不如前两个版本。</p>
-    <p class="overview-note">全部音色均按 F → E → D → C → B → A 倒序排列。“语义表达三档”都按意群和信息层级处理，每条音频包含 6 个句尾吸气和 3 个较长逗号后的吸气，共 9 个吸气点。较短的逗号分句只保留原有停顿，不再插入吸气；数字里的逗号也不会插入呼吸。句尾先保留辅音释放，再按短、中、长语句明显调整吸气长度，吸完直接接下一段，不截断词尾，也不改变已生成的重音和语调。</p>
+    <p class="listen-note">在审听顺序上，建议从 F 版开始，按 F、E、G 试听。F 版是在融合经典女主持与体育播报音色后，经过修改迭代形成的体育现场音色；E 版由同部门女主持老师音色与电视节目女主持音色融合而成；G 版以 F、E 为基础，再融合《1211 体育播客女主持测试资料》中的五条女声素材，重点保留自然交流感和中文女主持的音色底色。</p>
+    <p class="overview-note">全部音色均按 F → E → G 排列。“语义表达三档”都按意群和信息层级处理，每条音频包含 6 个句尾吸气和 3 个较长逗号后的吸气，共 9 个吸气点。较短的逗号分句只保留原有停顿，不再插入吸气；数字里的逗号也不会插入呼吸。句尾先保留辅音释放，再按短、中、长语句明显调整吸气长度，吸完直接接下一段，不截断词尾，也不改变已生成的重音和语调。</p>
     <div class="fixed-summary">
       <span><strong>本轮已处理</strong> 高能现场只重读 7 个语义焦点</span>
       <span><strong>收束</strong> 仅全文最后一句平滑降 1.2 个半音、局部放慢约 6%</span>
@@ -215,8 +215,8 @@ The proposed lead investor is a New York venture capital firm founded by Joshua 
     });
 
     const voices = [
-      ["F","融合女声 F｜Tina+ESPN 体育现场版"],["E","融合女声 E"],["D","温柔亲切女声 D"],
-      ["C","明亮干练女声 C"],["B","低沉微沙女声 B"],["A","暖厚从容女声 A"]
+      ["F","融合女声 F｜Tina+ESPN 体育现场版"],["E","融合女声 E"],
+      ["G","融合女声 G｜F+E+1211 五条素材"]
     ];
     const tiers = [
       ["controlled","克制专业","l1",
@@ -255,7 +255,7 @@ The proposed lead investor is a New York venture capital firm founded by Joshua 
       for(const [key,label,cls] of tiers){
         const item=document.createElement("div");
         item.className=`mode ${cls}`;
-        const cacheKey=key==='high'?'20261212-1502':'20261211-0253';
+        const cacheKey='20261212-voice-g-01';
         item.innerHTML=`<div class="name">${label}</div><audio controls preload="metadata" src="${tierDir}/${code}_${label}.mp3?v=${cacheKey}"></audio>`;
         grid.appendChild(item);
       }
