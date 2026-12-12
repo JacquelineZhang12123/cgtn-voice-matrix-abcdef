@@ -50,7 +50,28 @@
     .section-note { padding:14px 16px 0; font-size:13px; }
     .tier-title { margin-top:30px; }
     audio { display:block; width:100%; height:38px; }
-    @media(max-width:800px){ .page-guide,.prompts,.tier-prompts{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.mode{border-right:0;border-bottom:1px solid var(--line)}.mode:last-child{border-bottom:0} }
+    .fixed-summary { display:flex; flex-wrap:wrap; gap:8px 20px; max-width:1450px; margin:14px 0 18px; padding:13px 16px; border:1px solid #b7dfc6; background:#f3fbf6; font-size:13px; line-height:1.6; }
+    .fixed-summary strong { color:#05603a; }
+    .preflight { padding:18px 18px 20px; }
+    .preflight-grid { display:grid; grid-template-columns:minmax(0,1.2fr) minmax(320px,.8fr); gap:18px; }
+    .preflight label { display:block; margin-bottom:7px; font-size:13px; font-weight:700; }
+    .preflight textarea { width:100%; min-height:260px; resize:vertical; padding:12px 13px; border:1px solid #b9c3cd; border-radius:5px; background:#fbfcfd; color:var(--ink); font:13px/1.65 ui-monospace,SFMono-Regular,Menlo,monospace; }
+    .preflight-actions { display:flex; flex-wrap:wrap; gap:8px; margin-top:10px; }
+    .preflight button { min-height:34px; padding:6px 12px; border:1px solid #175cd3; border-radius:5px; background:#175cd3; color:#fff; font:600 13px/1.2 inherit; cursor:pointer; }
+    .preflight button.secondary { border-color:#b9c3cd; background:#fff; color:#334155; }
+    .preflight button:active { transform:translateY(1px); }
+    .preflight-output { min-width:0; border-left:1px solid var(--line); padding-left:18px; }
+    .preflight-output h3 { margin:0 0 9px; font-size:15px; }
+    .preflight-empty { color:var(--muted); font-size:13px; line-height:1.7; }
+    .route-block { padding:11px 0; border-top:1px solid var(--line); }
+    .route-block:first-child { border-top:0; padding-top:0; }
+    .route-head { display:flex; align-items:baseline; justify-content:space-between; gap:10px; margin-bottom:5px; }
+    .route-title { font-size:13px; font-weight:700; line-height:1.5; }
+    .tier-badge { flex:none; color:#175cd3; font-size:12px; font-weight:700; }
+    .route-detail { color:var(--muted); font-size:12px; line-height:1.6; }
+    .route-detail code { color:#334155; background:#eef2f6; padding:1px 4px; border-radius:3px; }
+    .copy-status { min-height:19px; margin-top:8px; color:var(--green); font-size:12px; }
+    @media(max-width:800px){ .page-guide,.prompts,.tier-prompts,.preflight-grid{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.mode{border-right:0;border-bottom:1px solid var(--line)}.mode:last-child{border-bottom:0}.preflight-output{border-left:0;border-top:1px solid var(--line);padding:16px 0 0} }
   </style>
 </head>
 <body>
@@ -71,6 +92,11 @@
     </div>
     <p class="listen-note">在审听顺序上，建议从 F 版开始，按 F 到 A 倒序试听。F 版是在融合经典女主持与体育播报音色后，经过修改迭代形成的版本；E 版由我此前自主搜集的同部门女主持老师音色，与电视节目女主持音色融合而成。D、C、B、A 四版则是通过提示词让模型生成的音色，自然度和表现力相对不如前两个版本。</p>
     <p class="overview-note">全部音色均按 F → E → D → C → B → A 倒序排列。下半部分“语义表达三档”都按意群和信息层级处理，每条音频包含 6 个句尾吸气和 3 个较长逗号后的吸气，共 9 个吸气点。较短的逗号分句只保留原有停顿，不再插入吸气；数字里的逗号也不会插入呼吸。句尾先保留辅音释放，再按短、中、长语句明显调整吸气长度，吸完直接接下一段，不截断词尾，也不改变已生成的重音和语调。</p>
+    <div class="fixed-summary">
+      <span><strong>本轮已处理</strong> 高能现场只重读 7 个语义焦点</span>
+      <span><strong>收束</strong> 仅全文最后一句平滑降 1.2 个半音、局部放慢约 6%</span>
+      <span><strong>文本预检</strong> 标题、编辑标记、FIFA/UEFA、比分与情绪档位</span>
+    </div>
     <div class="part-heading">
       <span class="part-tag">第一部分</span>
       <div><h2>无提示词、中文提示词与英文提示词</h2><p>以下为这一部分使用的中文和英文提示词；无提示词版本不使用任何 instruction。</p></div>
@@ -80,8 +106,136 @@
       <div class="prompt"><strong>English instruction</strong><p>Speak in English like a professional sports news anchor: steady, confident pacing; breathe naturally and pause briefly between sentences; use clear rise and fall in intonation — stress scores, numbers, key player names and results, keep transitional and background details light, and ease into a calm finish.</p></div>
     </div>
   </header>
-  <main id="app"></main>
+  <main>
+    <section class="preflight" id="preflight">
+      <h2>送模前文本预检｜标题、读音与情绪路由</h2>
+      <div class="preflight-grid">
+        <div>
+          <label for="preflight-input">粘贴整篇文稿；每篇标题行末尾可写“情绪：振奋的/哀伤的/中立的”</label>
+          <textarea id="preflight-input">(bjh sports w soundbites)UEFA threatens FIFA boycott「中立的」
+European football's governing body, UEFA, has voted to boycott FIFA competitions. The first vote ended 2-1.
+FIFA President Gianni Infantino says the plan remains open for discussion.</textarea>
+          <div class="preflight-actions">
+            <button id="preflight-run" type="button">检查并路由</button>
+            <button id="preflight-sample" class="secondary" type="button">载入三段情绪样稿</button>
+            <button id="preflight-copy" class="secondary" type="button">复制朗读文本</button>
+          </div>
+          <div id="copy-status" class="copy-status" aria-live="polite"></div>
+        </div>
+        <div class="preflight-output" aria-live="polite">
+          <h3>预检结果</h3>
+          <div id="preflight-result" class="preflight-empty">点“检查并路由”后，这里会列出不朗读的标题、模型朗读文本、读音改写和推荐档位。</div>
+        </div>
+      </div>
+    </section>
+    <div id="app"></div>
+  </main>
   <script>
+    const preflightInput=document.querySelector('#preflight-input');
+    const preflightResult=document.querySelector('#preflight-result');
+    const copyStatus=document.querySelector('#copy-status');
+    const editorialPattern=/\([^)]*(?:bjh|sound[\s-]*bites?|audio\s*\d*)[^)]*\)/gi;
+    const emotionPattern=/[「『]\s*(?:情绪\s*[:：]\s*)?([^」』\n]+?)\s*[」』]|情绪\s*[:：]\s*([^\n」』]+)/;
+    const acronymReadings={FIFA:'F I F A',UEFA:'U E F A',APEC:'A P E C',IOC:'I O C',WTA:'W T A',ATP:'A T P',NBA:'N B A',NFL:'N F L',ICC:'I C C',F1:'Formula One',WWII:'World War Two',WWI:'World War One'};
+    const smallNumbers=['zero','one','two','three','four','five','six','seven','eight','nine','ten','eleven','twelve','thirteen','fourteen','fifteen','sixteen','seventeen','eighteen','nineteen'];
+    const tens=['','','twenty','thirty','forty','fifty','sixty','seventy','eighty','ninety'];
+    function numberWords(value){
+      if(value<20) return smallNumbers[value];
+      if(value<100){const [t,r]=[Math.floor(value/10),value%10];return tens[t]+(r?'-'+smallNumbers[r]:'');}
+      if(value<1000){const [h,r]=[Math.floor(value/100),value%100];return smallNumbers[h]+' hundred'+(r?' '+numberWords(r):'');}
+      return String(value);
+    }
+    function normalisePreflightText(text){
+      const changes=[];
+      let clean=text.replace(editorialPattern,' ');
+      clean=clean.replace(new RegExp('\\b('+Object.keys(acronymReadings).sort((a,b)=>b.length-a.length).map(x=>x.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|')+')\\b','gi'),source=>{
+        const spoken=acronymReadings[source.toUpperCase()];changes.push([source,spoken]);return spoken;
+      });
+      clean=clean.replace(/\bNo\.\s*(\d{1,6})\b/g,(_,n)=>'number '+numberWords(Number(n)));
+      clean=clean.replace(/\bU\.S\.A\.\b/g,'U S A').replace(/\bU\.S\.\b/g,'U S');
+      clean=clean.replace(/(?<![\d.-])(\d{1,3})\s*[-:–—]\s*(\d{1,3})(?![\d-])/g,(source,left,right)=>{
+        const spoken=numberWords(Number(left))+' to '+numberWords(Number(right));changes.push([source,spoken]);return spoken;
+      });
+      clean=clean.replace(/[ \t]+/g,' ').replace(/ *\n */g,'\n').replace(/\n{3,}/g,'\n\n').trim();
+      return {clean,changes};
+    }
+    function splitPreflightBlocks(text){
+      const blocks=[];let current=null;
+      for(const line of text.split(/\r?\n/)){
+        const match=line.match(emotionPattern);
+        if(match){
+          if(current) blocks.push(current);
+          current={lines:[line.replace(emotionPattern,'')],label:(match[1]||match[2]||'').trim()};
+        }else{
+          if(!current) current={lines:[],label:''};
+          current.lines.push(line);
+        }
+      }
+      if(current) blocks.push(current);
+      return blocks;
+    }
+    function titleAndBody(lines){
+      const nonempty=lines.map(x=>x.replace(editorialPattern,'').trim()).filter(Boolean);
+      if(!nonempty.length) return ['', ''];
+      if(!/[.!?]["')\]]*$/.test(nonempty[0])) return [nonempty[0],nonempty.slice(1).join('\n')];
+      return ['',nonempty.join('\n')];
+    }
+    function recommendTier(text,label){
+      const cleanLabel=label.replace(/的$/,''), highWords=/victory|wins?|won|champion|gold|record|breaks|maiden|triumph|celebrates|comeback|crown/i;
+      if(/振奋|激动|高能|热烈|庆祝|胜利/.test(cleanLabel)) return ['高能现场','明确标注：'+label];
+      if(/哀伤|悲伤|沉痛|哀悼|低落/.test(cleanLabel)) return ['克制专业','明确标注：'+label];
+      if(/中立|客观|平静|沉稳/.test(cleanLabel)) return ['表达增强','明确标注：'+label];
+      if(/dies|died|death|killed|fatal|accident|tragedy|mourn/i.test(text)) return ['克制专业','检测到事故或哀悼语义'];
+      if((text.match(highWords)||[]).length>=2) return ['高能现场','检测到胜利、冠军或纪录语义'];
+      if(/meeting|talks|vote|proposal|policy|minister|forum/i.test(text)) return ['克制专业','检测到会谈或程序性新闻语义'];
+      return ['表达增强','没有强单侧情绪信号，采用自然交流的中间档'];
+    }
+    function renderPreflight(){
+      const blocks=splitPreflightBlocks(preflightInput.value);
+      preflightResult.replaceChildren();copyStatus.textContent='';
+      const heading=document.createElement('div');heading.className='preflight-empty';heading.textContent=`共 ${blocks.length} 篇 · 标题不送入 TTS · 最后的降调只作用于每篇末句`;preflightResult.appendChild(heading);
+      const spokenParts=[];
+      blocks.forEach((block,index)=>{
+        const [title,body]=titleAndBody(block.lines);
+        const {clean,changes}=normalisePreflightText(body);
+        const [tier,reason]=recommendTier(body,block.label);
+        spokenParts.push(clean);
+        const item=document.createElement('div');item.className='route-block';
+        const head=document.createElement('div');head.className='route-head';
+        const titleEl=document.createElement('div');titleEl.className='route-title';titleEl.textContent=`${index+1}. ${title||'未检测到独立标题'}`;
+        const badge=document.createElement('div');badge.className='tier-badge';badge.textContent=tier;
+        head.append(titleEl,badge);
+        const detail=document.createElement('div');detail.className='route-detail';
+        const changeText=changes.length?changes.map(([a,b])=>`${a} → ${b}`).join('；'):'无已知专名或比分改写';
+        const sentences=clean.split(/(?<=[.!?])\s+/).filter(Boolean);
+        detail.textContent=`${reason} · ${changes.length} 处改写：${changeText} · 末句：${sentences.at(-1)||'—'}`;
+        item.append(head,detail);preflightResult.appendChild(item);
+      });
+      preflightResult.dataset.cleanText=spokenParts.filter(Boolean).join('\n\n');
+    }
+    document.querySelector('#preflight-run').addEventListener('click',renderPreflight);
+    document.querySelector('#preflight-sample').addEventListener('click',()=>{
+      preflightInput.value=`(bjh sports w soundbites)Zheng Qinwen claims maiden WTA 1000 title at China Open「情绪：振奋的」
+China's Zheng Qinwen captured the women's singles title at the 2026 China Open on Sunday, defeating fourth-seeded Russian Mirra Andreeva 7-5, 6-4 in the final to claim her maiden WTA 1000 crown.
+The victory also made Zheng the first Chinese player to win the singles title at the China Open.
+
+(bjh/sports) Marathon record-holder Kiptum dies in car accident at age 24「情绪：哀伤的」
+Marathon world record-holder Kelvin Kiptum died in a road traffic accident at the age of 24.
+Kiptum was driving from Kaptagat to Eldoret in western Kenya when his car rolled.
+His Rwandan coach was also killed while a woman passenger was injured.
+
+(bjh/sports) UEFA threatens FIFA boycott over World Cup investment plan「中立的」
+European football's governing body, UEFA, has voted to boycott FIFA competitions, including the World Cup, if FIFA moves ahead with plans to sell a stake in a new commercial subsidiary to private investors.
+The unanimous vote by UEFA's member federations comes in protest against FIFA President Gianni Infantino's proposal to spin off the governing body's commercial operations in a 20-billion-dollar deal, with a 20 percent stake to be sold to private investors.
+The proposed lead investor is a New York venture capital firm founded by Joshua Kushner, the brother of Jared Kushner, U.S. President Donald Trump's son-in-law.`;
+      renderPreflight();
+    });
+    document.querySelector('#preflight-copy').addEventListener('click',async()=>{
+      if(!preflightResult.dataset.cleanText) renderPreflight();
+      try{await navigator.clipboard.writeText(preflightResult.dataset.cleanText||'');copyStatus.textContent='朗读文本已复制';}
+      catch(error){copyStatus.textContent='浏览器未授予剪贴板权限，请直接选中左侧文本复制';}
+    });
+
     const voices = [
       ["F","融合女声 F｜Tina+ESPN 体育现场版"],["E","融合女声 E"],["D","温柔亲切女声 D"],
       ["C","明亮干练女声 C"],["B","低沉微沙女声 B"],["A","暖厚从容女声 A"]
@@ -90,13 +244,13 @@
     const tiers = [
       ["controlled","克制专业","l1",
        "请像资深体育主播那样克制、可信地播报，但不要把句子读成平均的一串词。先划分意群和信息层级：“Six world records、three gold medals、the first woman、silver、bronze”以及 Kate Douglass、Leon Marchand、Lani Pallister、Yu Yiting、Li Bingjie 等姓名和关键数字是主信息，要在词组内部重读、放慢并做清楚的音高落点；地点、日期、赛事名称和普通过渡属于次信息，轻快带过。主信息前只做很短的语义停顿，不在冠词、介词或形容词与名词之间切断。句内节奏有快有慢，音高变化适中，避免每个词同样用力，避免念稿感，句尾自然降调。",
-       "Read like a restrained, credible senior sports anchor, but do not deliver the script as an even string of equal words. First group each sentence into meaningful phrases and rank the information. Treat six world records, three gold medals, the first woman, silver, bronze, the athlete names Kate Douglass, Leon Marchand, Lani Pallister, Yu Yiting and Li Bingjie, and the key times as primary information: slow down inside those phrases, stress the operative words, and give them a clear pitch landing. Keep locations, dates, the championship name and ordinary transitions as secondary information and move through them more lightly. Put only a brief semantic pause before primary information; never break between an article, preposition or adjective and the noun it belongs to. Let the pace change inside sentences, keep pitch movement moderate, avoid equal stress on every word, sound conversational rather than read, and finish every sentence with a clean falling tone."],
+       "Read like a restrained, credible senior sports anchor, but do not deliver the script as an even string of equal words. First group each sentence into meaningful phrases and rank the information. Treat six world records, three gold medals, the first woman, silver, bronze, the athlete names Kate Douglass, Leon Marchand, Lani Pallister, Yu Yiting and Li Bingjie, and the key times as primary information: slow down inside those phrases, stress the operative words, and give them a clear pitch landing. Keep locations, dates, the championship name and ordinary transitions as secondary information and move through them more lightly. Put only a brief semantic pause before primary information; never break between an article, preposition or adjective and the noun it belongs to. Let the pace change inside sentences, keep pitch movement moderate, avoid equal stress on every word, sound conversational rather than read, and reserve the strongest falling cadence for the final sentence of the whole article."],
       ["expressive","表达增强","l2",
-       "请用明显更有戏剧对比的北美英语体育播报，但重点来自语义层级，不是把整段读快。开场明亮、有向前推进感；“Six world records、three gold medals、the first woman、silver、bronze”、关键运动员姓名和时间数字是主信息，要在完整词组内放慢、加重并拉开音高；地点、赛事全称、日期、插入语和普通连接信息轻快带过。主信息前做短促停顿，但绝不能把冠词、介词、姓名或数字拆开。通过次要信息轻快、重点信息沉稳重读制造反差，音高范围更大、语气更兴奋但不喊叫，句尾干净降调。",
-       "Deliver a clearly more dramatic North American English sports broadcast, but create the drama through semantic hierarchy rather than reading the whole passage faster. Open with brightness and forward drive. Treat six world records, three gold medals, the first woman, silver, bronze, the key athlete names, and the key times as primary information: slow down inside complete phrases, add strong word stress, and widen the pitch movement. Keep locations, the full championship name, dates, parenthetical details and ordinary connectors as secondary information and move through them lightly. Use a brief pause before primary information, but never split an article, preposition, name or number from the words it belongs to. Build contrast through light, quick secondary information versus slower, weighted emphasis on primary information. Use a wider pitch range and more excited delivery without shouting. Keep every word articulate and finish with a clean falling tone."],
+       "请用明显更有戏剧对比的北美英语体育播报，但重点来自语义层级，不是把整段读快。开场明亮、有向前推进感；“Six world records、three gold medals、the first woman、silver、bronze”、关键运动员姓名和时间数字是主信息，要在完整词组内放慢、加重并拉开音高；地点、赛事全称、日期、插入语和普通连接信息轻快带过。主信息前做短促停顿，但绝不能把冠词、介词、姓名或数字拆开。通过次要信息轻快、重点信息沉稳重读制造反差，音高范围更大、语气更兴奋但不喊叫；不要把每一句都做成收束，只在全文最后一句做明显降调和放慢。",
+       "Deliver a clearly more dramatic North American English sports broadcast, but create the drama through semantic hierarchy rather than reading the whole passage faster. Open with brightness and forward drive. Treat six world records, three gold medals, the first woman, silver, bronze, the key athlete names, and the key times as primary information: slow down inside complete phrases, add strong word stress, and widen the pitch movement. Keep locations, the full championship name, dates, parenthetical details and ordinary connectors as secondary information and move through them lightly. Use a brief pause before primary information, but never split an article, preposition, name or number from the words it belongs to. Build contrast through light, quick secondary information versus slower, weighted emphasis on primary information. Use a wider pitch range and more excited delivery without shouting. Do not make every sentence sound final; reserve the strongest falling cadence and local slowing for the final sentence of the whole article."],
       ["high","高能现场","l3",
-       "请用高能但音色高度统一的北美英语体育播报，像同一位主持人在现场连续完成整段播报。整体必须连贯、流畅，意群之间自然衔接，不能逐词停顿或机械地一个词一个词念。从头到尾保持同一个人、同一套音色、同一录音空间，不能切换声线，不能出现第二层声音、回声、叠字或单词重叠；每个词只读一次。这一档要比“表达增强”有明显更大的语音语调范围和速度反差：地点、日期、赛事全称、背景、过渡和从句用更轻、更快、连贯的次信息语流快速带过；“Six world records、three gold medals、the first woman、silver、bronze”以及关键运动员姓名、奖牌结果和关键时间数字要通过提高音高焦点、适度拉长重读音节和局部放慢来突出，形成清楚的重音峰，不要依靠提高音量，整段响度必须保持均匀。重点词组前可以做短促的语义停顿，但重点词内部必须连贯。用较大的音高起伏和快慢相差明显的意群制造现场感，不要全程匀速，也不要全程加速。加强重读时仍保持同一音色，不喊叫、不突然升八度、不制造双声；每个辅音和词尾完整，句尾干净降调。",
-       "Deliver a high-energy North American English sports broadcast, but keep one perfectly consistent speaker identity from the first word to the last. The whole read must flow smoothly in connected thought groups; do not pause between individual words or sound word-by-word. Do not switch vocal timbre, do not introduce a second voice, echo, chorus, doubled syllable or overlapping word, and say every word only once. This tier must have a clearly wider pitch range and stronger speed contrast than the expressive tier. Move briskly and lightly in one continuous stream through locations, dates, the full championship name, setup, transitions and subordinate clauses. For six world records, three gold medals, the first woman, silver, bronze, the key athlete names, medal results and important times, create unmistakable stress peaks through pitch focus, moderate vowel lengthening and local slowing. Do not increase loudness for emphasis and keep the overall level even. A short semantic pause may precede a key phrase, but the key words themselves must stay connected and smooth. Build the live-event feel through large pitch movement and meaning-driven fast-slow contrast, not through constant speed, constant acceleration, screaming or sudden octave jumps. Preserve the same timbre while adding emphasis. Keep every consonant and word ending complete, and finish each sentence with a clean falling tone."]
+       "请用高能但音色高度统一的北美英语体育播报，像同一位主持人在现场连续完成整段播报。整体必须连贯、流畅，意群之间自然衔接，不能逐词停顿或机械地一个词一个词念。从头到尾保持同一个人、同一套音色、同一录音空间，不能切换声线，不能出现第二层声音、回声、叠字或单词重叠；每个词只读一次。这一档要比“表达增强”有明显更大的语音语调范围和速度反差：地点、日期、赛事全称、背景、过渡和从句用更轻、更快、连贯的次信息语流快速带过；每段只选两到三个真正重要的语义焦点，用音高焦点、适度拉长重读音节和局部放慢来突出，不要把所有专名、数字和结果都重读。不要依靠提高音量，整段响度必须保持均匀。重点词组前可以做短促的语义停顿，但重点词内部必须连贯。用较大的音高起伏和快慢相差明显的意群制造现场感，不要全程匀速，也不要全程加速。加强重读时仍保持同一音色，不喊叫、不突然升八度、不制造双声；每个辅音和词尾完整，只在全文最后一句做明显降调和约 6% 的局部放慢。",
+       "Deliver a high-energy North American English sports broadcast, but keep one perfectly consistent speaker identity from the first word to the last. The whole read must flow smoothly in connected thought groups; do not pause between individual words or sound word-by-word. Do not switch vocal timbre, do not introduce a second voice, echo, chorus, doubled syllable or overlapping word, and say every word only once. This tier must have a clearly wider pitch range and stronger speed contrast than the expressive tier. Move briskly and lightly in one continuous stream through locations, dates, the full championship name, setup, transitions and subordinate clauses. Select only two or three genuinely important semantic focal points per paragraph and emphasise them through pitch focus, moderate vowel lengthening and local slowing; do not stress every proper noun, number and result. Do not increase loudness for emphasis and keep the overall level even. A short semantic pause may precede a key phrase, but the key words themselves must stay connected and smooth. Build the live-event feel through meaning-driven pitch movement and fast-slow contrast, not through constant speed, constant acceleration, screaming or sudden octave jumps. Preserve the same timbre while adding emphasis. Keep every consonant and word ending complete; use normal internal-sentence prosody and reserve the strongest falling cadence plus about six percent local slowing for the final sentence of the whole article."]
     ];
     const script = [
       "Six world records were broken on Tuesday during the opening day of the World Aquatics Swimming Championships at Beijing's Water Cube.",
@@ -124,7 +278,7 @@
     const tierIntro=document.createElement("section");
     tierIntro.className="tier-title";
     tierIntro.innerHTML=`<h2>第二部分｜语义表达三档｜按词意与句意重新生成</h2>
-      <p class="section-note">三档都按意群重读，并选择性加入自然吸气。6 个完整句尾都会呼吸；逗号则只有较长分句才呼吸，短于或等于 12 个词的逗号分句只保留原有停顿，因此 medals, 和 Elsewhere in the pool, 不再插入吸气。句尾先保留 160 ms 辅音释放，再播放真实吸气，之后直接接下一段；不在单词、姓名或数字中间切气。短句使用约 0.18 s 吸气并获得 80 ms 留白；中等长度使用约 0.32 s 吸气、160 ms 留白；长句使用约 0.54 s 吸气、260 ms 留白。三种吸气保持同一响度。“高能现场”已直接整合受控增强：每个音高帧相对原声最多提升约 2.3 个半音，重点词目标最多约 2.2 个半音，并对超高音区做平滑压缩与轨迹平滑，避免尖叫、怪叫和粗糙边缘；不使用重点词音量增益，不改变整段语速，随后继续做句间响度锁定、轻度压缩、统一母带和自然呼吸。</p>
+      <p class="section-note">三档都按意群重读，并选择性加入自然吸气。6 个完整句尾都会呼吸；逗号则只有较长分句才呼吸，短于或等于 12 个词的逗号分句只保留原有停顿，因此 medals, 和 Elsewhere in the pool, 不再插入吸气。句尾先保留 160 ms 辅音释放，再播放真实吸气，之后直接接下一段；不在单词、姓名或数字中间切气。短句使用约 0.18 s 吸气并获得 80 ms 留白；中等长度使用约 0.32 s 吸气、160 ms 留白；长句使用约 0.54 s 吸气、260 ms 留白。三种吸气保持同一响度。本轮“高能现场”已把重点从 15 个缩减为 7 个，只保留：Six world records、three gold medals、new global standards、Gretchen Walsh、first woman、two medals、silver；并且只在全文最后一句做平滑降 1.2 个半音、约 6% 的局部放慢，前文不再逐句上扬或加速收尾。随后继续做句间响度锁定、轻度压缩、统一母带和自然呼吸。</p>
       <div class="tier-prompts">${tiers.map(([key,label,cls,cn,en])=>`<article class="tier-prompt"><h3>${label}</h3><div class="meta">${key} · rate ${key==='controlled'?'0.96':key==='expressive'?'1.03':'1.05'}</div><strong>中文提示词</strong><p>${cn}</p><strong>English prompt · 实际送模</strong><p>${en}</p></article>`).join("")}</div>`;
     app.appendChild(tierIntro);
 
@@ -136,7 +290,8 @@
       for(const [key,label,cls] of tiers){
         const item=document.createElement("div");
         item.className=`mode ${cls}`;
-        item.innerHTML=`<div class="name">${label}</div><audio controls preload="metadata" src="${tierDir}/${code}_${label}.mp3?v=20261211-0253"></audio>`;
+        const cacheKey=key==='high'?'20261212-1502':'20261211-0253';
+        item.innerHTML=`<div class="name">${label}</div><audio controls preload="metadata" src="${tierDir}/${code}_${label}.mp3?v=${cacheKey}"></audio>`;
         grid.appendChild(item);
       }
       app.appendChild(section);
