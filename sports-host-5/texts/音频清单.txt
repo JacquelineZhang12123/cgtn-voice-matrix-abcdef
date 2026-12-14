@@ -3,7 +3,7 @@
 E_1_zheng_qinwen_振奋鼓舞.mp3	63.312s
 E_2_kiptum_沉痛哀悼.mp3	36.816s
 E_3_uefa_fifa_严肃审慎.mp3	43.056s
-F_1_zheng_qinwen_振奋鼓舞.mp3	64.920s
+F_1_zheng_qinwen_振奋鼓舞.mp3	64.785s
 F_2_kiptum_沉痛哀悼.mp3	37.800s
 F_3_uefa_fifa_严肃审慎.mp3	42.696s
 G_1_zheng_qinwen_情绪加强版_balanced_clean.mp3	62.448s
