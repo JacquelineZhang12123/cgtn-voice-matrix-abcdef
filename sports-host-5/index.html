@@ -1,0 +1,496 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>1214 体育播客女主持 5.0 版｜G/F/E 音色审听</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #18212b;
+      --muted: #617080;
+      --line: #d9e1e8;
+      --paper: #ffffff;
+      --page: #f3f6f8;
+      --blue: #1557b0;
+      --blue-soft: #eaf2ff;
+      --red: #a9362b;
+      --red-soft: #fff0ed;
+      --green: #0b6b4f;
+      --green-soft: #e9f7f1;
+      --amber: #8a5a00;
+      --amber-soft: #fff8e6;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--page);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", sans-serif;
+      line-height: 1.6;
+    }
+    header {
+      padding: 34px clamp(18px, 5vw, 72px) 30px;
+      background: var(--paper);
+      border-bottom: 1px solid var(--line);
+    }
+    .header-inner, main, footer { max-width: 1320px; margin: 0 auto; }
+    .eyebrow {
+      margin: 0 0 10px;
+      color: var(--blue);
+      font-size: 13px;
+      font-weight: 750;
+      letter-spacing: .04em;
+      text-transform: uppercase;
+    }
+    h1 {
+      max-width: 920px;
+      margin: 0 0 12px;
+      font-size: clamp(28px, 4vw, 46px);
+      line-height: 1.14;
+      letter-spacing: -.02em;
+    }
+    .lede {
+      max-width: 920px;
+      margin: 0;
+      color: var(--muted);
+      font-size: 16px;
+    }
+    .system-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px;
+      margin-top: 22px;
+    }
+    .system-pill {
+      padding: 7px 11px;
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      background: #f8fafb;
+      color: #344252;
+      font-size: 13px;
+      font-weight: 650;
+    }
+    .system-pill.primary { border-color: #a8c7f4; background: var(--blue-soft); color: var(--blue); }
+    main { padding: 24px clamp(14px, 3vw, 36px) 54px; }
+    .notice {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+    .notice > div {
+      min-width: 0;
+      padding: 15px 16px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--paper);
+    }
+    .notice strong { display: block; margin-bottom: 4px; font-size: 14px; }
+    .notice p { margin: 0; color: var(--muted); font-size: 13px; line-height: 1.58; }
+    .story {
+      margin: 0 0 18px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--paper);
+      overflow: hidden;
+    }
+    .story-head {
+      display: grid;
+      grid-template-columns: 54px minmax(0, 1fr);
+      gap: 14px;
+      padding: 20px 22px 18px;
+      border-bottom: 1px solid var(--line);
+    }
+    .story-number {
+      display: grid;
+      place-items: center;
+      width: 44px;
+      height: 44px;
+      border-radius: 6px;
+      background: var(--ink);
+      color: #fff;
+      font-size: 18px;
+      font-weight: 800;
+    }
+    .story-title-row {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    h2 {
+      margin: 0;
+      font-size: clamp(19px, 2.3vw, 27px);
+      line-height: 1.3;
+      letter-spacing: -.01em;
+    }
+    .emotion-badge {
+      flex: 0 0 auto;
+      padding: 7px 10px;
+      border-radius: 6px;
+      font-size: 13px;
+      font-weight: 750;
+      white-space: nowrap;
+    }
+    .emotion-uplifting { background: var(--amber-soft); color: var(--amber); }
+    .emotion-somber { background: var(--red-soft); color: var(--red); }
+    .emotion-analytical { background: var(--blue-soft); color: var(--blue); }
+    .routing-note {
+      margin: 10px 0 0;
+      color: #435160;
+      font-size: 14px;
+    }
+    .routing-note strong { color: var(--ink); }
+    .story-body {
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr) minmax(360px, .9fr);
+      gap: 22px;
+      padding: 20px 22px 22px;
+    }
+    .copy-block h3, .audio-block h3 {
+      margin: 0 0 10px;
+      font-size: 14px;
+      color: #344252;
+    }
+    .script {
+      margin: 0;
+      color: #354454;
+      font-size: 14px;
+      line-height: 1.82;
+      white-space: pre-line;
+    }
+    .audio-list { display: grid; gap: 10px; }
+    .voice {
+      padding: 13px 14px;
+      border: 1px solid var(--line);
+      border-radius: 7px;
+      background: #fbfcfd;
+    }
+    .voice-top {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 7px;
+    }
+    .voice-name { font-size: 14px; font-weight: 780; }
+    .voice-meta { color: var(--muted); font-size: 12px; text-align: right; }
+    .voice-desc { margin: 0 0 9px; color: var(--muted); font-size: 12px; line-height: 1.5; }
+    audio { display: block; width: 100%; height: 40px; }
+    .download {
+      display: inline-block;
+      margin-top: 9px;
+      color: var(--blue);
+      font-size: 12px;
+      font-weight: 650;
+      text-decoration: none;
+    }
+    .download:hover { text-decoration: underline; }
+    .prosody-control {
+      margin: 2px 0 10px;
+      padding: 10px 0 8px;
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+    .prosody-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 3px;
+    }
+    .prosody-head label { font-size: 12px; font-weight: 760; color: #344252; }
+    .prosody-value { color: var(--amber); font-size: 12px; font-weight: 720; text-align: right; }
+    .prosody-slider {
+      width: 100%;
+      height: 20px;
+      margin: 0;
+      accent-color: #b57a16;
+      cursor: pointer;
+    }
+    .prosody-scale {
+      display: flex;
+      justify-content: space-between;
+      gap: 4px;
+      color: var(--muted);
+      font-size: 10px;
+      line-height: 1.3;
+    }
+    .method {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(280px, .65fr);
+      gap: 20px;
+      padding: 20px 22px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--paper);
+    }
+    .method h2 { margin-bottom: 9px; font-size: 20px; }
+    .method p, .method li { color: var(--muted); font-size: 13px; line-height: 1.7; }
+    .method ul { margin: 0; padding-left: 18px; }
+    footer {
+      padding: 0 clamp(18px, 5vw, 72px) 34px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+    @media (max-width: 860px) {
+      .notice, .story-body, .method { grid-template-columns: 1fr; }
+      .story-title-row { display: block; }
+      .emotion-badge { display: inline-block; margin-top: 10px; }
+    }
+    @media (max-width: 540px) {
+      header { padding-top: 25px; }
+      .story-head { grid-template-columns: 42px minmax(0, 1fr); padding: 17px 15px; gap: 10px; }
+      .story-number { width: 36px; height: 36px; font-size: 15px; }
+      .story-body, .method { padding: 16px 15px; }
+      .voice-top { display: block; }
+      .voice-meta { margin-top: 2px; text-align: left; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <p class="eyebrow">CGTN Sports Voice Lab · 2026-12-14 · V5.0</p>
+      <h1>1214 体育播客女主持 5.0 版｜G/F/E 音色审听</h1>
+      <p class="lede">这是女声主持播报模型 5.0 版审听页。页面将三条体育新闻的朗读文本与 G、F、E 三个女声音色放在同一屏内，G 另提供自然、轻微、适中、明显、高能、峰值六档音调可调。建议按 G → F → E 顺序试听，重点判断音色统一性、语速稳定性、重音自然度和句尾完整性。</p>
+      <div class="system-strip" aria-label="本次生成设置">
+        <a class="system-pill primary" href="download/1214-sports-host-5.zip">下载完整资料包（ZIP）</a>
+        <span class="system-pill primary">自然表达与语义重音：G 重点调整</span>
+        <span class="system-pill">G 权重：23 / 23 / 19 / 19 / 16</span>
+        <span class="system-pill">音色顺序：G → F → E</span>
+        <span class="system-pill">14 条审听音频</span>
+        <span class="system-pill">24 kHz / 单声道</span>
+        <span class="system-pill">-16 LUFS · 真峰值 ≤ -2 dBTP</span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="notice">
+      <div>
+        <strong>情绪不是人工填写</strong>
+        <p>系统根据正文事件、人物关系和结果自动输出情绪标签、语速与播报指令；标题和编辑标记不参与朗读。</p>
+      </div>
+      <div>
+        <strong>G 为独立五源音色</strong>
+        <p>G 只使用《1211 体育播客女主持测试资料》中的 1 至 5 号 MP3 独立融合，不包含 F 或 E；1、2 号权重各 23%，3、4 号各 19%，5 号 16%。</p>
+      </div>
+      <div>
+        <strong>呼吸、重音与完整度</strong>
+        <p>G 只保留可调音调档位。每档仅对少量重点短语做圆滑强调，原气口、辅音和其余语音不被重合成；首句前吸一口气，完整句之间只吸一声，末句后不追加吸气。</p>
+      </div>
+    </div>
+
+    <section class="story" id="story-1">
+      <div class="story-head">
+        <div class="story-number">01</div>
+        <div>
+          <div class="story-title-row">
+            <h2>Zheng Qinwen claims maiden WTA 1000 title at China Open</h2>
+            <span class="emotion-badge emotion-uplifting">模型判定：振奋鼓舞</span>
+          </div>
+          <p class="routing-note"><strong>自动路由：</strong>uplifting · 约 148–150 wpm、气口和句子完整度锁定 · 可调档位只增加重点短语的音调强调，不改变整体响度或重新生成语音主体。</p>
+        </div>
+      </div>
+      <div class="story-body">
+        <div class="copy-block">
+          <h3>朗读正文</h3>
+          <p class="script">China's Zheng Qinwen captured the women's singles title at the 2026 China Open on Sunday, defeating fourth-seeded Russian Mirra Andreeva 7-5, 6-4 in the final to claim her maiden WTA 1000 crown.
+The victory also made Zheng the first Chinese player to win the singles title at the China Open.
+The Olympic champion reached the quarterfinals as a qualifier at the US Open and is now the lowest ranked player and first wildcard to reach the final in Beijing.
+Since winning Olympic gold at the Paris 2024 Games, a persistent right elbow injury has disrupted Zheng's career, and required surgery in July 2025.
+Her ranking subsequently fell from a career-high No. 4 in 2024 to as low as No. 160 in mid-June.
+The victory earned Zheng 1,000 ranking points and over 1.1 million U.S. dollars in prize money, lifting her to No. 23 in the live WTA rankings.</p>
+        </div>
+        <div class="audio-block">
+          <h3>音色试听 · G → G 音调档位（清洁重构版） → F → E</h3>
+          <div class="audio-list">
+            <div class="voice">
+              <div class="voice-top"><span class="voice-name">G · 中国女主播</span><span class="voice-meta">62.4 s · 第 2 句 1.1×</span></div>
+              <p class="voice-desc">第 2 句“The victory also made Zheng…”只提速到 1.1×，句后吸气和其他句子保持原样；Open 与 July 2025 的尾音完整释放。</p>
+              <audio controls preload="metadata" src="audio/G_1_zheng_qinwen_振奋鼓舞.mp3?v=20261214_g1_sentence2_110x_v1"></audio>
+              <a class="download" href="audio/G_1_zheng_qinwen_振奋鼓舞.mp3?v=20261214_g1_sentence2_110x_v1" download>下载 G</a>
+            </div>
+            <div class="voice">
+              <div class="voice-top"><span class="voice-name">G · 中国女主播 · 音调档位（清洁版）</span><span class="voice-meta">62.4 s · 音调起伏可调</span></div>
+              <p class="voice-desc">只对少量重点短语做圆滑的音高强调，气口、辅音和其余语音保持原录音，不再整段重合成。五档均重新检查电流感、噪声、削波和词尾完整度。</p>
+              <div class="prosody-control">
+                <div class="prosody-head">
+                  <label for="g1-prosody">音调起伏</label>
+                  <span class="prosody-value" id="g1-prosody-value">适中 · 重点 +1.2 半音</span>
+                </div>
+                <input class="prosody-slider" id="g1-prosody" type="range" min="0" max="5" step="1" value="2" aria-label="G 情绪加强版音调起伏" aria-valuetext="适中，重点强调 1.2 半音">
+                <div class="prosody-scale" aria-hidden="true"><span>自然</span><span>轻微</span><span>适中</span><span>明显</span><span>高能</span><span>峰值</span></div>
+              </div>
+              <audio id="g1-prosody-audio" controls preload="metadata" src="audio/G_1_zheng_qinwen_情绪加强版_balanced_clean.mp3?v=20261214_g1_clean_levels_v1"></audio>
+              <a class="download" id="g1-prosody-download" href="audio/G_1_zheng_qinwen_情绪加强版_balanced_clean.mp3?v=20261214_g1_clean_levels_v1" download="G_1_zheng_qinwen_情绪加强版_balanced_clean.mp3">下载当前档位</a>
+            </div>
+            <div class="voice">
+              <div class="voice-top"><span class="voice-name">F · 欧美女主播</span><span class="voice-meta">64.9 s · 末词完整释放</span></div>
+              <p class="voice-desc">保留第一句与 Sunday → defeating 的自然衔接；July 2025 的末词完整释放后再换气，不再提前截断。</p>
+              <audio controls preload="metadata" src="audio/F_1_zheng_qinwen_振奋鼓舞.mp3?v=20261214_feg_2025_release_v1"></audio>
+              <a class="download" href="audio/F_1_zheng_qinwen_振奋鼓舞.mp3?v=20261214_feg_2025_release_v1" download>下载 F</a>
+            </div>
+            <div class="voice">
+              <div class="voice-top"><span class="voice-name">E · CGTN 中国+英国女主播</span><span class="voice-meta">63.3 s</span></div>
+              <p class="voice-desc">由部门女主持与电视节目女主持素材融合形成的表达版本。</p>
+              <audio controls preload="metadata" src="audio/E_1_zheng_qinwen_振奋鼓舞.mp3?v=20261214_natural_emphasis_v2"></audio>
+              <a class="download" href="audio/E_1_zheng_qinwen_振奋鼓舞.mp3?v=20261214_natural_emphasis_v2" download>下载 E</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="story" id="story-2">
+      <div class="story-head">
+        <div class="story-number">02</div>
+        <div>
+          <div class="story-title-row">
+            <h2>Marathon record-holder Kiptum dies in car accident at age 24</h2>
+            <span class="emotion-badge emotion-somber">模型判定：沉痛哀悼</span>
+          </div>
+          <p class="routing-note"><strong>自动路由：</strong>somber · 仅在死亡、年龄、教练遇难、世界纪录和两小时关口做克制重音；整体流速略提，但句尾仍保持沉痛收束。</p>
+        </div>
+      </div>
+      <div class="story-body">
+        <div class="copy-block">
+          <h3>朗读正文</h3>
+          <p class="script">Marathon world record-holder Kelvin Kiptum died in a road traffic accident at the age of 24.
+Kiptum was driving from Kaptagat to Eldoret in western Kenya when his car rolled.
+His Rwandan coach was also killed while a woman passenger was injured.
+Kiptum ran a world record 2 hours and 35 seconds in Chicago last October.
+He was competing in only his third marathon.
+Kiptum had announced he would attempt in April to become the first man to run an official marathon under the two-hour mark.</p>
+        </div>
+        <div class="audio-block">
+          <h3>音色试听 · G → F → E</h3>
+          <div class="audio-list">
+            <div class="voice">
+              <div class="voice-top"><span class="voice-name">G · 中国女主播</span><span class="voice-meta">37.8 s · 跟随 F</span></div>
+              <p class="voice-desc">按 F 的停顿、速度与重音结构归一；开头吸气后直接入句，哀悼语气保持克制，不额外拖长。</p>
+              <audio controls preload="metadata" src="audio/G_2_kiptum_沉痛哀悼.mp3?v=20261214_round2_feg_v17"></audio>
+              <a class="download" href="audio/G_2_kiptum_沉痛哀悼.mp3?v=20261214_round2_feg_v17" download>下载 G</a>
+            </div>
+            <div class="voice">
+              <div class="voice-top"><span class="voice-name">F · 欧美女主播</span><span class="voice-meta">37.8 s · 开头修复</span></div>
+              <p class="voice-desc">保留已通过验收的停顿、重音、语音语调与速度，仅去掉开头吸气后的长空白，让吸气后直接进入首句。</p>
+              <audio controls preload="metadata" src="audio/F_2_kiptum_沉痛哀悼.mp3?v=20261214_round2_feg_v16"></audio>
+              <a class="download" href="audio/F_2_kiptum_沉痛哀悼.mp3?v=20261214_round2_feg_v16" download>下载 F</a>
+            </div>
+            <div class="voice">
+              <div class="voice-top"><span class="voice-name">E · CGTN 中国+英国女主播</span><span class="voice-meta">36.7 s · 气口收紧</span></div>
+              <p class="voice-desc">自然哀悼版：仅缩短 Kiptum 与 died、Kenya 与 when、killed 与 while 三处过长空白，其他语气、重音和吸气保持不变。</p>
+              <audio controls preload="metadata" src="audio/E_2_kiptum_沉痛哀悼.mp3?v=20261214_final_pacing_v1"></audio>
+              <a class="download" href="audio/E_2_kiptum_沉痛哀悼.mp3?v=20261214_final_pacing_v1" download>下载 E</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="story" id="story-3">
+      <div class="story-head">
+        <div class="story-number">03</div>
+        <div>
+          <div class="story-title-row">
+            <h2>UEFA threatens FIFA boycott over World Cup investment plan</h2>
+            <span class="emotion-badge emotion-analytical">模型判定：严肃审慎</span>
+          </div>
+          <p class="routing-note"><strong>自动路由：</strong>serious_analytical · 重点落在 boycott、World Cup、deal、stake 与 Kushner；动作和利益关系加重，程序性背景词快速带过。</p>
+        </div>
+      </div>
+      <div class="story-body">
+        <div class="copy-block">
+          <h3>朗读正文</h3>
+          <p class="script">European football's governing body, UEFA, has voted to boycott FIFA competitions, including the World Cup, if FIFA moves ahead with plans to sell a stake in a new commercial subsidiary to private investors.
+The unanimous vote by UEFA's member federations comes in protest against FIFA President Gianni Infantino's proposal to spin off the governing body's commercial operations in a 20-billion-dollar deal, with a 20 percent stake to be sold to private investors.
+The proposed lead investor is a New York venture capital firm founded by Joshua Kushner, the brother of Jared Kushner, U.S. President Donald Trump's son-in-law.</p>
+        </div>
+        <div class="audio-block">
+          <h3>音色试听 · G → F → E</h3>
+          <div class="audio-list">
+            <div class="voice">
+              <div class="voice-top"><span class="voice-name">G · 中国女主播</span><span class="voice-meta">40.3 s · 整篇重生成</span></div>
+              <p class="voice-desc">G 第三段从整篇正文重新合成，再统一加入自然气口与母带处理；FIFA competitions → including the World Cup 不再依赖旧片段拼接。</p>
+              <audio controls preload="metadata" src="audio/G_3_uefa_fifa_严肃审慎.mp3?v=20261214_g3_full_story_regen_v1"></audio>
+              <a class="download" href="audio/G_3_uefa_fifa_严肃审慎.mp3?v=20261214_g3_full_story_regen_v1" download>下载 G</a>
+            </div>
+            <div class="voice">
+              <div class="voice-top"><span class="voice-name">F · 欧美女主播</span><span class="voice-meta">42.6 s · 尾句稳态</span></div>
+              <p class="voice-desc">保留原音高、重音和吸气；仅将两句末尾的 private investors 放慢到稳定语速，避免句尾突然压缩。</p>
+              <audio controls preload="metadata" src="audio/F_3_uefa_fifa_严肃审慎.mp3?v=20261214_story3_transition_tail_v1"></audio>
+              <a class="download" href="audio/F_3_uefa_fifa_严肃审慎.mp3?v=20261214_story3_transition_tail_v1" download>下载 F</a>
+            </div>
+            <div class="voice">
+              <div class="voice-top"><span class="voice-name">E · CGTN 中国+英国女主播</span><span class="voice-meta">43.0 s · 尾句稳态</span></div>
+              <p class="voice-desc">保留原有气口与重音；将两句末尾的 private investors 局部放慢，避免结尾突然加速，其他段落不变。</p>
+              <audio controls preload="metadata" src="audio/E_3_uefa_fifa_严肃审慎.mp3?v=20261214_story3_transition_tail_v1"></audio>
+              <a class="download" href="audio/E_3_uefa_fifa_严肃审慎.mp3?v=20261214_story3_transition_tail_v1" download>下载 E</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="method">
+      <div>
+        <h2>本次自动处理逻辑</h2>
+        <p>模型先判断每篇正文的主情绪，再用 128 字符以内的短指令明确真正需要重读的内容。普通连接词保持轻快，重点短语只做一次局部音高和时长处理。</p>
+      </div>
+      <div>
+        <ul>
+          <li>标题只显示，不朗读。</li>
+          <li>每篇首句前单次吸气。</li>
+          <li>完整句之间单次吸气，末句后不吸气。</li>
+          <li>空气口不切断最后一词的辅音释放。</li>
+          <li>重点词只做局部重音，不使用整体升调或逐词重读。</li>
+          <li>统一响度与峰值，不做逐句拉伸。</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    本地审听版 · 音频文件位于同一目录下的「音频」文件夹。
+  </footer>
+  <script>
+    (() => {
+      const slider = document.getElementById('g1-prosody');
+      const audio = document.getElementById('g1-prosody-audio');
+      const download = document.getElementById('g1-prosody-download');
+      const valueLabel = document.getElementById('g1-prosody-value');
+      if (!slider || !audio || !download || !valueLabel) return;
+
+      const levels = [
+        { label: '自然', span: '原声', file: 'G_1_zheng_qinwen_振奋鼓舞.mp3', option: 'natural' },
+        { label: '轻微', span: '重点 +0.9 半音', file: 'G_1_zheng_qinwen_情绪加强版_soft_clean.mp3', option: 'soft' },
+        { label: '适中', span: '重点 +1.2 半音', file: 'G_1_zheng_qinwen_情绪加强版_balanced_clean.mp3', option: 'balanced' },
+        { label: '明显', span: '重点 +1.4 半音', file: 'G_1_zheng_qinwen_情绪加强版_moderate_clean.mp3', option: 'moderate' },
+        { label: '高能', span: '重点 +1.6 半音', file: 'G_1_zheng_qinwen_情绪加强版_strong_clean.mp3', option: 'strong' },
+        { label: '峰值', span: '重点 +1.8 半音', file: 'G_1_zheng_qinwen_情绪加强版_peak_clean.mp3', option: 'peak' }
+      ];
+
+      const applyLevel = () => {
+        const level = levels[Number(slider.value)] || levels[2];
+        const url = `audio/${level.file}?v=20261214_g1_clean_levels_v1`;
+        audio.pause();
+        audio.src = url;
+        audio.load();
+        download.href = url;
+        download.download = level.option === 'natural'
+          ? 'G_1_zheng_qinwen_振奋鼓舞.mp3'
+          : `G_1_zheng_qinwen_情绪加强版_${level.option}_clean.mp3`;
+        valueLabel.textContent = `${level.label} · ${level.span}`;
+        slider.setAttribute('aria-valuetext', `${level.label}，${level.span}`);
+      };
+
+      slider.addEventListener('input', applyLevel);
+      applyLevel();
+    })();
+  </script>
+</body>
+</html>
