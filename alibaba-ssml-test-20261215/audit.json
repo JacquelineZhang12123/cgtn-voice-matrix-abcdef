@@ -1,0 +1,925 @@
+{
+  "purpose": "audit direct model output for the independent Bailian syntax test",
+  "model": "qwen-audio-3.1-tts-plus",
+  "record_count": 18,
+  "records": [
+    {
+      "voice": "G",
+      "story": 1,
+      "mode": "tag",
+      "filename": "G_1_zheng_qinwen_振奋鼓舞_情绪标签版.mp3",
+      "sha256": "579cd2a5977fac265c42951a946196184ce5cc718059c0b6738cd09bb826532b",
+      "duration_seconds": 67.968,
+      "expected_words": 155,
+      "heard_words": 155,
+      "words_per_minute": 136.83,
+      "word_similarity": 0.9548,
+      "control_words_leaked": [],
+      "segment_count": 12,
+      "inter_segment_gaps_seconds": [
+        0.46,
+        0.0,
+        1.02,
+        0.0,
+        1.12,
+        0.0,
+        1.04,
+        0.0,
+        1.42,
+        0.88,
+        0.0
+      ],
+      "transcript": "China's Zheng Qinwen captured the women's singles title at the 2026 China Open on Sunday, defeating fourth-seated Russian Mira Andreeva 7-5, 6-4 in the final to claim her maiden WTA 1000 crown. The victory also made Zheng, the first Chinese player, to win the singles title at the China Open. The Olympic champion reached the quarterfinals as a qualifier at the U.S. Open and is now the lowest-ranked player and first wildcard to reach the final in Beijing. Since winning Olympic gold at the Paris 2024 Games, a persistent right elbow injury has disrupted Zheng Qinwen's career and required surgery in July 2025. Her ranking subsequently fell from a career-high No. 4 in 2024 to as low as No. 160 in mid-June. The victory earned Zheng 1000 ranking points and over US$1.1 million in prize money, lifting her to No. 23 in the live WTA rankings.",
+      "differences": [
+        {
+          "kind": "replace",
+          "expected": "seeded",
+          "heard": "seated"
+        },
+        {
+          "kind": "replace",
+          "expected": "mirra",
+          "heard": "mira"
+        },
+        {
+          "kind": "replace",
+          "expected": "us",
+          "heard": "u s"
+        },
+        {
+          "kind": "replace",
+          "expected": "zheng's",
+          "heard": "zheng qinwen's"
+        },
+        {
+          "kind": "insert",
+          "expected": "",
+          "heard": "us"
+        },
+        {
+          "kind": "delete",
+          "expected": "u s dollars",
+          "heard": ""
+        }
+      ]
+    },
+    {
+      "voice": "G",
+      "story": 1,
+      "mode": "instruction",
+      "filename": "G_1_zheng_qinwen_振奋鼓舞_指令版.mp3",
+      "sha256": "5ebf03f350a6ac216029ea7b151a099024ee14008d294d2e7566791b77b69fc4",
+      "duration_seconds": 67.248,
+      "expected_words": 155,
+      "heard_words": 155,
+      "words_per_minute": 138.29,
+      "word_similarity": 0.9161,
+      "control_words_leaked": [],
+      "segment_count": 13,
+      "inter_segment_gaps_seconds": [
+        0.48,
+        0.0,
+        0.94,
+        0.0,
+        0.68,
+        0.0,
+        1.2,
+        0.0,
+        1.18,
+        0.58,
+        1.0,
+        0.0
+      ],
+      "transcript": "China's Jiang Qinwen captured the women's singles title at the 2026 China Open on Sunday, defeating fourth-seated Russian Mira Andreeva, 7-5, 6-4 in the final, to claim her maiden WTA 1000 crown. The victory also made Jiang the first Chinese player to win the singles title at the China Open. The Olympic champion reached the quarterfinals as a qualifier at the U.S. Open, and is now the lowest-ranked player and first wildcard to reach the final in Beijing. Since winning Olympic gold at the Paris 2024 Games, a persistent right elbow injury has disrupted Jiang Qinwen's career and required surgery in July 2025. Her ranking subsequently fell from a career-high number 4 in 2024 to as low as number 160 in mid-June. The victory earned Jiang 1000 ranking points and over US$1.1 million in prize money, lifting her to number 23 in the live WTA rankings.",
+      "differences": [
+        {
+          "kind": "replace",
+          "expected": "zheng",
+          "heard": "jiang"
+        },
+        {
+          "kind": "replace",
+          "expected": "seeded",
+          "heard": "seated"
+        },
+        {
+          "kind": "replace",
+          "expected": "mirra",
+          "heard": "mira"
+        },
+        {
+          "kind": "replace",
+          "expected": "zheng",
+          "heard": "jiang"
+        },
+        {
+          "kind": "replace",
+          "expected": "us",
+          "heard": "u s"
+        },
+        {
+          "kind": "replace",
+          "expected": "zheng's",
+          "heard": "jiang qinwen's"
+        },
+        {
+          "kind": "replace",
+          "expected": "no",
+          "heard": "number"
+        },
+        {
+          "kind": "replace",
+          "expected": "no",
+          "heard": "number"
+        },
+        {
+          "kind": "replace",
+          "expected": "zheng",
+          "heard": "jiang"
+        },
+        {
+          "kind": "insert",
+          "expected": "",
+          "heard": "us"
+        },
+        {
+          "kind": "delete",
+          "expected": "u s dollars",
+          "heard": ""
+        },
+        {
+          "kind": "replace",
+          "expected": "no",
+          "heard": "number"
+        }
+      ]
+    },
+    {
+      "voice": "G",
+      "story": 2,
+      "mode": "tag",
+      "filename": "G_2_kiptum_沉痛哀悼_情绪标签版.mp3",
+      "sha256": "81b69e95f406ed350312729ac391eb576be9bbab33cd080053f8ede85da484eb",
+      "duration_seconds": 37.56,
+      "expected_words": 88,
+      "heard_words": 88,
+      "words_per_minute": 140.58,
+      "word_similarity": 1.0,
+      "control_words_leaked": [],
+      "segment_count": 7,
+      "inter_segment_gaps_seconds": [
+        1.26,
+        1.12,
+        1.02,
+        1.38,
+        0.76,
+        0.0
+      ],
+      "transcript": "Marathon world record holder Kelvin Kiptum died in a road traffic accident at the age of 24. Kiptum was driving from Kaptagat to Eldoret in western Kenya when his car rolled. His Rwandan coach was also killed while a woman passenger was injured. Kiptum ran a world record 2 hours and 35 seconds in Chicago last October. He was competing in only his third marathon. Kiptum had announced he would attempt in April to become the first man to run an official marathon under the two-hour mark.",
+      "differences": []
+    },
+    {
+      "voice": "G",
+      "story": 2,
+      "mode": "instruction",
+      "filename": "G_2_kiptum_沉痛哀悼_指令版.mp3",
+      "sha256": "9ef26b37bbf530fa7566276e706b53bbfebb8969475d4e77afd408ce3aef801c",
+      "duration_seconds": 38.616,
+      "expected_words": 88,
+      "heard_words": 88,
+      "words_per_minute": 136.73,
+      "word_similarity": 0.9773,
+      "control_words_leaked": [],
+      "segment_count": 8,
+      "inter_segment_gaps_seconds": [
+        0.0,
+        1.38,
+        1.04,
+        1.24,
+        1.0,
+        1.34,
+        0.0
+      ],
+      "transcript": "Marathon world record holder Kelvin Kiptum died in a road traffic accident at the age of 24. Kiptum was driving from Kaptigat to Eldoret in western Kenya when his car rolled. His Rwandan coach was also killed, while a woman passenger was injured. Kiptum ran a world record 2 hours and 35 seconds in Chicago last October. He was competing in only his third marathon. Kiptum had announced he would attempt in April to become the first man to run an official marathon under the 2-hour mark.",
+      "differences": [
+        {
+          "kind": "replace",
+          "expected": "kaptagat",
+          "heard": "kaptigat"
+        },
+        {
+          "kind": "replace",
+          "expected": "two",
+          "heard": "2"
+        }
+      ]
+    },
+    {
+      "voice": "G",
+      "story": 3,
+      "mode": "tag",
+      "filename": "G_3_uefa_fifa_严肃审慎_情绪标签版.mp3",
+      "sha256": "6246e3d36009777c8c052a704c997b7b93bb592762c89b5ae6e7a5705146aa39",
+      "duration_seconds": 42.288,
+      "expected_words": 102,
+      "heard_words": 100,
+      "words_per_minute": 144.72,
+      "word_similarity": 0.9703,
+      "control_words_leaked": [],
+      "segment_count": 8,
+      "inter_segment_gaps_seconds": [
+        0.0,
+        0.0,
+        0.86,
+        0.0,
+        0.0,
+        1.26,
+        0.0
+      ],
+      "transcript": "European football's governing body, YEFA, has voted to boycott FIFA competitions, including the World Cup, if FIFA moves ahead with plans to sell a stake in a new commercial subsidiary to private investors. The unanimous vote by UIFA's member federations comes in protest against FIFA president Gianni Infantino's proposal to spin off the governing body's commercial operations in a $20 billion deal with a 20% stake to be sold to private investors. The proposed lead investor is a New York venture capital firm founded by Joshua Kushner, the brother of Jared Kushner, U.S. President Donald Trump's son-in-law.",
+      "differences": [
+        {
+          "kind": "replace",
+          "expected": "uefa",
+          "heard": "yefa"
+        },
+        {
+          "kind": "replace",
+          "expected": "uefa's",
+          "heard": "uifa's"
+        },
+        {
+          "kind": "delete",
+          "expected": "dollar",
+          "heard": ""
+        },
+        {
+          "kind": "delete",
+          "expected": "percent",
+          "heard": ""
+        }
+      ]
+    },
+    {
+      "voice": "G",
+      "story": 3,
+      "mode": "instruction",
+      "filename": "G_3_uefa_fifa_严肃审慎_指令版.mp3",
+      "sha256": "102b98d670f15196e56b9adfa6fc1802f6a13d953454ad42419a49a77797465a",
+      "duration_seconds": 40.92,
+      "expected_words": 102,
+      "heard_words": 102,
+      "words_per_minute": 149.56,
+      "word_similarity": 0.9608,
+      "control_words_leaked": [],
+      "segment_count": 8,
+      "inter_segment_gaps_seconds": [
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.16,
+        0.0
+      ],
+      "transcript": "European football's governing body, Yu Eifu, has voted to boycott FIFA competitions, including the World Cup, if FIFA moves ahead with plans to sell a stake in a new commercial subsidiary to private investors. The unanimous vote by Yu Eifu's member federations comes in protest against FIFA President Gianni Infantino's proposal to spin off the governing body's commercial operations in a $20 billion deal with a 20% stake to be sold to private investors. The proposed lead investor is a New York venture capital firm founded by Joshua Kushner, the brother of Jared Kushner, U.S. President Donald Trump's son-in-law.",
+      "differences": [
+        {
+          "kind": "replace",
+          "expected": "uefa",
+          "heard": "yu eifu"
+        },
+        {
+          "kind": "replace",
+          "expected": "uefa's",
+          "heard": "yu eifu's"
+        },
+        {
+          "kind": "delete",
+          "expected": "dollar",
+          "heard": ""
+        },
+        {
+          "kind": "delete",
+          "expected": "percent",
+          "heard": ""
+        }
+      ]
+    },
+    {
+      "voice": "F",
+      "story": 1,
+      "mode": "tag",
+      "filename": "F_1_zheng_qinwen_振奋鼓舞_情绪标签版.mp3",
+      "sha256": "395e89d7016ca10b32d7ed60631c4b452677d5601c9bcbb50fdd8e4e7ef5176e",
+      "duration_seconds": 68.688,
+      "expected_words": 155,
+      "heard_words": 155,
+      "words_per_minute": 135.39,
+      "word_similarity": 0.9484,
+      "control_words_leaked": [],
+      "segment_count": 13,
+      "inter_segment_gaps_seconds": [
+        0.38,
+        0.0,
+        1.22,
+        0.0,
+        0.98,
+        0.0,
+        1.16,
+        0.0,
+        1.18,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "transcript": "China's Zheng Qinwen captured the women's singles title at the 2026 China Open on Sunday, defeating fourth-seated Russian Mira Andrieva 7-5, 6-4 in the final to claim her maiden WTA 1000 crown. The victory also made Zheng the first Chinese player to win the singles title at the China Open. The Olympic champion reached the quarterfinals as a qualifier at the U.S. Open and is now the lowest ranked player and first wildcard to reach the final in Beijing. Since winning Olympic gold at the Paris 2024 Games, a persistent right elbow injury has disrupted Zheng Qinwen's career and required surgery in July 2025. Her ranking subsequently fell from a career high No. 4 in 2024 to as low as No. 160 in mid-June. The victory earned Zheng 1000 ranking points and over US$1.1 million in prize money, lifting her to No. 23 in the live WTA rankings.",
+      "differences": [
+        {
+          "kind": "replace",
+          "expected": "seeded",
+          "heard": "seated"
+        },
+        {
+          "kind": "replace",
+          "expected": "mirra andreeva",
+          "heard": "mira andrieva"
+        },
+        {
+          "kind": "replace",
+          "expected": "us",
+          "heard": "u s"
+        },
+        {
+          "kind": "replace",
+          "expected": "zheng's",
+          "heard": "zheng qinwen's"
+        },
+        {
+          "kind": "insert",
+          "expected": "",
+          "heard": "us"
+        },
+        {
+          "kind": "delete",
+          "expected": "u s dollars",
+          "heard": ""
+        }
+      ]
+    },
+    {
+      "voice": "F",
+      "story": 1,
+      "mode": "instruction",
+      "filename": "F_1_zheng_qinwen_振奋鼓舞_指令版.mp3",
+      "sha256": "84fe774d1060b814949270f6f1409d79234a64bd8b833c971c847d075d486542",
+      "duration_seconds": 66.12,
+      "expected_words": 155,
+      "heard_words": 156,
+      "words_per_minute": 140.65,
+      "word_similarity": 0.926,
+      "control_words_leaked": [],
+      "segment_count": 10,
+      "inter_segment_gaps_seconds": [
+        0.42,
+        1.04,
+        0.88,
+        0.0,
+        1.32,
+        0.4,
+        1.22,
+        1.0,
+        0.28
+      ],
+      "transcript": "China's Zheng Qinwen captured the women's singles title at the 2026 China Open on Sunday, defeating fourth-seated Russian Mira Andreeva 7-5, 6-4 in the final to claim her maiden WTA 1000 crown. The victory also made Zheng the first Chinese player to win the singles title at the China Open. The Olympic champion reached the quarterfinals as a qualifier at the U.S. Open and is now the lowest-ranked player and first wild card to reach the final in Beijing. Since winning Olympic gold at the Paris 2024 Games, a persistent right elbow injury has disrupted Zheng Qinwen's career and required surgery in July 2025. Her ranking subsequently fell from a career-high number 4 in 2024 to as low as number 160 in mid-June. The victory earned Zheng 1000 ranking points and over US$1.1 million in prize money, lifting her to number 23 in the live WTA rankings.",
+      "differences": [
+        {
+          "kind": "replace",
+          "expected": "seeded",
+          "heard": "seated"
+        },
+        {
+          "kind": "replace",
+          "expected": "mirra",
+          "heard": "mira"
+        },
+        {
+          "kind": "replace",
+          "expected": "us",
+          "heard": "u s"
+        },
+        {
+          "kind": "replace",
+          "expected": "wildcard",
+          "heard": "wild card"
+        },
+        {
+          "kind": "replace",
+          "expected": "zheng's",
+          "heard": "zheng qinwen's"
+        },
+        {
+          "kind": "replace",
+          "expected": "no",
+          "heard": "number"
+        },
+        {
+          "kind": "replace",
+          "expected": "no",
+          "heard": "number"
+        },
+        {
+          "kind": "insert",
+          "expected": "",
+          "heard": "us"
+        },
+        {
+          "kind": "delete",
+          "expected": "u s dollars",
+          "heard": ""
+        },
+        {
+          "kind": "replace",
+          "expected": "no",
+          "heard": "number"
+        }
+      ]
+    },
+    {
+      "voice": "F",
+      "story": 2,
+      "mode": "tag",
+      "filename": "F_2_kiptum_沉痛哀悼_情绪标签版.mp3",
+      "sha256": "708ea9a6bd4895ec27f3ccea2ab3a3d9c1bbe8e9769061f4986217df4a8633c9",
+      "duration_seconds": 36.936,
+      "expected_words": 88,
+      "heard_words": 88,
+      "words_per_minute": 142.95,
+      "word_similarity": 0.9773,
+      "control_words_leaked": [],
+      "segment_count": 6,
+      "inter_segment_gaps_seconds": [
+        1.3,
+        0.0,
+        0.0,
+        0.96,
+        0.0
+      ],
+      "transcript": "Marathon world record holder Kelvin Kiptum died in a road traffic accident at the age of 24. Kiptum was driving from Kapteget to Eldoret in western Kenya when his car rolled. His Rwandan coach was also killed while a woman passenger was injured. Kiptum ran a world record two hours and 35 seconds in Chicago last October. He was competing in only his third marathon. Kiptum had announced he would attempt in April to become the first man to run an official marathon under the two-hour mark.",
+      "differences": [
+        {
+          "kind": "replace",
+          "expected": "kaptagat",
+          "heard": "kapteget"
+        },
+        {
+          "kind": "replace",
+          "expected": "2",
+          "heard": "two"
+        }
+      ]
+    },
+    {
+      "voice": "F",
+      "story": 2,
+      "mode": "instruction",
+      "filename": "F_2_kiptum_沉痛哀悼_指令版.mp3",
+      "sha256": "74219b9a294d6298df7fec65be6796ff232ea6ea3fdc7dcd8dbabf6be241fe39",
+      "duration_seconds": 38.376,
+      "expected_words": 88,
+      "heard_words": 88,
+      "words_per_minute": 137.59,
+      "word_similarity": 0.9886,
+      "control_words_leaked": [],
+      "segment_count": 7,
+      "inter_segment_gaps_seconds": [
+        1.42,
+        0.94,
+        1.34,
+        0.96,
+        1.32,
+        0.0
+      ],
+      "transcript": "Marathon world record holder Kelvin Kiptum died in a road traffic accident at the age of 24. Kiptum was driving from Kaptagat to Eldoret in western Kenya when his car rolled. His Rwandan coach was also killed while a woman passenger was injured. Kiptum ran a world record two hours and 35 seconds in Chicago last October. He was competing in only his third marathon. Kiptum had announced he would attempt in April to become the first man to run an official marathon under the two-hour mark.",
+      "differences": [
+        {
+          "kind": "replace",
+          "expected": "2",
+          "heard": "two"
+        }
+      ]
+    },
+    {
+      "voice": "F",
+      "story": 3,
+      "mode": "tag",
+      "filename": "F_3_uefa_fifa_严肃审慎_情绪标签版.mp3",
+      "sha256": "929281da83c4083a69330aeec22898c58559963b9490a6151dbf4299573e09bf",
+      "duration_seconds": 43.392,
+      "expected_words": 102,
+      "heard_words": 100,
+      "words_per_minute": 141.04,
+      "word_similarity": 0.9703,
+      "control_words_leaked": [],
+      "segment_count": 16,
+      "inter_segment_gaps_seconds": [
+        0.26,
+        0.22,
+        0.32,
+        0.0,
+        1.2,
+        0.0,
+        0.1,
+        0.0,
+        0.0,
+        0.0,
+        1.34,
+        0.0,
+        0.0,
+        0.46,
+        0.48
+      ],
+      "transcript": "European football's governing body, UAFA, has voted to boycott FIFA competitions, including the World Cup, if FIFA moves ahead with plans to sell a stake in a new commercial subsidiary to private investors. The unanimous vote by UAFA's member federations comes in protest against FIFA president, Gianni Infantino's proposal to spin off the governing body's commercial operations in a $20 billion deal with a 20% stake to be sold to private investors. The proposed lead investor is a New York venture capital firm founded by Joshua Kushner, the brother of Jared Kushner, U.S. President Donald Trump's son-in-law.",
+      "differences": [
+        {
+          "kind": "replace",
+          "expected": "uefa",
+          "heard": "uafa"
+        },
+        {
+          "kind": "replace",
+          "expected": "uefa's",
+          "heard": "uafa's"
+        },
+        {
+          "kind": "delete",
+          "expected": "dollar",
+          "heard": ""
+        },
+        {
+          "kind": "delete",
+          "expected": "percent",
+          "heard": ""
+        }
+      ]
+    },
+    {
+      "voice": "F",
+      "story": 3,
+      "mode": "instruction",
+      "filename": "F_3_uefa_fifa_严肃审慎_指令版.mp3",
+      "sha256": "deaf80a3cfea6dab586e432a0fca972fc5dba6da4683a0cd96d945afa52ec55d",
+      "duration_seconds": 42.048,
+      "expected_words": 102,
+      "heard_words": 102,
+      "words_per_minute": 145.55,
+      "word_similarity": 0.9608,
+      "control_words_leaked": [],
+      "segment_count": 8,
+      "inter_segment_gaps_seconds": [
+        0.0,
+        0.0,
+        0.98,
+        0.0,
+        0.0,
+        1.06,
+        0.0
+      ],
+      "transcript": "European football's governing body, Yu Eifu, has voted to boycott FIFA competitions, including the World Cup, if FIFA moves ahead with plans to sell a stake in a new commercial subsidiary to private investors. The unanimous vote by Yu Eifu's member federations comes in protest against FIFA President Gianni Infantino's proposal to spin off the governing body's commercial operations in a $20 billion deal, with a 20% stake to be sold to private investors. The proposed lead investor is a New York venture capital firm founded by Joshua Kushner, the brother of Jared Kushner, U.S. President Donald Trump's son-in-law.",
+      "differences": [
+        {
+          "kind": "replace",
+          "expected": "uefa",
+          "heard": "yu eifu"
+        },
+        {
+          "kind": "replace",
+          "expected": "uefa's",
+          "heard": "yu eifu's"
+        },
+        {
+          "kind": "delete",
+          "expected": "dollar",
+          "heard": ""
+        },
+        {
+          "kind": "delete",
+          "expected": "percent",
+          "heard": ""
+        }
+      ]
+    },
+    {
+      "voice": "E",
+      "story": 1,
+      "mode": "tag",
+      "filename": "E_1_zheng_qinwen_振奋鼓舞_情绪标签版.mp3",
+      "sha256": "7eb1469815f724a5ab482e933964bb78a24f3ea905cac69c6181cb535f3ddcd9",
+      "duration_seconds": 66.456,
+      "expected_words": 155,
+      "heard_words": 156,
+      "words_per_minute": 139.94,
+      "word_similarity": 0.9196,
+      "control_words_leaked": [],
+      "segment_count": 13,
+      "inter_segment_gaps_seconds": [
+        0.48,
+        0.0,
+        1.34,
+        0.0,
+        1.14,
+        0.0,
+        1.04,
+        0.0,
+        1.46,
+        0.0,
+        0.92,
+        0.0
+      ],
+      "transcript": "China's Zheng Qinwen captured the women's singles title at the 2026 China Open on Sunday, defeating fourth-seated Russian Mira Andreeva 7-5, 6-4 in the final to claim her maiden WTA 1000 crown. The victory also made Zheng the first Chinese player to win the singles title at the China Open. The Olympic champion reached the quarterfinals as a qualifier at the U.S. Open and is now the lowest ranked player and first wild card to reach the final in Beijing. Since winning Olympic gold at the Paris 2024 Games, a persistent right elbow injury has disrupted Zheng Qinwen's career and required surgery in July 2025. Her ranking subsequently fell from a career-high number four in 2024 to as low as number 160 in mid-June. The victory earned Zheng 1000 ranking points and over US$1.1 million in prize money, lifting her to number 23 in the live WTA rankings.",
+      "differences": [
+        {
+          "kind": "replace",
+          "expected": "seeded",
+          "heard": "seated"
+        },
+        {
+          "kind": "replace",
+          "expected": "mirra",
+          "heard": "mira"
+        },
+        {
+          "kind": "replace",
+          "expected": "us",
+          "heard": "u s"
+        },
+        {
+          "kind": "replace",
+          "expected": "wildcard",
+          "heard": "wild card"
+        },
+        {
+          "kind": "replace",
+          "expected": "zheng's",
+          "heard": "zheng qinwen's"
+        },
+        {
+          "kind": "replace",
+          "expected": "no 4",
+          "heard": "number four"
+        },
+        {
+          "kind": "replace",
+          "expected": "no",
+          "heard": "number"
+        },
+        {
+          "kind": "insert",
+          "expected": "",
+          "heard": "us"
+        },
+        {
+          "kind": "delete",
+          "expected": "u s dollars",
+          "heard": ""
+        },
+        {
+          "kind": "replace",
+          "expected": "no",
+          "heard": "number"
+        }
+      ]
+    },
+    {
+      "voice": "E",
+      "story": 1,
+      "mode": "instruction",
+      "filename": "E_1_zheng_qinwen_振奋鼓舞_指令版.mp3",
+      "sha256": "b3ab7e7175ddde85dcf945c0cdcd05a348d361f116fe90acb3043ff67d5c0d32",
+      "duration_seconds": 67.248,
+      "expected_words": 155,
+      "heard_words": 155,
+      "words_per_minute": 138.29,
+      "word_similarity": 0.9161,
+      "control_words_leaked": [],
+      "segment_count": 13,
+      "inter_segment_gaps_seconds": [
+        0.48,
+        0.0,
+        0.94,
+        0.0,
+        0.86,
+        0.0,
+        1.1,
+        0.0,
+        1.22,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "transcript": "China's Zheng Qianwen captured the women's singles title at the 2026 China Open on Sunday, defeating fourth-seated Russian Mira Andreeva 7-5, 6-4 in the final to claim her maiden WTA 1000 crown. The victory also made Zheng the first Chinese player to win the singles title at the China Open. The Olympic champion reached the quarterfinals as a qualifier at the U.S. Open and is now the lowest ranked player and first wildcard to reach the final in Beijing. Since winning Olympic gold at the Paris 2024 Games, a persistent right elbow injury has disrupted Zheng Qianwen's career and required surgery in July 2025. Her rankings subsequently fell from a career-high number four in 2024 to as low as number 160 in mid-June. The victory earned Zheng 1000 ranking points and over US$1.1 million in prize money, lifting her to number 23 in the live WTA rankings.",
+      "differences": [
+        {
+          "kind": "replace",
+          "expected": "qinwen",
+          "heard": "qianwen"
+        },
+        {
+          "kind": "replace",
+          "expected": "seeded",
+          "heard": "seated"
+        },
+        {
+          "kind": "replace",
+          "expected": "mirra",
+          "heard": "mira"
+        },
+        {
+          "kind": "replace",
+          "expected": "us",
+          "heard": "u s"
+        },
+        {
+          "kind": "replace",
+          "expected": "zheng's",
+          "heard": "zheng qianwen's"
+        },
+        {
+          "kind": "replace",
+          "expected": "ranking",
+          "heard": "rankings"
+        },
+        {
+          "kind": "replace",
+          "expected": "no 4",
+          "heard": "number four"
+        },
+        {
+          "kind": "replace",
+          "expected": "no",
+          "heard": "number"
+        },
+        {
+          "kind": "insert",
+          "expected": "",
+          "heard": "us"
+        },
+        {
+          "kind": "delete",
+          "expected": "u s dollars",
+          "heard": ""
+        },
+        {
+          "kind": "replace",
+          "expected": "no",
+          "heard": "number"
+        }
+      ]
+    },
+    {
+      "voice": "E",
+      "story": 2,
+      "mode": "tag",
+      "filename": "E_2_kiptum_沉痛哀悼_情绪标签版.mp3",
+      "sha256": "18ae2ffee1c44ab737847037eae303709a58f9815f0f52ec2dd0962c5aa6fb12",
+      "duration_seconds": 35.736,
+      "expected_words": 88,
+      "heard_words": 88,
+      "words_per_minute": 147.75,
+      "word_similarity": 0.9886,
+      "control_words_leaked": [],
+      "segment_count": 6,
+      "inter_segment_gaps_seconds": [
+        1.46,
+        0.72,
+        1.0,
+        0.96,
+        0.74
+      ],
+      "transcript": "Marathon world record holder Kelvin Kiptum died in a road traffic accident at the age of 24. Kiptum was driving from Kaptagat to Eldoret in western Kenya when his car rolled. His Rwandan coach was also killed while a woman passenger was injured. Kiptum ran a world record 2 hours and 35 seconds in Chicago last October. He was competing in only his third marathon. Kiptum had announced he would attempt in April to become the first man to run an official marathon under the 2 hour mark.",
+      "differences": [
+        {
+          "kind": "replace",
+          "expected": "two",
+          "heard": "2"
+        }
+      ]
+    },
+    {
+      "voice": "E",
+      "story": 2,
+      "mode": "instruction",
+      "filename": "E_2_kiptum_沉痛哀悼_指令版.mp3",
+      "sha256": "377d10414ff7ac05c49baedc1e578e79cc7d03ac6c5ad7e3c9f84a213f782864",
+      "duration_seconds": 38.616,
+      "expected_words": 88,
+      "heard_words": 88,
+      "words_per_minute": 136.73,
+      "word_similarity": 0.9886,
+      "control_words_leaked": [],
+      "segment_count": 6,
+      "inter_segment_gaps_seconds": [
+        1.4,
+        1.06,
+        1.24,
+        0.96,
+        0.0
+      ],
+      "transcript": "Marathon world record holder Kelvin Kiptum died in a road traffic accident at the age of 24. Kiptum was driving from Kaptigot to Eldoret in western Kenya when his car rolled. His Rwandan coach was also killed while a woman passenger was injured. Kiptum ran a world record 2 hours and 35 seconds in Chicago last October. He was competing in only his third marathon. Kiptum had announced he would attempt in April to become the first man to run an official marathon under the two-hour mark.",
+      "differences": [
+        {
+          "kind": "replace",
+          "expected": "kaptagat",
+          "heard": "kaptigot"
+        }
+      ]
+    },
+    {
+      "voice": "E",
+      "story": 3,
+      "mode": "tag",
+      "filename": "E_3_uefa_fifa_严肃审慎_情绪标签版.mp3",
+      "sha256": "913a0d28832dbb1bd136eae4f9d0d24c2883952c8d12f470a7ac6e8be510c1ef",
+      "duration_seconds": 39.072,
+      "expected_words": 102,
+      "heard_words": 100,
+      "words_per_minute": 156.63,
+      "word_similarity": 0.9802,
+      "control_words_leaked": [],
+      "segment_count": 8,
+      "inter_segment_gaps_seconds": [
+        0.0,
+        0.0,
+        1.16,
+        0.0,
+        0.0,
+        0.88,
+        0.0
+      ],
+      "transcript": "European football's governing body, Yaifa, has voted to boycott FIFA competitions, including the World Cup, if FIFA moves ahead with plans to sell a stake in a new commercial subsidiary to private investors. The unanimous vote by UEFA's member federations comes in protest against FIFA president Gianni Infantino's proposal to spin off the governing body's commercial operations in a $20 billion deal with a 20% stake to be sold to private investors. The proposed lead investor is a New York venture capital firm founded by Joshua Kushner, the brother of Jared Kushner, U.S. President Donald Trump's son-in-law.",
+      "differences": [
+        {
+          "kind": "replace",
+          "expected": "uefa",
+          "heard": "yaifa"
+        },
+        {
+          "kind": "delete",
+          "expected": "dollar",
+          "heard": ""
+        },
+        {
+          "kind": "delete",
+          "expected": "percent",
+          "heard": ""
+        }
+      ]
+    },
+    {
+      "voice": "E",
+      "story": 3,
+      "mode": "instruction",
+      "filename": "E_3_uefa_fifa_严肃审慎_指令版.mp3",
+      "sha256": "209163dd7da62fc4313cfb973c0b342249e084c3aad0ddc17c7f67beb858037d",
+      "duration_seconds": 41.472,
+      "expected_words": 102,
+      "heard_words": 100,
+      "words_per_minute": 147.57,
+      "word_similarity": 0.9703,
+      "control_words_leaked": [],
+      "segment_count": 8,
+      "inter_segment_gaps_seconds": [
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.18,
+        0.0
+      ],
+      "transcript": "European football's governing body, UAFU, has voted to boycott FIFA competitions, including the World Cup, if FIFA moves ahead with plans to sell a stake in a new commercial subsidiary to private investors. The unanimous vote by UAFU's member federations comes in protest against FIFA President Gianni Infantino's proposal to spin off the governing body's commercial operations in a $20 billion deal with a 20% stake to be sold to private investors. The proposed lead investor is a New York venture capital firm founded by Joshua Kushner, the brother of Jared Kushner, U.S. President Donald Trump's son-in-law.",
+      "differences": [
+        {
+          "kind": "replace",
+          "expected": "uefa",
+          "heard": "uafu"
+        },
+        {
+          "kind": "replace",
+          "expected": "uefa's",
+          "heard": "uafu's"
+        },
+        {
+          "kind": "delete",
+          "expected": "dollar",
+          "heard": ""
+        },
+        {
+          "kind": "delete",
+          "expected": "percent",
+          "heard": ""
+        }
+      ]
+    }
+  ]
+}

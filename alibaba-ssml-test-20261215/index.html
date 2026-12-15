@@ -1,0 +1,723 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>1215 阿里情绪标签与 SSML 独立测试版</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #16212b;
+      --muted: #5d6d7b;
+      --page: #f4f6f8;
+      --paper: #ffffff;
+      --line: #d7e0e7;
+      --navy: #143c5c;
+      --blue: #0c5c9d;
+      --blue-soft: #edf4fb;
+      --teal: #126c57;
+      --teal-soft: #edf7f3;
+      --amber: #875900;
+      --amber-soft: #fff7e5;
+      --red: #9b392e;
+      --red-soft: #fbefed;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--page);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      line-height: 1.62;
+    }
+    a { color: var(--blue); }
+    .wrap { width: min(1380px, calc(100% - 40px)); margin: 0 auto; }
+
+    header {
+      background: var(--paper);
+      border-bottom: 1px solid var(--line);
+    }
+    .hero { padding: 28px 0 30px; }
+    .eyebrow-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+    .eyebrow {
+      color: var(--navy);
+      font-size: 13px;
+      font-weight: 760;
+    }
+    .round-pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 4px 9px;
+      border: 1px solid #b9d0e4;
+      border-radius: 999px;
+      background: var(--blue-soft);
+      color: var(--blue);
+      font-size: 12px;
+      font-weight: 720;
+    }
+    h1 {
+      max-width: 960px;
+      margin: 0 0 10px;
+      font-size: clamp(28px, 4vw, 42px);
+      line-height: 1.18;
+      letter-spacing: 0;
+    }
+    .lede {
+      max-width: 980px;
+      margin: 0;
+      color: var(--muted);
+      font-size: 15px;
+    }
+    .system-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 18px;
+    }
+    .system-pill {
+      padding: 6px 10px;
+      border: 1px solid var(--line);
+      border-radius: 5px;
+      background: #f8fafb;
+      color: #344555;
+      font-size: 12px;
+      font-weight: 650;
+    }
+    .system-pill.accent { border-color: #b8d2e9; background: var(--blue-soft); color: var(--blue); }
+    .system-pill.plain { border-color: #bddccf; background: var(--teal-soft); color: var(--teal); }
+
+    main { padding: 22px 0 56px; }
+    .overview {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      margin-bottom: 20px;
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      background: var(--paper);
+    }
+    .overview-item {
+      min-width: 0;
+      padding: 18px 22px;
+      border-left: 1px solid var(--line);
+    }
+    .overview-item:first-child { border-left: 0; }
+    .overview-item h2 {
+      margin: 0 0 6px;
+      font-size: 15px;
+      line-height: 1.35;
+    }
+    .overview-item p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .overview-item a { font-weight: 680; text-decoration: none; }
+    .overview-item a:hover { text-decoration: underline; }
+
+    .method-band {
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr);
+      gap: 24px;
+      margin-bottom: 20px;
+      padding: 22px 24px;
+      border-top: 2px solid var(--navy);
+      border-bottom: 1px solid var(--line);
+      background: var(--paper);
+    }
+    .method-band h2 {
+      margin: 0 0 10px;
+      font-size: 19px;
+      line-height: 1.35;
+    }
+    .method-band p { margin: 0 0 8px; color: var(--muted); font-size: 14px; }
+    .method-band p:last-child { margin-bottom: 0; }
+    .method-compare {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+    .method-column {
+      padding: 14px 15px;
+      border: 1px solid var(--line);
+      border-left: 4px solid var(--blue);
+      background: #fbfcfd;
+    }
+    .method-column.instruction { border-left-color: var(--teal); }
+    .method-column h3 { margin: 0 0 8px; font-size: 14px; }
+    .method-column ul { margin: 0; padding-left: 18px; color: #40505e; font-size: 13px; }
+    .method-column li + li { margin-top: 4px; }
+    .no-tag { color: var(--muted); }
+
+    .findings {
+      margin-bottom: 22px;
+      padding: 16px 20px;
+      border-left: 4px solid var(--amber);
+      background: var(--amber-soft);
+      color: #4c3a18;
+      font-size: 13px;
+    }
+    .findings strong { color: #38290d; }
+    .findings ul {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 5px 24px;
+      margin: 8px 0 0;
+      padding-left: 18px;
+    }
+
+    .story-nav {
+      position: sticky;
+      top: 0;
+      z-index: 5;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin: 0 0 18px;
+      padding: 10px 0;
+      border-bottom: 1px solid var(--line);
+      background: rgba(244, 246, 248, .96);
+    }
+    .story-nav span { color: var(--muted); font-size: 12px; font-weight: 700; }
+    .story-nav a {
+      padding: 5px 10px;
+      border: 1px solid var(--line);
+      border-radius: 5px;
+      background: var(--paper);
+      color: #334351;
+      font-size: 12px;
+      font-weight: 680;
+      text-decoration: none;
+    }
+    .story-nav a:hover { border-color: #a9c3d9; color: var(--blue); }
+
+    .story-section {
+      scroll-margin-top: 68px;
+      margin-bottom: 30px;
+      border-top: 3px solid var(--navy);
+      background: var(--paper);
+    }
+    .story-head {
+      display: grid;
+      grid-template-columns: 52px minmax(0, 1fr);
+      gap: 15px;
+      padding: 21px 24px 18px;
+      border-bottom: 1px solid var(--line);
+    }
+    .story-number {
+      display: grid;
+      place-items: center;
+      width: 42px;
+      height: 42px;
+      border-radius: 5px;
+      background: var(--navy);
+      color: #fff;
+      font-size: 17px;
+      font-weight: 800;
+    }
+    .story-title-row {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .story-head h2 {
+      margin: 0;
+      font-size: clamp(20px, 2.2vw, 27px);
+      line-height: 1.32;
+      letter-spacing: 0;
+    }
+    .emotion-badge {
+      flex: 0 0 auto;
+      padding: 6px 10px;
+      border: 1px solid currentColor;
+      border-radius: 5px;
+      font-size: 12px;
+      font-weight: 780;
+      white-space: nowrap;
+    }
+    .emotion-uplifting { background: var(--amber-soft); color: var(--amber); }
+    .emotion-somber { background: var(--red-soft); color: var(--red); }
+    .emotion-analytical { background: var(--blue-soft); color: var(--blue); }
+    .rationale { margin: 7px 0 0; color: #425261; font-size: 13px; }
+
+    .control-summary {
+      display: grid;
+      grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+      gap: 20px;
+      padding: 14px 24px;
+      border-bottom: 1px solid var(--line);
+      background: #f8fafb;
+    }
+    .control-label {
+      display: block;
+      margin-bottom: 6px;
+      color: var(--muted);
+      font-size: 11px;
+      font-weight: 780;
+      text-transform: uppercase;
+    }
+    .route-list { display: grid; gap: 5px; }
+    .route-item {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 7px;
+      font-size: 13px;
+    }
+    .tag-code {
+      display: inline-block;
+      padding: 1px 6px;
+      border-radius: 4px;
+      background: #e9eff5;
+      color: var(--navy);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 12px;
+      font-weight: 700;
+    }
+    .route-desc { color: var(--muted); }
+    .instruction-text {
+      margin: 0;
+      color: #334555;
+      font-size: 13px;
+      line-height: 1.56;
+    }
+
+    .story-body-grid {
+      display: grid;
+      grid-template-columns: minmax(300px, .68fr) minmax(0, 1.32fr);
+      gap: 0;
+    }
+    .script-panel {
+      padding: 20px 22px 24px;
+      border-right: 1px solid var(--line);
+      background: #fbfcfd;
+    }
+    .panel-title {
+      margin: 0 0 10px;
+      color: #344554;
+      font-size: 13px;
+    }
+    .script-copy {
+      margin: 0;
+      color: #334352;
+      font-size: 14px;
+      line-height: 1.82;
+      white-space: pre-line;
+    }
+    .script-count { margin: 12px 0 0; color: var(--muted); font-size: 12px; }
+
+    .audio-panel { min-width: 0; padding: 20px 22px 24px; }
+    .voice-block {
+      padding: 0 0 19px;
+      margin-bottom: 19px;
+      border-bottom: 1px solid var(--line);
+    }
+    .voice-block:last-child { margin-bottom: 0; padding-bottom: 0; border-bottom: 0; }
+    .voice-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+    .voice-title { display: flex; align-items: center; gap: 10px; }
+    .voice-letter {
+      display: grid;
+      place-items: center;
+      width: 30px;
+      height: 30px;
+      border-radius: 5px;
+      background: #e8eef4;
+      color: var(--navy);
+      font-size: 14px;
+      font-weight: 820;
+    }
+    .voice-head h3 { margin: 0; font-size: 15px; line-height: 1.35; }
+    .voice-id {
+      color: var(--muted);
+      font-size: 11px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      max-width: 330px;
+    }
+    .mode-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+    .mode-panel {
+      min-width: 0;
+      padding: 13px 14px 12px;
+      border: 1px solid var(--line);
+      border-top: 2px solid var(--blue);
+      border-radius: 5px;
+      background: #fbfcfd;
+    }
+    .mode-panel.instruction { border-top-color: var(--teal); }
+    .mode-top {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+    .mode-name { font-size: 13px; font-weight: 800; }
+    .mode-way { color: var(--muted); font-size: 11px; text-align: right; }
+    audio { display: block; width: 100%; height: 40px; }
+    .metrics {
+      margin: 8px 0 0;
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.45;
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-top: 8px;
+      font-size: 12px;
+    }
+    .download-link { font-weight: 720; text-decoration: none; }
+    .download-link:hover { text-decoration: underline; }
+    .seed-note { color: var(--muted); }
+    details {
+      margin-top: 9px;
+      border-top: 1px solid var(--line);
+      padding-top: 8px;
+    }
+    summary {
+      cursor: pointer;
+      color: #334555;
+      font-size: 12px;
+      font-weight: 700;
+    }
+    .api-note {
+      margin: 8px 0 0;
+      padding: 8px 9px;
+      border-left: 3px solid var(--teal);
+      background: var(--teal-soft);
+      color: #40534e;
+      font-size: 12px;
+      line-height: 1.5;
+      overflow-wrap: anywhere;
+    }
+    .api-note.none { border-left-color: #aebcc7; background: #f3f6f8; color: var(--muted); }
+    .markup {
+      margin: 8px 0 0;
+      padding: 10px 11px;
+      border: 1px solid var(--line);
+      border-radius: 4px;
+      background: #f4f7f9;
+      color: #2d3e4c;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 11.5px;
+      line-height: 1.55;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+    }
+
+    .page-note {
+      margin-top: 8px;
+      padding: 18px 20px;
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      background: var(--paper);
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .page-note strong { color: var(--ink); }
+    .page-note p { margin: 0 0 6px; }
+    .page-note p:last-child { margin-bottom: 0; }
+    footer { padding: 22px 0 38px; color: #738290; font-size: 12px; }
+
+    @media (max-width: 1040px) {
+      .story-body-grid { grid-template-columns: 1fr; }
+      .script-panel { border-right: 0; border-bottom: 1px solid var(--line); }
+      .voice-id { max-width: 220px; }
+    }
+    @media (max-width: 820px) {
+      .overview { grid-template-columns: 1fr; }
+      .overview-item { border-left: 0; border-top: 1px solid var(--line); }
+      .overview-item:first-child { border-top: 0; }
+      .method-band, .control-summary { grid-template-columns: 1fr; }
+      .findings ul { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 680px) {
+      .wrap { width: min(100% - 24px, 1380px); }
+      .hero { padding: 22px 0; }
+      .method-band, .story-head, .control-summary, .script-panel, .audio-panel { padding-left: 15px; padding-right: 15px; }
+      .story-head { grid-template-columns: 40px minmax(0, 1fr); gap: 10px; }
+      .story-number { width: 34px; height: 34px; font-size: 14px; }
+      .story-title-row { display: block; }
+      .emotion-badge { display: inline-block; margin-top: 8px; }
+      .method-compare, .mode-grid { grid-template-columns: 1fr; }
+      .voice-head { align-items: flex-start; }
+      .voice-id { display: none; }
+      .story-nav { position: static; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap hero">
+      <div class="eyebrow-row">
+        <span class="eyebrow">独立语法测试版 · 不改动 5.0 原版</span>
+        <span class="round-pill">2026-12-15</span>
+        <span class="round-pill">G / F / E</span>
+      </div>
+      <h1>阿里情绪标签与 SSML 语法审听</h1>
+      <p class="lede">按阿里技术回复中的控制方式，制作一个与 5.0 成品完全分开的语法实验页。这里只比较“方括号情绪标签”和“短 instruction”两种显式控制方式，以及 <code>&lt;break&gt;</code>、<code>&lt;sub&gt;</code> 的实际效果。</p>
+      <div class="system-strip" aria-label="测试参数">
+        <span class="system-pill accent">模型：qwen-audio-3.1-tts-plus</span>
+        <span class="system-pill">24 kHz · 单声道 MP3</span>
+        <span class="system-pill plain">&lt;speak rate="1.0" pitch="1.0" volume="50"&gt;</span>
+        <span class="system-pill">&lt;break time="350ms"/&gt;</span>
+        <span class="system-pill">&lt;sub alias="…"&gt;…&lt;/sub&gt;</span>
+        <span class="system-pill">同音色、同稿件使用同一 seed</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="overview" aria-label="实验说明">
+      <div class="overview-item">
+        <h2>5.0 原版保持不动</h2>
+        <p>本页是新的独立目录和新链接，没有改动 5.0 的页面、音频、说明文字、桌面压缩包或公开地址。<a href="https://jacquelinezhang12123.github.io/cgtn-voice-matrix-abcdef/sports-host-5/" target="_blank" rel="noopener">打开 5.0 原版</a></p>
+      </div>
+      <div class="overview-item">
+        <h2>这页只验证“显式语法”</h2>
+        <p>三篇稿件的情绪和标签位置是预先标好的，不是由模型自主判断。本页检验的是：当情绪和停顿被明确写出来时，模型是否稳定执行。</p>
+      </div>
+      <div class="overview-item">
+        <h2>刻意保留模型原始输出</h2>
+        <p>没有在本地插入呼吸声，没有再做降噪、EQ、压缩或母带处理。这样可以单独听清阿里语法对情绪、停顿和特殊词读音的真实影响。</p>
+      </div>
+    </section>
+
+    <section class="method-band" aria-label="两套控制方式">
+      <div>
+        <h2>两套控制方式，只改一个变量</h2>
+        <p>为了公平比较，每个音色、每篇稿件都生成两条音频。两条都使用相同的 <code>&lt;speak&gt;</code> 根参数、相同的 <code>350ms</code> 句间停顿、相同的 <code>&lt;sub&gt;</code> 特殊词替换。</p>
+        <p>情绪标签版与指令版互不叠加使用，避免阿里提醒的“自然语言指令、情绪标签、高语速高音高”相互干扰。</p>
+      </div>
+      <div class="method-compare">
+        <div class="method-column">
+          <h3>情绪标签版</h3>
+          <ul>
+            <li>使用 <code>[excited]</code>、<code>[serious]</code>、<code>[empathetic]</code></li>
+            <li><strong>不传</strong> <code>instruction</code></li>
+            <li>标签随文本按句切换</li>
+          </ul>
+        </div>
+        <div class="method-column instruction">
+          <h3>指令版</h3>
+          <ul>
+            <li>传入一段 128 字符内的英文 <code>instruction</code></li>
+            <li><strong>不使用</strong>方括号标签</li>
+            <li>全篇由这一条语气指令控制</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="findings" aria-label="本轮测试结论">
+      <strong>本轮语法测试摘要</strong>
+      <ul>
+        <li>18 条音频中，方括号标签与 SSML 标签都没有被直接念出来。</li>
+        <li><code>&lt;break time="350ms"/&gt;</code> 能产生明确的句间停顿。</li>
+        <li><code>&lt;sub alias="Fifa"&gt;FIFA&lt;/sub&gt;</code> 与比分替换相对更稳定。</li>
+        <li>中文姓名和 UEFA 的读音仍会随音色、标签版/指令版波动，需以人耳复听为准。</li>
+        <li>本次直接输出的参考语速约 <span id="wpmRange">—</span>，仅用于观察同一参数下各版本的实际节奏差异。</li>
+        <li>本页未做 5.0 的本地呼吸训练与后期处理，所以呼吸自然度不能直接当作 5.0 成品效果。</li>
+      </ul>
+    </section>
+
+    <nav class="story-nav" aria-label="稿件导航">
+      <span>快速跳转</span>
+      <a href="#story-1">01 郑钦文 · 振奋鼓舞</a>
+      <a href="#story-2">02 Kiptum · 沉痛哀悼</a>
+      <a href="#story-3">03 UEFA / FIFA · 严肃审慎</a>
+    </nav>
+
+    <div id="stories" aria-live="polite"></div>
+
+    <section class="page-note">
+      <p><strong>审听建议：</strong>先固定一个音色，横向对比同一篇稿件的“情绪标签版”和“指令版”，再纵向比较 G、F、E。重点听四项：情绪是否成立、句尾是否读完、350ms 停顿是否自然、FIFA / UEFA / 中文姓名是否读对。</p>
+      <p><strong>核验说明：</strong>每条音频下方的 wpm 和相似度来自 ASR 轻量核验，仅作辅助参考，不等同于专业听审。页面中的完整 SSML 和 API instruction 可直接展开查看，方便后续复现或继续发给阿里技术团队排查。</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">1215 女声主持阿里语法独立测试版 · 与本机 5.0 封存版本相互独立 · 音频均为模型直接输出</div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script>
+    (function () {
+      "use strict";
+
+      const DATA = window.ALIBABA_SSML_TEST_DATA;
+      const storiesEl = document.getElementById("stories");
+      const wpmRangeEl = document.getElementById("wpmRange");
+
+      if (!DATA || !Array.isArray(DATA.stories)) {
+        storiesEl.innerHTML = '<p class="page-note">测试数据未加载，请确认 data.js 与本页面位于同一目录。</p>';
+        return;
+      }
+
+      function esc(value) {
+        return String(value == null ? "" : value)
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;")
+          .replace(/'/g, "&#39;");
+      }
+
+      function fmtDuration(seconds) {
+        return Number(seconds).toFixed(2);
+      }
+
+      function fmtSimilarity(value) {
+        return (Number(value) * 100).toFixed(1);
+      }
+
+      function renderRoute(route) {
+        return (
+          '<div class="route-item">' +
+            '<span class="tag-code">[' + esc(route.tag) + ']</span>' +
+            '<strong>' + esc(route.sentence_label) + '</strong>' +
+            '<span class="route-desc">' + esc(route.description) + '</span>' +
+          '</div>'
+        );
+      }
+
+      function renderModePanel(record) {
+        const isInstruction = record.mode === "instruction";
+        const apiNote = isInstruction
+          ? '<div class="api-note"><strong>API instruction</strong><br>' + esc(record.instruction) + '</div>'
+          : '<div class="api-note none"><strong>API instruction</strong>：未传入，仅使用文本中的方括号情绪标签。</div>';
+        const audioSrc = encodeURI(record.audio_path);
+        const safeName = esc(record.filename);
+        const leaked = record.audit.control_words_leaked || [];
+        const leakText = leaked.length ? "控制词泄漏：" + leaked.join("、") : "控制词泄漏：无";
+
+        return (
+          '<div class="mode-panel' + (isInstruction ? ' instruction' : '') + '">' +
+            '<div class="mode-top">' +
+              '<span class="mode-name">' + esc(record.mode_label) + '</span>' +
+              '<span class="mode-way">' + (isInstruction ? '仅 instruction' : '仅情绪标签') + '</span>' +
+            '</div>' +
+            '<audio controls preload="metadata" src="' + esc(audioSrc) + '"></audio>' +
+            '<p class="metrics">' +
+              '时长 ' + fmtDuration(record.duration_seconds) + ' 秒 · ASR ' + Number(record.audit.words_per_minute).toFixed(1) + ' wpm · 相似度 ' + fmtSimilarity(record.audit.word_similarity) + '%<br>' +
+              esc(leakText) +
+            '</p>' +
+            '<div class="actions">' +
+              '<a class="download-link" href="' + esc(audioSrc) + '" download="' + safeName + '">下载 MP3</a>' +
+              '<span class="seed-note">seed ' + esc(record.seed) + ' · 350ms 断句</span>' +
+            '</div>' +
+            '<details>' +
+              '<summary>查看输入 SSML 与参数</summary>' +
+              apiNote +
+              '<pre class="markup">' + esc(record.input_markup) + '</pre>' +
+            '</details>' +
+          '</div>'
+        );
+      }
+
+      function renderVoice(voice, modeRecords) {
+        const first = modeRecords[0];
+        return (
+          '<article class="voice-block">' +
+            '<div class="voice-head">' +
+              '<div class="voice-title">' +
+                '<span class="voice-letter">' + esc(voice) + '</span>' +
+                '<h3>' + esc(first.voice_label) + '</h3>' +
+              '</div>' +
+              '<span class="voice-id" title="' + esc(first.voice_id) + '">' + esc(first.voice_id) + '</span>' +
+            '</div>' +
+            '<div class="mode-grid">' + modeRecords.map(renderModePanel).join('') + '</div>' +
+          '</article>'
+        );
+      }
+
+      function renderStory(story) {
+        const records = story.records.slice();
+        const voiceGroups = {};
+        records.forEach(function (record) {
+          if (!voiceGroups[record.voice]) voiceGroups[record.voice] = [];
+          voiceGroups[record.voice].push(record);
+        });
+
+        const voiceHtml = ["G", "F", "E"].map(function (voice) {
+          const group = (voiceGroups[voice] || []).sort(function (a, b) {
+            return a.mode === "tag" ? -1 : b.mode === "tag" ? 1 : 0;
+          });
+          return group.length ? renderVoice(voice, group) : "";
+        }).join("");
+
+        const routeHtml = story.tag_routes.map(renderRoute).join("");
+        const wordCount = story.body.trim().split(/\s+/).filter(Boolean).length;
+        const sentenceCount = story.body.split(/\n+/).filter(function (line) { return line.trim(); }).length;
+
+        return (
+          '<section class="story-section" id="story-' + esc(story.index) + '">' +
+            '<div class="story-head">' +
+              '<div class="story-number">' + String(story.index).padStart(2, "0") + '</div>' +
+              '<div>' +
+                '<div class="story-title-row">' +
+                  '<h2>' + esc(story.title) + '</h2>' +
+                  '<span class="emotion-badge emotion-' + esc(story.emotion) + '">' + esc(story.emotion_label) + '</span>' +
+                '</div>' +
+                '<p class="rationale">' + esc(story.rationale_cn) + '</p>' +
+              '</div>' +
+            '</div>' +
+            '<div class="control-summary">' +
+              '<div>' +
+                '<span class="control-label">情绪标签路线</span>' +
+                '<div class="route-list">' + routeHtml + '</div>' +
+              '</div>' +
+              '<div>' +
+                '<span class="control-label">指令版 API instruction（全篇统一）</span>' +
+                '<p class="instruction-text">' + esc(story.instruction) + '</p>' +
+              '</div>' +
+            '</div>' +
+            '<div class="story-body-grid">' +
+              '<div class="script-panel">' +
+                '<h3 class="panel-title">播报原稿</h3>' +
+                '<p class="script-copy">' + esc(story.body) + '</p>' +
+                '<p class="script-count">' + sentenceCount + ' 句 · ' + wordCount + ' 词 · 每句之间均为 350ms break</p>' +
+              '</div>' +
+              '<div class="audio-panel">' +
+                '<h3 class="panel-title">音色 × 控制方式审听（G → F → E）</h3>' +
+                voiceHtml +
+              '</div>' +
+            '</div>' +
+          '</section>'
+        );
+      }
+
+      const summary = DATA.summary || {};
+      wpmRangeEl.textContent = summary.wpm_min && summary.wpm_max
+        ? summary.wpm_min.toFixed(1) + "–" + summary.wpm_max.toFixed(1) + " wpm"
+        : "—";
+      storiesEl.innerHTML = DATA.stories.map(renderStory).join("");
+    })();
+  </script>
+</body>
+</html>
