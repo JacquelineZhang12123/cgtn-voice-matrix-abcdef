@@ -272,7 +272,7 @@
     <div class="notice">
       <div>
         <strong>情绪不是人工填写</strong>
-        <p>系统根据正文事件、人物关系和结果自动输出情绪标签、语速与播报指令；标题和编辑标记不参与朗读。</p>
+        <p>系统根据正文事件、人物关系和结果自动输出情绪与播报指令；标题和编辑标记不参与朗读。</p>
       </div>
       <div>
         <strong>G 为六源融合音色</strong>
@@ -280,7 +280,7 @@
       </div>
       <div>
         <strong>呼吸、重音与完整度</strong>
-        <p>新版 G 以情绪标签与停顿控制语气，不叠加自然语言指令或高音高；每档仅对少量重点短语做圆滑强调，原吸气、辅音、节奏与句尾保持不动。首句前单次吸气，完整句之间只吸一声，末句后不追加吸气。</p>
+        <p>新版 G 以整篇自然语言表演指令连续生成，再统一全局变速校准到目标时长；逐句气口只在成片阶段插入，避免逐句切换标签造成起势重置。每档仅对少量重点短语做圆滑强调，原吸气、辅音、节奏与句尾保持不动。首句前单次吸气，完整句之间只吸一声，末句后不追加吸气。</p>
       </div>
     </div>
 
@@ -309,13 +309,13 @@ The victory earned Zheng 1,000 ranking points and over 1.1 million U.S. dollars 
           <h3>音色试听 · G → G 音调档位（清洁重构版） → F → E</h3>
           <div class="audio-list">
             <div class="voice">
-              <div class="voice-top"><span class="voice-name">G · 中国女主播</span><span class="voice-meta">57.1 s · 情绪标签与节奏对齐</span></div>
-              <p class="voice-desc">新版 G 融合 Tina Cervasio 音色，情绪通过 excited 与 serious 标签随句切换；句间停顿和念白节奏参考 F、E，保留自然吸气与完整句尾。</p>
-              <audio controls preload="metadata" src="audio/G_1_zheng_qinwen_振奋鼓舞.mp3?v=20261216_g_tina_speed110_v1"></audio>
-              <a class="download" href="audio/G_1_zheng_qinwen_振奋鼓舞.mp3?v=20261216_g_tina_speed110_v1" download>下载 G</a>
+              <div class="voice-top"><span class="voice-name">G · 中国女主播</span><span class="voice-meta">57.3 s · 整篇自然表演与连贯节奏</span></div>
+              <p class="voice-desc">新版 G 融合 Tina Cervasio 音色，整篇使用自然语言表演指令连续朗读，不再逐句切换情绪标签；生成后统一变速校准语速，再按 F、E 的节奏插入单次自然吸气，保留完整句尾。</p>
+              <audio controls preload="metadata" src="audio/G_1_zheng_qinwen_振奋鼓舞.mp3?v=20261216_g_flow_v1"></audio>
+              <a class="download" href="audio/G_1_zheng_qinwen_振奋鼓舞.mp3?v=20261216_g_flow_v1" download>下载 G</a>
             </div>
             <div class="voice">
-              <div class="voice-top"><span class="voice-name">G · 中国女主播 · 音调档位（清洁版）</span><span class="voice-meta">57.1 s · 音调起伏可调</span></div>
+              <div class="voice-top"><span class="voice-name">G · 中国女主播 · 音调档位（清洁版）</span><span class="voice-meta">57.3 s · 音调起伏可调</span></div>
               <p class="voice-desc">以新版 G1 自然版为底，只对少量重点短语做平滑的音高强调；句间节奏、自然吸气和其余语音保持不变。五档均已检查杂音、削波与词尾完整度。</p>
               <div class="prosody-control">
                 <div class="prosody-head">
@@ -325,8 +325,8 @@ The victory earned Zheng 1,000 ranking points and over 1.1 million U.S. dollars 
                 <input class="prosody-slider" id="g1-prosody" type="range" min="0" max="5" step="1" value="2" aria-label="G 情绪加强版音调起伏" aria-valuetext="适中，重点强调 1.2 半音">
                 <div class="prosody-scale" aria-hidden="true"><span>自然</span><span>轻微</span><span>适中</span><span>明显</span><span>高能</span><span>峰值</span></div>
               </div>
-              <audio id="g1-prosody-audio" controls preload="metadata" src="audio/G_1_zheng_qinwen_情绪加强版_balanced_clean.mp3?v=20261216_g_tina_speed110_v1"></audio>
-              <a class="download" id="g1-prosody-download" href="audio/G_1_zheng_qinwen_情绪加强版_balanced_clean.mp3?v=20261216_g_tina_speed110_v1" download="G_1_zheng_qinwen_情绪加强版_balanced_clean.mp3">下载当前档位</a>
+              <audio id="g1-prosody-audio" controls preload="metadata" src="audio/G_1_zheng_qinwen_情绪加强版_balanced_clean.mp3?v=20261216_g_flow_v1"></audio>
+              <a class="download" id="g1-prosody-download" href="audio/G_1_zheng_qinwen_情绪加强版_balanced_clean.mp3?v=20261216_g_flow_v1" download="G_1_zheng_qinwen_情绪加强版_balanced_clean.mp3">下载当前档位</a>
             </div>
             <div class="voice">
               <div class="voice-top"><span class="voice-name">F · 欧美女主播</span><span class="voice-meta">64.9 s · 末词完整释放</span></div>
@@ -370,10 +370,10 @@ Kiptum had announced he would attempt in April to become the first man to run an
           <h3>音色试听 · G → F → E</h3>
           <div class="audio-list">
             <div class="voice">
-              <div class="voice-top"><span class="voice-name">G · 中国女主播</span><span class="voice-meta">34.1 s · 哀悼语气随句意收束</span></div>
-              <p class="voice-desc">新版 G 用 empathetic 标签保留沉痛语气，最后一句切换为陈述性的 serious 语气；句间停顿参考 F、E，吸气自然且末句后无多余吸气。</p>
-              <audio controls preload="metadata" src="audio/G_2_kiptum_沉痛哀悼.mp3?v=20261216_g_tina_speed110_v1"></audio>
-              <a class="download" href="audio/G_2_kiptum_沉痛哀悼.mp3?v=20261216_g_tina_speed110_v1" download>下载 G</a>
+              <div class="voice-top"><span class="voice-name">G · 中国女主播</span><span class="voice-meta">34.1 s · 整篇连贯与哀悼收束</span></div>
+              <p class="voice-desc">新版 G 先以整篇自然语言指令完成连贯朗读，再统一变速校准；前五句保持沉痛，最后一句转为陈述性的平静收束，句间只插入单次自然吸气，末句后无多余吸气。</p>
+              <audio controls preload="metadata" src="audio/G_2_kiptum_沉痛哀悼.mp3?v=20261216_g_flow_v1"></audio>
+              <a class="download" href="audio/G_2_kiptum_沉痛哀悼.mp3?v=20261216_g_flow_v1" download>下载 G</a>
             </div>
             <div class="voice">
               <div class="voice-top"><span class="voice-name">F · 欧美女主播</span><span class="voice-meta">37.8 s · 开头修复</span></div>
@@ -415,9 +415,9 @@ The proposed lead investor is a New York venture capital firm founded by Joshua 
           <div class="audio-list">
             <div class="voice">
               <div class="voice-top"><span class="voice-name">G · 中国女主播</span><span class="voice-meta">38.9 s · 严肃审慎</span></div>
-              <p class="voice-desc">新版 G 以 serious 标签和停顿控制保持审慎语气；UEFA、FIFA 与数字按别名读音，句间节奏与自然吸气参考 F、E。</p>
-              <audio controls preload="metadata" src="audio/G_3_uefa_fifa_严肃审慎.mp3?v=20261216_g_tina_speed110_v1"></audio>
-              <a class="download" href="audio/G_3_uefa_fifa_严肃审慎.mp3?v=20261216_g_tina_speed110_v1" download>下载 G</a>
+              <p class="voice-desc">新版 G 以整篇自然语言指令保持审慎语气与连续语流，再统一变速校准；UEFA、FIFA 按完整读音处理，句间单次自然吸气与 F、E 节奏对齐。</p>
+              <audio controls preload="metadata" src="audio/G_3_uefa_fifa_严肃审慎.mp3?v=20261216_g_flow_v1"></audio>
+              <a class="download" href="audio/G_3_uefa_fifa_严肃审慎.mp3?v=20261216_g_flow_v1" download>下载 G</a>
             </div>
             <div class="voice">
               <div class="voice-top"><span class="voice-name">F · 欧美女主播</span><span class="voice-meta">42.6 s · 尾句稳态</span></div>
@@ -439,7 +439,7 @@ The proposed lead investor is a New York venture capital firm founded by Joshua 
     <section class="method">
       <div>
         <h2>本次自动处理逻辑</h2>
-        <p>新版 G 先按文本内容确定逐句情绪，再用停顿与情绪标签交给模型朗读，不叠加自然语言指令或高音高；F、E 沿用原有结果。普通连接词保持轻快，重点短语只做局部强调。</p>
+        <p>新版 G 以整篇自然语言表演指令一次完成连续朗读，再做统一全局变速校准，避免逐句 SSML 与显式停顿反复重置起势；自然吸气在成片阶段按完整句边界单次加入。F、E 沿用原有结果。</p>
       </div>
       <div>
         <ul>
@@ -476,7 +476,7 @@ The proposed lead investor is a New York venture capital firm founded by Joshua 
 
       const applyLevel = () => {
         const level = levels[Number(slider.value)] || levels[2];
-        const url = `audio/${level.file}?v=20261216_g_tina_speed110_v1`;
+        const url = `audio/${level.file}?v=20261216_g_flow_v1`;
         audio.pause();
         audio.src = url;
         audio.load();
