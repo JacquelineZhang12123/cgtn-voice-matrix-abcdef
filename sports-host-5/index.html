@@ -309,10 +309,10 @@ The victory earned Zheng 1,000 ranking points and over 1.1 million U.S. dollars 
           <h3>音色试听 · G → G 音调档位（清洁重构版） → F → E</h3>
           <div class="audio-list">
             <div class="voice">
-              <div class="voice-top"><span class="voice-name">G · 中国女主播</span><span class="voice-meta">62.3 s · 第 2 句 1.1×</span></div>
-              <p class="voice-desc">第 2 句“The victory also made Zheng…”只提速到 1.1×，句后吸气和其他句子保持原样；Open 与 July 2025 的尾音完整释放。</p>
-              <audio controls preload="metadata" src="audio/G_1_zheng_qinwen_振奋鼓舞.mp3?v=20261216_g1_splice_fix_v1"></audio>
-              <a class="download" href="audio/G_1_zheng_qinwen_振奋鼓舞.mp3?v=20261216_g1_splice_fix_v1" download>下载 G</a>
+              <div class="voice-top"><span class="voice-name">G · 中国女主播</span><span class="voice-meta">62.3 s · 第一句重生成</span></div>
+              <p class="voice-desc">第一句已整句重生成，Zheng Qinwen 咬字与 WTA 1000 尾音完整；第 2 句保持 1.1×，句后吸气、后续气口和其他句子保持原样。</p>
+              <audio controls preload="metadata" src="audio/G_1_zheng_qinwen_振奋鼓舞.mp3?v=20261216_g1_sentence1_regen_v1"></audio>
+              <a class="download" href="audio/G_1_zheng_qinwen_振奋鼓舞.mp3?v=20261216_g1_sentence1_regen_v1" download>下载 G</a>
             </div>
             <div class="voice">
               <div class="voice-top"><span class="voice-name">G · 中国女主播 · 音调档位（清洁版）</span><span class="voice-meta">62.3 s · 音调起伏可调</span></div>
@@ -325,8 +325,8 @@ The victory earned Zheng 1,000 ranking points and over 1.1 million U.S. dollars 
                 <input class="prosody-slider" id="g1-prosody" type="range" min="0" max="5" step="1" value="2" aria-label="G 情绪加强版音调起伏" aria-valuetext="适中，重点强调 1.2 半音">
                 <div class="prosody-scale" aria-hidden="true"><span>自然</span><span>轻微</span><span>适中</span><span>明显</span><span>高能</span><span>峰值</span></div>
               </div>
-              <audio id="g1-prosody-audio" controls preload="metadata" src="audio/G_1_zheng_qinwen_情绪加强版_balanced_clean.mp3?v=20261216_g1_splice_fix_v1"></audio>
-              <a class="download" id="g1-prosody-download" href="audio/G_1_zheng_qinwen_情绪加强版_balanced_clean.mp3?v=20261216_g1_splice_fix_v1" download="G_1_zheng_qinwen_情绪加强版_balanced_clean.mp3">下载当前档位</a>
+              <audio id="g1-prosody-audio" controls preload="metadata" src="audio/G_1_zheng_qinwen_情绪加强版_balanced_clean.mp3?v=20261216_g1_sentence1_regen_v1"></audio>
+              <a class="download" id="g1-prosody-download" href="audio/G_1_zheng_qinwen_情绪加强版_balanced_clean.mp3?v=20261216_g1_sentence1_regen_v1" download="G_1_zheng_qinwen_情绪加强版_balanced_clean.mp3">下载当前档位</a>
             </div>
             <div class="voice">
               <div class="voice-top"><span class="voice-name">F · 欧美女主播</span><span class="voice-meta">64.9 s · 末词完整释放</span></div>
@@ -476,7 +476,7 @@ The proposed lead investor is a New York venture capital firm founded by Joshua 
 
       const applyLevel = () => {
         const level = levels[Number(slider.value)] || levels[2];
-        const url = `audio/${level.file}?v=20261216_g1_splice_fix_v1`;
+        const url = `audio/${level.file}?v=20261216_g1_sentence1_regen_v1`;
         audio.pause();
         audio.src = url;
         audio.load();
