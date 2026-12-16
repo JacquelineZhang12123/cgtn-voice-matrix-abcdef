@@ -225,13 +225,13 @@
     <div class="header-inner">
       <p class="eyebrow">CGTN Sports Voice Lab · 2026-12-16 · V5.0</p>
       <h1>1214 体育播客女主持 5.0 版｜G/F/E 音色审听</h1>
-      <p class="lede">这是女声主持播报模型 5.0 版审听页。页面将三条体育新闻的朗读文本与 G、F、E 三个女声音色放在同一屏内。建议按 G → F → E 顺序试听，重点判断音色统一性、语速稳定性、重音自然度和句尾完整性。</p>
+      <p class="lede">这是女声主持播报模型 5.0 版审听页。页面将三条体育新闻的朗读文本与 G、F、E 三个女声音色放在同一屏内；第二条新闻额外加入 G 的 IndexTTS 2.5 悲伤对照，便于直接比较沉痛语气。建议按 G → F → E 顺序试听。</p>
       <div class="system-strip" aria-label="本次生成设置">
         <a class="system-pill primary" href="download/1214-sports-host-5.zip">下载完整资料包（ZIP）</a>
         <span class="system-pill primary">自然表达与语义重音：G 融合 Tina 与 ESPN 音色</span>
         <span class="system-pill">G 权重：原五源 68% + Tina 17% + ESPN 15%</span>
         <span class="system-pill">音色顺序：G → F → E</span>
-        <span class="system-pill">9 条审听音频</span>
+        <span class="system-pill">10 条审听音频</span>
         <span class="system-pill">24 kHz / 单声道</span>
         <span class="system-pill">-16 LUFS · 真峰值 ≤ -2 dBTP</span>
       </div>
@@ -250,7 +250,7 @@
       </div>
       <div>
         <strong>呼吸、重音与完整度</strong>
-        <p>新版 G 以整篇自然语言表演指令连续生成并保留模型节奏；三处 Zheng 采用英语单音节发音校准，避免读成 zeng。第一段第二句与最后一句采用整句均匀语速，末句已整句重新生成，不再对句内做局部变速。首句前单次吸气，完整句之间只吸一声，末句后不追加吸气。</p>
+        <p>新版 G 以整篇自然语言表演指令连续生成并保留模型节奏；三处 Zheng 采用英语单音节发音校准，避免读成 zeng。第一段第二句与最后一句采用整句均匀语速，末句已整句重新生成，不再对句内做局部变速。首句前单次吸气，完整句之间只吸一声，末句后不追加吸气。第二条新增的 IndexTTS 2.5 对照仅在悲伤情绪上做尝试，复用相同气口与响度，原 G 版本保持不动。</p>
       </div>
     </div>
 
@@ -323,13 +323,19 @@ He was competing in only his third marathon.
 Kiptum had announced he would attempt in April to become the first man to run an official marathon under the two-hour mark.</p>
         </div>
         <div class="audio-block">
-          <h3>音色试听 · G → F → E</h3>
+          <h3>音色试听 · G 原版 / IndexTTS 悲伤对照 → F → E</h3>
           <div class="audio-list">
             <div class="voice">
               <div class="voice-top"><span class="voice-name">G · 中国女主播</span><span class="voice-meta">34.1 s · 整篇连贯与哀悼收束</span></div>
               <p class="voice-desc">新版 G 先以整篇自然语言指令完成连贯朗读，再统一变速校准；前五句保持沉痛，最后一句转为陈述性的平静收束，句间只插入单次自然吸气，末句后无多余吸气。</p>
               <audio controls preload="metadata" src="audio/G_2_kiptum_沉痛哀悼.mp3?v=20261216_g_espn_v1"></audio>
               <a class="download" href="audio/G_2_kiptum_沉痛哀悼.mp3?v=20261216_g_espn_v1" download>下载 G</a>
+            </div>
+            <div class="voice">
+              <div class="voice-top"><span class="voice-name">G · 中国女主播（IndexTTS 2.5 悲伤对照）</span><span class="voice-meta">34.2 s · 低沉哀悼语气</span></div>
+              <p class="voice-desc">使用本机 IndexTTS 2.5，固定 G 的音色参考并加入悲伤情绪音频参考。前五句更低沉，末句略收回为陈述性收束；六处气口、总时长和整体响度与当前 G 版对齐。作为悲伤情绪候选保留，不替换原版。</p>
+              <audio controls preload="metadata" src="audio/G_2_kiptum_沉痛哀悼_IndexTTS候选.mp3?v=20261216_indextts_g2_v1"></audio>
+              <a class="download" href="audio/G_2_kiptum_沉痛哀悼_IndexTTS候选.mp3?v=20261216_indextts_g2_v1" download>下载 G · IndexTTS 对照</a>
             </div>
             <div class="voice">
               <div class="voice-top"><span class="voice-name">F · 欧美女主播</span><span class="voice-meta">37.8 s · 开头修复</span></div>
