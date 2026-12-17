@@ -1,0 +1,16 @@
+1214 体育播客女主持 5.0 版 · 音频清单
+
+E_1_zheng_qinwen_振奋鼓舞.mp3	63.312s
+E_2_kiptum_沉痛哀悼.mp3	36.816s
+E_3_uefa_fifa_严肃审慎.mp3	43.056s
+F_1_zheng_qinwen_振奋鼓舞.mp3	64.920s
+F_2_kiptum_沉痛哀悼.mp3	37.800s
+F_3_uefa_fifa_严肃审慎.mp3	42.696s
+G_1_zheng_qinwen_情绪加强版_balanced_clean.mp3	62.088s
+G_1_zheng_qinwen_情绪加强版_moderate_clean.mp3	62.088s
+G_1_zheng_qinwen_情绪加强版_peak_clean.mp3	62.088s
+G_1_zheng_qinwen_情绪加强版_soft_clean.mp3	62.088s
+G_1_zheng_qinwen_情绪加强版_strong_clean.mp3	62.088s
+G_1_zheng_qinwen_振奋鼓舞.mp3	62.088s
+G_2_kiptum_沉痛哀悼.mp3	35.880s
+G_3_uefa_fifa_严肃审慎.mp3	40.344s
