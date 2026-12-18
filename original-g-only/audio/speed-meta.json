@@ -21,8 +21,12 @@
   "stories": {
     "story-1": {
       "source": "G_1_zheng_qinwen_振奋鼓舞.mp3",
-      "baseline_duration_seconds": 62.025,
-      "baseline_wpm": 149.0,
+      "speed_reference_shift_vs_original": 1.1,
+      "display_1_00_equals_original_factor": 1.1,
+      "original_baseline_duration_seconds": 62.025,
+      "original_baseline_wpm": 149.0,
+      "baseline_duration_seconds": 57.144,
+      "baseline_wpm": 163.9,
       "speech_segment_count": 16,
       "protected_pause_count": 15,
       "speech_seconds": 54.26,
@@ -93,83 +97,183 @@
           61.66
         ]
       ],
+      "breath_refresh": {
+        "original_duration_seconds": 62.025,
+        "modified_duration_seconds": 62.025,
+        "timeline_unchanged": true,
+        "donors": {
+          "A": {
+            "label": "Her ranking... 句首喘气",
+            "start": 32.473,
+            "end": 32.811,
+            "samples": 8112,
+            "seconds": 0.338
+          },
+          "B": {
+            "label": "The victory earned... 句首喘气",
+            "start": 42.78,
+            "end": 43.184,
+            "samples": 9696,
+            "seconds": 0.404
+          }
+        },
+        "replacements": [
+          {
+            "name": "opening",
+            "gap_seconds": [
+              0.0,
+              0.776
+            ],
+            "donor": "B",
+            "donor_placement_seconds": [
+              0.212,
+              0.616
+            ],
+            "lead_silence_seconds": 0.212,
+            "trail_silence_seconds": 0.16
+          },
+          {
+            "name": "sentence_1_to_2",
+            "gap_seconds": [
+              6.385,
+              6.738
+            ],
+            "donor": "A",
+            "donor_placement_seconds": [
+              6.3925,
+              6.7305
+            ],
+            "lead_silence_seconds": 0.0075,
+            "trail_silence_seconds": 0.0075
+          },
+          {
+            "name": "sentence_2_to_3",
+            "gap_seconds": [
+              14.688,
+              15.696
+            ],
+            "donor": "B",
+            "donor_placement_seconds": [
+              15.052,
+              15.456
+            ],
+            "lead_silence_seconds": 0.364,
+            "trail_silence_seconds": 0.24
+          },
+          {
+            "name": "sentence_3_to_4",
+            "gap_seconds": [
+              21.568,
+              22.108
+            ],
+            "donor": "A",
+            "donor_placement_seconds": [
+              21.65,
+              21.988
+            ],
+            "lead_silence_seconds": 0.082,
+            "trail_silence_seconds": 0.12
+          }
+        ],
+        "untouched_breaths": [
+          {
+            "name": "sentence_4_to_5",
+            "source": "original approved breath A"
+          },
+          {
+            "name": "sentence_5_to_6",
+            "source": "original approved breath B"
+          }
+        ]
+      },
       "variants": {
         "0.90": {
           "file": "speed/G_1_zheng_qinwen_振奋鼓舞__speed_0.90.mp3",
           "factor": 0.9,
-          "wpm": 134.1,
-          "expected_duration_seconds": 68.054,
-          "encoded_duration_seconds": 68.054
+          "processing_factor_vs_original": 0.99,
+          "wpm": 147.5,
+          "expected_duration_seconds": 62.573,
+          "encoded_duration_seconds": 62.64
         },
         "0.92": {
           "file": "speed/G_1_zheng_qinwen_振奋鼓舞__speed_0.92.mp3",
           "factor": 0.92,
-          "wpm": 137.1,
-          "expected_duration_seconds": 66.743,
-          "encoded_duration_seconds": 66.743
+          "processing_factor_vs_original": 1.012,
+          "wpm": 150.8,
+          "expected_duration_seconds": 61.382,
+          "encoded_duration_seconds": 61.44
         },
         "0.94": {
           "file": "speed/G_1_zheng_qinwen_振奋鼓舞__speed_0.94.mp3",
           "factor": 0.94,
-          "wpm": 140.0,
-          "expected_duration_seconds": 65.488,
-          "encoded_duration_seconds": 65.488
+          "processing_factor_vs_original": 1.034,
+          "wpm": 154.0,
+          "expected_duration_seconds": 60.241,
+          "encoded_duration_seconds": 60.312
         },
         "0.96": {
           "file": "speed/G_1_zheng_qinwen_振奋鼓舞__speed_0.96.mp3",
           "factor": 0.96,
-          "wpm": 143.0,
-          "expected_duration_seconds": 64.286,
-          "encoded_duration_seconds": 64.286
+          "processing_factor_vs_original": 1.056,
+          "wpm": 157.3,
+          "expected_duration_seconds": 59.148,
+          "encoded_duration_seconds": 59.208
         },
         "0.98": {
           "file": "speed/G_1_zheng_qinwen_振奋鼓舞__speed_0.98.mp3",
           "factor": 0.98,
-          "wpm": 146.0,
-          "expected_duration_seconds": 63.132,
-          "encoded_duration_seconds": 63.132
+          "processing_factor_vs_original": 1.078,
+          "wpm": 160.6,
+          "expected_duration_seconds": 58.099,
+          "encoded_duration_seconds": 58.152
         },
         "1.00": {
-          "file": "G_1_zheng_qinwen_振奋鼓舞.mp3",
+          "file": "speed/G_1_zheng_qinwen_振奋鼓舞__speed_1.00.mp3",
           "factor": 1.0,
-          "wpm": 149.0,
-          "expected_duration_seconds": 62.025,
-          "encoded_duration_seconds": 62.025
+          "processing_factor_vs_original": 1.1,
+          "wpm": 163.9,
+          "expected_duration_seconds": 57.092,
+          "encoded_duration_seconds": 57.144
         },
         "1.02": {
           "file": "speed/G_1_zheng_qinwen_振奋鼓舞__speed_1.02.mp3",
           "factor": 1.02,
-          "wpm": 152.0,
-          "expected_duration_seconds": 60.961,
-          "encoded_duration_seconds": 60.962
+          "processing_factor_vs_original": 1.122,
+          "wpm": 167.1,
+          "expected_duration_seconds": 56.125,
+          "encoded_duration_seconds": 56.184
         },
         "1.04": {
           "file": "speed/G_1_zheng_qinwen_振奋鼓舞__speed_1.04.mp3",
           "factor": 1.04,
-          "wpm": 154.9,
-          "expected_duration_seconds": 59.938,
-          "encoded_duration_seconds": 59.938
+          "processing_factor_vs_original": 1.144,
+          "wpm": 170.4,
+          "expected_duration_seconds": 55.195,
+          "encoded_duration_seconds": 55.248
         },
         "1.06": {
           "file": "speed/G_1_zheng_qinwen_振奋鼓舞__speed_1.06.mp3",
           "factor": 1.06,
-          "wpm": 157.9,
-          "expected_duration_seconds": 58.954,
-          "encoded_duration_seconds": 58.954
+          "processing_factor_vs_original": 1.166,
+          "wpm": 173.7,
+          "expected_duration_seconds": 54.3,
+          "encoded_duration_seconds": 54.36
         },
         "1.08": {
           "file": "speed/G_1_zheng_qinwen_振奋鼓舞__speed_1.08.mp3",
           "factor": 1.08,
-          "wpm": 160.9,
-          "expected_duration_seconds": 58.006,
-          "encoded_duration_seconds": 58.006
+          "processing_factor_vs_original": 1.188,
+          "wpm": 177.0,
+          "expected_duration_seconds": 53.438,
+          "encoded_duration_seconds": 53.496
         },
         "1.10": {
           "file": "speed/G_1_zheng_qinwen_振奋鼓舞__speed_1.10.mp3",
           "factor": 1.1,
-          "wpm": 163.9,
-          "expected_duration_seconds": 57.092,
-          "encoded_duration_seconds": 57.092
+          "processing_factor_vs_original": 1.21,
+          "wpm": 180.3,
+          "expected_duration_seconds": 52.608,
+          "encoded_duration_seconds": 52.656
         }
       }
     },
@@ -461,5 +565,6 @@
         }
       }
     }
-  }
+  },
+  "story_1_speed_reference": "display 1.00x = previous 1.10x; every slower/faster step shifts proportionally while breaths and pauses remain untouched"
 }
