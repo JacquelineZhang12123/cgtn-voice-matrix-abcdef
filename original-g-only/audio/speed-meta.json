@@ -1,0 +1,465 @@
+{
+  "method": "speech-segment-only atempo; non-speech regions copied unchanged",
+  "global_stretch": false,
+  "browser_playback_rate": false,
+  "sample_rate": 24000,
+  "speech_threshold_db": -28.0,
+  "min_preserved_pause_seconds": 0.16,
+  "factors": [
+    0.9,
+    0.92,
+    0.94,
+    0.96,
+    0.98,
+    1.0,
+    1.02,
+    1.04,
+    1.06,
+    1.08,
+    1.1
+  ],
+  "stories": {
+    "story-1": {
+      "source": "G_1_zheng_qinwen_振奋鼓舞.mp3",
+      "baseline_duration_seconds": 62.025,
+      "baseline_wpm": 149.0,
+      "speech_segment_count": 16,
+      "protected_pause_count": 15,
+      "speech_seconds": 54.26,
+      "preserved_non_speech_seconds": 7.765,
+      "speech_segments": [
+        [
+          0.8,
+          6.37
+        ],
+        [
+          6.75,
+          9.34
+        ],
+        [
+          9.65,
+          10.26
+        ],
+        [
+          10.45,
+          14.66
+        ],
+        [
+          15.75,
+          21.45
+        ],
+        [
+          22.15,
+          26.86
+        ],
+        [
+          27.2,
+          29.37
+        ],
+        [
+          29.55,
+          32.32
+        ],
+        [
+          33.02,
+          36.32
+        ],
+        [
+          36.49,
+          39.86
+        ],
+        [
+          40.23,
+          42.77
+        ],
+        [
+          43.35,
+          47.81
+        ],
+        [
+          48.13,
+          51.25
+        ],
+        [
+          51.85,
+          54.47
+        ],
+        [
+          54.75,
+          57.82
+        ],
+        [
+          58.21,
+          61.66
+        ]
+      ],
+      "variants": {
+        "0.90": {
+          "file": "speed/G_1_zheng_qinwen_振奋鼓舞__speed_0.90.mp3",
+          "factor": 0.9,
+          "wpm": 134.1,
+          "expected_duration_seconds": 68.054,
+          "encoded_duration_seconds": 68.054
+        },
+        "0.92": {
+          "file": "speed/G_1_zheng_qinwen_振奋鼓舞__speed_0.92.mp3",
+          "factor": 0.92,
+          "wpm": 137.1,
+          "expected_duration_seconds": 66.743,
+          "encoded_duration_seconds": 66.743
+        },
+        "0.94": {
+          "file": "speed/G_1_zheng_qinwen_振奋鼓舞__speed_0.94.mp3",
+          "factor": 0.94,
+          "wpm": 140.0,
+          "expected_duration_seconds": 65.488,
+          "encoded_duration_seconds": 65.488
+        },
+        "0.96": {
+          "file": "speed/G_1_zheng_qinwen_振奋鼓舞__speed_0.96.mp3",
+          "factor": 0.96,
+          "wpm": 143.0,
+          "expected_duration_seconds": 64.286,
+          "encoded_duration_seconds": 64.286
+        },
+        "0.98": {
+          "file": "speed/G_1_zheng_qinwen_振奋鼓舞__speed_0.98.mp3",
+          "factor": 0.98,
+          "wpm": 146.0,
+          "expected_duration_seconds": 63.132,
+          "encoded_duration_seconds": 63.132
+        },
+        "1.00": {
+          "file": "G_1_zheng_qinwen_振奋鼓舞.mp3",
+          "factor": 1.0,
+          "wpm": 149.0,
+          "expected_duration_seconds": 62.025,
+          "encoded_duration_seconds": 62.025
+        },
+        "1.02": {
+          "file": "speed/G_1_zheng_qinwen_振奋鼓舞__speed_1.02.mp3",
+          "factor": 1.02,
+          "wpm": 152.0,
+          "expected_duration_seconds": 60.961,
+          "encoded_duration_seconds": 60.962
+        },
+        "1.04": {
+          "file": "speed/G_1_zheng_qinwen_振奋鼓舞__speed_1.04.mp3",
+          "factor": 1.04,
+          "wpm": 154.9,
+          "expected_duration_seconds": 59.938,
+          "encoded_duration_seconds": 59.938
+        },
+        "1.06": {
+          "file": "speed/G_1_zheng_qinwen_振奋鼓舞__speed_1.06.mp3",
+          "factor": 1.06,
+          "wpm": 157.9,
+          "expected_duration_seconds": 58.954,
+          "encoded_duration_seconds": 58.954
+        },
+        "1.08": {
+          "file": "speed/G_1_zheng_qinwen_振奋鼓舞__speed_1.08.mp3",
+          "factor": 1.08,
+          "wpm": 160.9,
+          "expected_duration_seconds": 58.006,
+          "encoded_duration_seconds": 58.006
+        },
+        "1.10": {
+          "file": "speed/G_1_zheng_qinwen_振奋鼓舞__speed_1.10.mp3",
+          "factor": 1.1,
+          "wpm": 163.9,
+          "expected_duration_seconds": 57.092,
+          "encoded_duration_seconds": 57.092
+        }
+      }
+    },
+    "story-2": {
+      "source": "G_2_kiptum_沉痛哀悼.mp3",
+      "baseline_duration_seconds": 35.815,
+      "baseline_wpm": 147.4,
+      "speech_segment_count": 14,
+      "protected_pause_count": 13,
+      "speech_seconds": 29.53,
+      "preserved_non_speech_seconds": 6.285,
+      "speech_segments": [
+        [
+          0.74,
+          3.7
+        ],
+        [
+          3.91,
+          7.37
+        ],
+        [
+          8.03,
+          10.65
+        ],
+        [
+          10.81,
+          11.77
+        ],
+        [
+          12.01,
+          12.91
+        ],
+        [
+          13.62,
+          15.52
+        ],
+        [
+          15.89,
+          17.59
+        ],
+        [
+          18.25,
+          23.48
+        ],
+        [
+          24.19,
+          25.29
+        ],
+        [
+          25.6,
+          26.37
+        ],
+        [
+          26.57,
+          27.64
+        ],
+        [
+          28.27,
+          31.43
+        ],
+        [
+          31.63,
+          32.93
+        ],
+        [
+          33.1,
+          35.5
+        ]
+      ],
+      "variants": {
+        "0.90": {
+          "file": "speed/G_2_kiptum_沉痛哀悼__speed_0.90.mp3",
+          "factor": 0.9,
+          "wpm": 132.7,
+          "expected_duration_seconds": 39.096,
+          "encoded_duration_seconds": 39.098
+        },
+        "0.92": {
+          "file": "speed/G_2_kiptum_沉痛哀悼__speed_0.92.mp3",
+          "factor": 0.92,
+          "wpm": 135.6,
+          "expected_duration_seconds": 38.383,
+          "encoded_duration_seconds": 38.383
+        },
+        "0.94": {
+          "file": "speed/G_2_kiptum_沉痛哀悼__speed_0.94.mp3",
+          "factor": 0.94,
+          "wpm": 138.6,
+          "expected_duration_seconds": 37.7,
+          "encoded_duration_seconds": 37.7
+        },
+        "0.96": {
+          "file": "speed/G_2_kiptum_沉痛哀悼__speed_0.96.mp3",
+          "factor": 0.96,
+          "wpm": 141.5,
+          "expected_duration_seconds": 37.045,
+          "encoded_duration_seconds": 37.045
+        },
+        "0.98": {
+          "file": "speed/G_2_kiptum_沉痛哀悼__speed_0.98.mp3",
+          "factor": 0.98,
+          "wpm": 144.5,
+          "expected_duration_seconds": 36.418,
+          "encoded_duration_seconds": 36.418
+        },
+        "1.00": {
+          "file": "G_2_kiptum_沉痛哀悼.mp3",
+          "factor": 1.0,
+          "wpm": 147.4,
+          "expected_duration_seconds": 35.815,
+          "encoded_duration_seconds": 35.815
+        },
+        "1.02": {
+          "file": "speed/G_2_kiptum_沉痛哀悼__speed_1.02.mp3",
+          "factor": 1.02,
+          "wpm": 150.4,
+          "expected_duration_seconds": 35.236,
+          "encoded_duration_seconds": 35.236
+        },
+        "1.04": {
+          "file": "speed/G_2_kiptum_沉痛哀悼__speed_1.04.mp3",
+          "factor": 1.04,
+          "wpm": 153.3,
+          "expected_duration_seconds": 34.679,
+          "encoded_duration_seconds": 34.679
+        },
+        "1.06": {
+          "file": "speed/G_2_kiptum_沉痛哀悼__speed_1.06.mp3",
+          "factor": 1.06,
+          "wpm": 156.3,
+          "expected_duration_seconds": 34.143,
+          "encoded_duration_seconds": 34.144
+        },
+        "1.08": {
+          "file": "speed/G_2_kiptum_沉痛哀悼__speed_1.08.mp3",
+          "factor": 1.08,
+          "wpm": 159.2,
+          "expected_duration_seconds": 33.628,
+          "encoded_duration_seconds": 33.628
+        },
+        "1.10": {
+          "file": "speed/G_2_kiptum_沉痛哀悼__speed_1.10.mp3",
+          "factor": 1.1,
+          "wpm": 162.2,
+          "expected_duration_seconds": 33.13,
+          "encoded_duration_seconds": 33.13
+        }
+      }
+    },
+    "story-3": {
+      "source": "G_3_uefa_fifa_严肃审慎.mp3",
+      "baseline_duration_seconds": 40.279,
+      "baseline_wpm": 149.0,
+      "speech_segment_count": 13,
+      "protected_pause_count": 12,
+      "speech_seconds": 34.02,
+      "preserved_non_speech_seconds": 6.259,
+      "speech_segments": [
+        [
+          0.71,
+          2.78
+        ],
+        [
+          3.12,
+          3.89
+        ],
+        [
+          4.31,
+          5.48
+        ],
+        [
+          5.73,
+          6.91
+        ],
+        [
+          7.09,
+          8.24
+        ],
+        [
+          8.77,
+          14.31
+        ],
+        [
+          15.3,
+          18.56
+        ],
+        [
+          18.73,
+          22.36
+        ],
+        [
+          22.72,
+          27.3
+        ],
+        [
+          27.7,
+          30.54
+        ],
+        [
+          31.55,
+          36.27
+        ],
+        [
+          36.61,
+          37.81
+        ],
+        [
+          38.02,
+          39.93
+        ]
+      ],
+      "variants": {
+        "0.90": {
+          "file": "speed/G_3_uefa_fifa_严肃审慎__speed_0.90.mp3",
+          "factor": 0.9,
+          "wpm": 134.1,
+          "expected_duration_seconds": 44.059,
+          "encoded_duration_seconds": 44.059
+        },
+        "0.92": {
+          "file": "speed/G_3_uefa_fifa_严肃审慎__speed_0.92.mp3",
+          "factor": 0.92,
+          "wpm": 137.0,
+          "expected_duration_seconds": 43.237,
+          "encoded_duration_seconds": 43.237
+        },
+        "0.94": {
+          "file": "speed/G_3_uefa_fifa_严肃审慎__speed_0.94.mp3",
+          "factor": 0.94,
+          "wpm": 140.0,
+          "expected_duration_seconds": 42.45,
+          "encoded_duration_seconds": 42.451
+        },
+        "0.96": {
+          "file": "speed/G_3_uefa_fifa_严肃审慎__speed_0.96.mp3",
+          "factor": 0.96,
+          "wpm": 143.0,
+          "expected_duration_seconds": 41.697,
+          "encoded_duration_seconds": 41.697
+        },
+        "0.98": {
+          "file": "speed/G_3_uefa_fifa_严肃审慎__speed_0.98.mp3",
+          "factor": 0.98,
+          "wpm": 146.0,
+          "expected_duration_seconds": 40.973,
+          "encoded_duration_seconds": 40.973
+        },
+        "1.00": {
+          "file": "G_3_uefa_fifa_严肃审慎.mp3",
+          "factor": 1.0,
+          "wpm": 149.0,
+          "expected_duration_seconds": 40.279,
+          "encoded_duration_seconds": 40.279
+        },
+        "1.02": {
+          "file": "speed/G_3_uefa_fifa_严肃审慎__speed_1.02.mp3",
+          "factor": 1.02,
+          "wpm": 151.9,
+          "expected_duration_seconds": 39.612,
+          "encoded_duration_seconds": 39.612
+        },
+        "1.04": {
+          "file": "speed/G_3_uefa_fifa_严肃审慎__speed_1.04.mp3",
+          "factor": 1.04,
+          "wpm": 154.9,
+          "expected_duration_seconds": 38.971,
+          "encoded_duration_seconds": 38.97
+        },
+        "1.06": {
+          "file": "speed/G_3_uefa_fifa_严肃审慎__speed_1.06.mp3",
+          "factor": 1.06,
+          "wpm": 157.9,
+          "expected_duration_seconds": 38.353,
+          "encoded_duration_seconds": 38.354
+        },
+        "1.08": {
+          "file": "speed/G_3_uefa_fifa_严肃审慎__speed_1.08.mp3",
+          "factor": 1.08,
+          "wpm": 160.9,
+          "expected_duration_seconds": 37.759,
+          "encoded_duration_seconds": 37.759
+        },
+        "1.10": {
+          "file": "speed/G_3_uefa_fifa_严肃审慎__speed_1.10.mp3",
+          "factor": 1.1,
+          "wpm": 163.9,
+          "expected_duration_seconds": 37.186,
+          "encoded_duration_seconds": 37.186
+        }
+      }
+    }
+  }
+}
