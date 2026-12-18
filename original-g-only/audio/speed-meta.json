@@ -23,1650 +23,627 @@
       "source": "G_1_zheng_qinwen_振奋鼓舞.mp3",
       "speed_reference_shift_vs_original": 1.1,
       "display_1_00_equals_original_factor": 1.1,
-      "original_baseline_duration_seconds": 60.776,
-      "original_baseline_wpm": 152.0,
-      "baseline_duration_seconds": 55.625,
-      "baseline_wpm": 167.2,
-      "speech_segment_count": 6,
-      "protected_pause_count": 5,
-      "speech_seconds": 56.659,
-      "preserved_non_speech_seconds": 4.117,
+      "original_baseline_duration_seconds": 62.025,
+      "original_baseline_wpm": 149.0,
+      "baseline_duration_seconds": 57.144,
+      "baseline_wpm": 163.9,
+      "speech_segment_count": 16,
+      "protected_pause_count": 15,
+      "speech_seconds": 54.26,
+      "preserved_non_speech_seconds": 7.765,
       "speech_segments": [
         [
-          0.677,
-          13.547
+          0.8,
+          6.37
         ],
         [
-          14.177,
-          19.537
+          6.75,
+          9.34
         ],
         [
-          20.267,
-          29.897
+          9.65,
+          10.26
         ],
         [
-          30.617,
-          40.827
+          10.45,
+          14.66
         ],
         [
-          41.457,
-          48.887
+          15.75,
+          21.45
         ],
         [
-          49.617,
-          60.776
+          22.15,
+          26.86
+        ],
+        [
+          27.2,
+          29.37
+        ],
+        [
+          29.55,
+          32.32
+        ],
+        [
+          33.02,
+          36.32
+        ],
+        [
+          36.49,
+          39.86
+        ],
+        [
+          40.23,
+          42.77
+        ],
+        [
+          43.35,
+          47.81
+        ],
+        [
+          48.13,
+          51.25
+        ],
+        [
+          51.85,
+          54.47
+        ],
+        [
+          54.75,
+          57.82
+        ],
+        [
+          58.21,
+          61.66
         ]
       ],
       "breath_refresh": {
-        "opening_source_speech_start_seconds": 0.22,
-        "opening_prefix_samples": 16248,
-        "sentence_gap_count": 5,
+        "method": "clean H/V donor extraction + original-timeline-safe placement",
+        "original_duration_seconds": 62.025,
+        "modified_duration_seconds": 62.025,
+        "added_pause_seconds": 0.0,
+        "donors": {
+          "H": {
+            "label": "Her ranking subsequently fell... 句首喘气",
+            "start": 42.925,
+            "end": 43.18,
+            "samples": 6120,
+            "seconds": 0.255,
+            "rms_dbfs": -47.99,
+            "peak_dbfs": -34.14,
+            "harmonicity": 0.2962
+          },
+          "V": {
+            "label": "The victory earned Zheng... 句首喘气",
+            "start": 51.42,
+            "end": 51.712,
+            "samples": 7008,
+            "seconds": 0.292,
+            "rms_dbfs": -47.1,
+            "peak_dbfs": -32.95,
+            "harmonicity": 0.2744
+          }
+        },
         "replacements": [
           {
             "name": "opening",
+            "source_region_seconds": [
+              0.0,
+              0.786
+            ],
+            "source_region_samples": [
+              0,
+              18864
+            ],
+            "new_region_seconds": [
+              0.0,
+              0.786
+            ],
             "donor": "V",
-            "lead_silence_seconds": 0.26,
-            "tail_silence_seconds": 0.135,
+            "donor_label": "The victory earned Zheng... 句首喘气",
             "donor_placement_seconds": [
-              0.26,
-              0.552
-            ]
+              0.34,
+              0.632
+            ],
+            "lead_silence_seconds": 0.34,
+            "tail_silence_seconds": 0.154,
+            "added_pause_seconds": 0.0
+          },
+          {
+            "name": "sunday_to_defeating",
+            "source_region_seconds": [
+              6.44,
+              6.715
+            ],
+            "source_region_samples": [
+              154560,
+              161160
+            ],
+            "new_region_seconds": [
+              6.44,
+              6.715
+            ],
+            "donor": "H",
+            "donor_label": "Her ranking subsequently fell... 句首喘气",
+            "donor_placement_seconds": [
+              6.445,
+              6.7
+            ],
+            "lead_silence_seconds": 0.005,
+            "tail_silence_seconds": 0.015,
+            "added_pause_seconds": 0.0
           },
           {
             "name": "sentence_1_to_2",
-            "donor": "H",
-            "final_gap_samples": [
-              325128,
-              340248
+            "source_region_seconds": [
+              14.69,
+              15.705
             ],
-            "source_silence_seconds": [
-              13.03,
-              13.73
+            "source_region_samples": [
+              352560,
+              376920
             ],
-            "final_silence_seconds": [
-              13.08,
-              13.71
+            "new_region_seconds": [
+              14.69,
+              15.705
             ],
+            "donor": "V",
+            "donor_label": "The victory earned Zheng... 句首喘气",
             "donor_placement_seconds": [
-              13.797,
-              14.052
+              15.263,
+              15.555
             ],
-            "lead_silence_seconds": 0.25,
-            "tail_silence_seconds": 0.125
+            "lead_silence_seconds": 0.573,
+            "tail_silence_seconds": 0.15,
+            "added_pause_seconds": 0.0
           },
           {
             "name": "sentence_2_to_3",
-            "donor": "V",
-            "final_gap_samples": [
-              468888,
-              486408
+            "source_region_seconds": [
+              21.58,
+              22.125
             ],
-            "source_silence_seconds": [
-              19.02,
-              19.82
+            "source_region_samples": [
+              517920,
+              531000
             ],
-            "final_silence_seconds": [
-              19.07,
-              19.8
+            "new_region_seconds": [
+              21.58,
+              22.125
             ],
+            "donor": "H",
+            "donor_label": "Her ranking subsequently fell... 句首喘气",
             "donor_placement_seconds": [
-              19.85,
-              20.142
+              21.72,
+              21.975
             ],
-            "lead_silence_seconds": 0.313,
-            "tail_silence_seconds": 0.125
+            "lead_silence_seconds": 0.14,
+            "tail_silence_seconds": 0.15,
+            "added_pause_seconds": 0.0
           },
           {
             "name": "sentence_3_to_4",
+            "source_region_seconds": [
+              32.33,
+              33.0
+            ],
+            "source_region_samples": [
+              775920,
+              792000
+            ],
+            "new_region_seconds": [
+              32.33,
+              33.0
+            ],
             "donor": "H",
-            "final_gap_samples": [
-              717528,
-              734808
-            ],
-            "source_silence_seconds": [
-              29.38,
-              30.17
-            ],
-            "final_silence_seconds": [
-              29.43,
-              30.15
-            ],
+            "donor_label": "Her ranking subsequently fell... 句首喘气",
             "donor_placement_seconds": [
-              30.237,
-              30.492
+              32.6,
+              32.855
             ],
-            "lead_silence_seconds": 0.34,
-            "tail_silence_seconds": 0.125
-          },
+            "lead_silence_seconds": 0.27,
+            "tail_silence_seconds": 0.145,
+            "added_pause_seconds": 0.0
+          }
+        ],
+        "untouched_approved_breaths": [
           {
             "name": "sentence_4_to_5",
-            "donor": "V",
-            "final_gap_samples": [
-              979848,
-              994968
-            ],
-            "source_silence_seconds": [
-              40.31,
-              41.01
-            ],
-            "final_silence_seconds": [
-              40.36,
-              40.99
-            ],
-            "donor_placement_seconds": [
-              41.04,
-              41.332
-            ],
-            "lead_silence_seconds": 0.213,
-            "tail_silence_seconds": 0.125
+            "donor": "H",
+            "seconds": [
+              42.925,
+              43.18
+            ]
           },
           {
             "name": "sentence_5_to_6",
-            "donor": "H",
-            "final_gap_samples": [
-              1173288,
-              1190808
-            ],
-            "source_silence_seconds": [
-              48.37,
-              49.17
-            ],
-            "final_silence_seconds": [
-              48.42,
-              49.15
-            ],
-            "donor_placement_seconds": [
-              49.237,
-              49.492
-            ],
-            "lead_silence_seconds": 0.35,
-            "tail_silence_seconds": 0.125
+            "donor": "V",
+            "seconds": [
+              51.42,
+              51.712
+            ]
           }
-        ],
-        "final_tail_breath_added": false
-      },
-      "mastering": {
-        "source": "/Users/zhangjieqiong/Documents/ChatGPT/CGTN/outputs/20261218_g_quality_rebuild/qwen_g8_wav_seed02/story_1/G1_rate_1_10__tag.wav",
-        "eq_compress_filter": "highpass=f=68:poles=2,equalizer=f=700:t=q:w=0.85:g=1.8,equalizer=f=360:t=q:w=1.1:g=-0.5,equalizer=f=3000:t=q:w=1.0:g=0.4,highshelf=f=8000:t=q:w=0.7:g=0.5,deesser=i=0.08:m=0.25:f=0.55:s=o,acompressor=threshold=0.11:ratio=1.35:attack=20:release=180:knee=2.5:makeup=1",
-        "loudnorm_first_pass": {
-          "input_i": "-17.21",
-          "input_tp": "0.54",
-          "input_lra": "3.10",
-          "input_thresh": "-27.32",
-          "output_i": "-16.93",
-          "output_tp": "-2.50",
-          "output_lra": "2.40",
-          "output_thresh": "-27.04",
-          "normalization_type": "dynamic",
-          "target_offset": "0.93"
-        },
-        "loudnorm_second_pass": "loudnorm=I=-16:TP=-2.5:LRA=7:measured_I=-17.21:measured_TP=0.54:measured_LRA=3.10:measured_thresh=-27.32:offset=0.93:linear=true,alimiter=limit=0.750:attack=5:release=50:level=false",
-        "integrated_lufs": -16.3,
-        "lra_lu": 2.5,
-        "true_peak_dbfs": -2.3
-      },
-      "root_audio_loudness": {
-        "integrated_lufs": -16.7,
-        "lra_lu": 2.5,
-        "true_peak_dbfs": -2.7
+        ]
       },
       "variants": {
         "0.90": {
           "file": "speed/G_1_zheng_qinwen_振奋鼓舞__speed_0.90.mp3",
           "factor": 0.9,
           "processing_factor_vs_original": 0.99,
-          "wpm": 150.5,
-          "expected_duration_seconds": 61.348,
-          "encoded_duration_seconds": 61.348,
-          "loudness": {
-            "integrated_lufs": -16.7,
-            "lra_lu": 2.1,
-            "true_peak_dbfs": -3.0
-          },
-          "speed_mastering": {
-            "premaster_loudnorm_stats": {
-              "input_i": "-16.63",
-              "input_tp": "0.12",
-              "input_lra": "1.90",
-              "input_thresh": "-26.90",
-              "output_i": "-16.38",
-              "output_tp": "-2.50",
-              "output_lra": "2.00",
-              "output_thresh": "-26.66",
-              "normalization_type": "dynamic",
-              "target_offset": "0.38"
-            },
-            "filter_chain": "loudnorm=I=-16.30:TP=-2.50:LRA=7:measured_I=-16.63:measured_TP=0.12:measured_LRA=1.90:measured_thresh=-26.90:offset=0.38:linear=true,alimiter=limit=0.720:attack=5:release=50:level=false",
-            "probe_mp3": {
-              "integrated_lufs": -16.8,
-              "lra_lu": 2.1,
-              "true_peak_dbfs": -3.1
-            },
-            "calibration_gain_db": 0.1,
-            "target_lufs": -16.7,
-            "target_peak_ceiling_dbfs": -2.2
-          }
+          "wpm": 147.5,
+          "expected_duration_seconds": 62.573,
+          "encoded_duration_seconds": 62.64
         },
         "0.92": {
           "file": "speed/G_1_zheng_qinwen_振奋鼓舞__speed_0.92.mp3",
           "factor": 0.92,
           "processing_factor_vs_original": 1.012,
-          "wpm": 153.9,
-          "expected_duration_seconds": 60.104,
-          "encoded_duration_seconds": 60.104,
-          "loudness": {
-            "integrated_lufs": -16.7,
-            "lra_lu": 2.2,
-            "true_peak_dbfs": -2.8
-          },
-          "speed_mastering": {
-            "premaster_loudnorm_stats": {
-              "input_i": "-16.56",
-              "input_tp": "0.12",
-              "input_lra": "2.20",
-              "input_thresh": "-26.83",
-              "output_i": "-16.54",
-              "output_tp": "-2.50",
-              "output_lra": "2.10",
-              "output_thresh": "-26.83",
-              "normalization_type": "dynamic",
-              "target_offset": "0.54"
-            },
-            "filter_chain": "loudnorm=I=-16.30:TP=-2.50:LRA=7:measured_I=-16.56:measured_TP=0.12:measured_LRA=2.20:measured_thresh=-26.83:offset=0.54:linear=true,alimiter=limit=0.720:attack=5:release=50:level=false",
-            "probe_mp3": {
-              "integrated_lufs": -16.8,
-              "lra_lu": 2.2,
-              "true_peak_dbfs": -2.9
-            },
-            "calibration_gain_db": 0.1,
-            "target_lufs": -16.7,
-            "target_peak_ceiling_dbfs": -2.2
-          }
+          "wpm": 150.8,
+          "expected_duration_seconds": 61.382,
+          "encoded_duration_seconds": 61.44
         },
         "0.94": {
           "file": "speed/G_1_zheng_qinwen_振奋鼓舞__speed_0.94.mp3",
           "factor": 0.94,
           "processing_factor_vs_original": 1.034,
-          "wpm": 157.2,
-          "expected_duration_seconds": 58.913,
-          "encoded_duration_seconds": 58.913,
-          "loudness": {
-            "integrated_lufs": -16.7,
-            "lra_lu": 2.3,
-            "true_peak_dbfs": -3.1
-          },
-          "speed_mastering": {
-            "premaster_loudnorm_stats": {
-              "input_i": "-17.07",
-              "input_tp": "1.16",
-              "input_lra": "2.30",
-              "input_thresh": "-27.33",
-              "output_i": "-16.27",
-              "output_tp": "-2.50",
-              "output_lra": "2.00",
-              "output_thresh": "-26.55",
-              "normalization_type": "dynamic",
-              "target_offset": "0.27"
-            },
-            "filter_chain": "loudnorm=I=-16.30:TP=-2.50:LRA=7:measured_I=-17.07:measured_TP=1.16:measured_LRA=2.30:measured_thresh=-27.33:offset=0.27:linear=true,alimiter=limit=0.720:attack=5:release=50:level=false",
-            "probe_mp3": {
-              "integrated_lufs": -16.7,
-              "lra_lu": 2.3,
-              "true_peak_dbfs": -3.1
-            },
-            "calibration_gain_db": 0.0,
-            "target_lufs": -16.7,
-            "target_peak_ceiling_dbfs": -2.2
-          }
+          "wpm": 154.0,
+          "expected_duration_seconds": 60.241,
+          "encoded_duration_seconds": 60.312
         },
         "0.96": {
           "file": "speed/G_1_zheng_qinwen_振奋鼓舞__speed_0.96.mp3",
           "factor": 0.96,
           "processing_factor_vs_original": 1.056,
-          "wpm": 160.5,
-          "expected_duration_seconds": 57.771,
-          "encoded_duration_seconds": 57.771,
-          "loudness": {
-            "integrated_lufs": -16.7,
-            "lra_lu": 2.2,
-            "true_peak_dbfs": -3.0
-          },
-          "speed_mastering": {
-            "premaster_loudnorm_stats": {
-              "input_i": "-16.66",
-              "input_tp": "0.04",
-              "input_lra": "2.80",
-              "input_thresh": "-26.93",
-              "output_i": "-16.63",
-              "output_tp": "-2.50",
-              "output_lra": "2.30",
-              "output_thresh": "-26.90",
-              "normalization_type": "dynamic",
-              "target_offset": "0.63"
-            },
-            "filter_chain": "loudnorm=I=-16.30:TP=-2.50:LRA=7:measured_I=-16.66:measured_TP=0.04:measured_LRA=2.80:measured_thresh=-26.93:offset=0.63:linear=true,alimiter=limit=0.720:attack=5:release=50:level=false",
-            "probe_mp3": {
-              "integrated_lufs": -16.8,
-              "lra_lu": 2.2,
-              "true_peak_dbfs": -3.2
-            },
-            "calibration_gain_db": 0.1,
-            "target_lufs": -16.7,
-            "target_peak_ceiling_dbfs": -2.2
-          }
+          "wpm": 157.3,
+          "expected_duration_seconds": 59.148,
+          "encoded_duration_seconds": 59.208
         },
         "0.98": {
           "file": "speed/G_1_zheng_qinwen_振奋鼓舞__speed_0.98.mp3",
           "factor": 0.98,
           "processing_factor_vs_original": 1.078,
-          "wpm": 163.9,
-          "expected_duration_seconds": 56.676,
-          "encoded_duration_seconds": 56.676,
-          "loudness": {
-            "integrated_lufs": -16.7,
-            "lra_lu": 2.0,
-            "true_peak_dbfs": -2.8
-          },
-          "speed_mastering": {
-            "premaster_loudnorm_stats": {
-              "input_i": "-16.50",
-              "input_tp": "0.39",
-              "input_lra": "1.90",
-              "input_thresh": "-26.80",
-              "output_i": "-16.39",
-              "output_tp": "-2.50",
-              "output_lra": "2.10",
-              "output_thresh": "-26.69",
-              "normalization_type": "dynamic",
-              "target_offset": "0.39"
-            },
-            "filter_chain": "loudnorm=I=-16.30:TP=-2.50:LRA=7:measured_I=-16.50:measured_TP=0.39:measured_LRA=1.90:measured_thresh=-26.80:offset=0.39:linear=true,alimiter=limit=0.720:attack=5:release=50:level=false",
-            "probe_mp3": {
-              "integrated_lufs": -16.8,
-              "lra_lu": 2.0,
-              "true_peak_dbfs": -2.9
-            },
-            "calibration_gain_db": 0.1,
-            "target_lufs": -16.7,
-            "target_peak_ceiling_dbfs": -2.2
-          }
+          "wpm": 160.6,
+          "expected_duration_seconds": 58.099,
+          "encoded_duration_seconds": 58.152
         },
         "1.00": {
           "file": "speed/G_1_zheng_qinwen_振奋鼓舞__speed_1.00.mp3",
           "factor": 1.0,
           "processing_factor_vs_original": 1.1,
-          "wpm": 167.2,
-          "expected_duration_seconds": 55.625,
-          "encoded_duration_seconds": 55.625,
-          "loudness": {
-            "integrated_lufs": -16.7,
-            "lra_lu": 2.0,
-            "true_peak_dbfs": -3.0
-          },
-          "speed_mastering": {
-            "premaster_loudnorm_stats": {
-              "input_i": "-16.38",
-              "input_tp": "-0.20",
-              "input_lra": "2.00",
-              "input_thresh": "-26.65",
-              "output_i": "-16.50",
-              "output_tp": "-2.50",
-              "output_lra": "1.70",
-              "output_thresh": "-26.77",
-              "normalization_type": "dynamic",
-              "target_offset": "0.50"
-            },
-            "filter_chain": "loudnorm=I=-16.30:TP=-2.50:LRA=7:measured_I=-16.38:measured_TP=-0.20:measured_LRA=2.00:measured_thresh=-26.65:offset=0.50:linear=true,alimiter=limit=0.720:attack=5:release=50:level=false",
-            "probe_mp3": {
-              "integrated_lufs": -16.8,
-              "lra_lu": 2.0,
-              "true_peak_dbfs": -3.1
-            },
-            "calibration_gain_db": 0.1,
-            "target_lufs": -16.7,
-            "target_peak_ceiling_dbfs": -2.2
-          }
+          "wpm": 163.9,
+          "expected_duration_seconds": 57.092,
+          "encoded_duration_seconds": 57.144
         },
         "1.02": {
           "file": "speed/G_1_zheng_qinwen_振奋鼓舞__speed_1.02.mp3",
           "factor": 1.02,
           "processing_factor_vs_original": 1.122,
-          "wpm": 170.6,
-          "expected_duration_seconds": 54.615,
-          "encoded_duration_seconds": 54.615,
-          "loudness": {
-            "integrated_lufs": -16.7,
-            "lra_lu": 1.9,
-            "true_peak_dbfs": -2.8
-          },
-          "speed_mastering": {
-            "premaster_loudnorm_stats": {
-              "input_i": "-16.42",
-              "input_tp": "0.30",
-              "input_lra": "2.10",
-              "input_thresh": "-26.69",
-              "output_i": "-16.50",
-              "output_tp": "-2.50",
-              "output_lra": "1.80",
-              "output_thresh": "-26.79",
-              "normalization_type": "dynamic",
-              "target_offset": "0.50"
-            },
-            "filter_chain": "loudnorm=I=-16.30:TP=-2.50:LRA=7:measured_I=-16.42:measured_TP=0.30:measured_LRA=2.10:measured_thresh=-26.69:offset=0.50:linear=true,alimiter=limit=0.720:attack=5:release=50:level=false",
-            "probe_mp3": {
-              "integrated_lufs": -16.8,
-              "lra_lu": 1.9,
-              "true_peak_dbfs": -2.9
-            },
-            "calibration_gain_db": 0.1,
-            "target_lufs": -16.7,
-            "target_peak_ceiling_dbfs": -2.2
-          }
+          "wpm": 167.1,
+          "expected_duration_seconds": 56.125,
+          "encoded_duration_seconds": 56.184
         },
         "1.04": {
           "file": "speed/G_1_zheng_qinwen_振奋鼓舞__speed_1.04.mp3",
           "factor": 1.04,
           "processing_factor_vs_original": 1.144,
-          "wpm": 173.9,
-          "expected_duration_seconds": 53.644,
-          "encoded_duration_seconds": 53.644,
-          "loudness": {
-            "integrated_lufs": -16.7,
-            "lra_lu": 1.9,
-            "true_peak_dbfs": -3.1
-          },
-          "speed_mastering": {
-            "premaster_loudnorm_stats": {
-              "input_i": "-16.65",
-              "input_tp": "0.21",
-              "input_lra": "1.80",
-              "input_thresh": "-26.93",
-              "output_i": "-16.22",
-              "output_tp": "-2.50",
-              "output_lra": "1.70",
-              "output_thresh": "-26.52",
-              "normalization_type": "dynamic",
-              "target_offset": "0.22"
-            },
-            "filter_chain": "loudnorm=I=-16.30:TP=-2.50:LRA=7:measured_I=-16.65:measured_TP=0.21:measured_LRA=1.80:measured_thresh=-26.93:offset=0.22:linear=true,alimiter=limit=0.720:attack=5:release=50:level=false",
-            "probe_mp3": {
-              "integrated_lufs": -16.7,
-              "lra_lu": 1.9,
-              "true_peak_dbfs": -3.1
-            },
-            "calibration_gain_db": 0.0,
-            "target_lufs": -16.7,
-            "target_peak_ceiling_dbfs": -2.2
-          }
+          "wpm": 170.4,
+          "expected_duration_seconds": 55.195,
+          "encoded_duration_seconds": 55.248
         },
         "1.06": {
           "file": "speed/G_1_zheng_qinwen_振奋鼓舞__speed_1.06.mp3",
           "factor": 1.06,
           "processing_factor_vs_original": 1.166,
-          "wpm": 177.3,
-          "expected_duration_seconds": 52.71,
-          "encoded_duration_seconds": 52.71,
-          "loudness": {
-            "integrated_lufs": -16.7,
-            "lra_lu": 1.9,
-            "true_peak_dbfs": -3.1
-          },
-          "speed_mastering": {
-            "premaster_loudnorm_stats": {
-              "input_i": "-16.72",
-              "input_tp": "-0.09",
-              "input_lra": "1.90",
-              "input_thresh": "-26.99",
-              "output_i": "-16.13",
-              "output_tp": "-2.50",
-              "output_lra": "2.00",
-              "output_thresh": "-26.42",
-              "normalization_type": "dynamic",
-              "target_offset": "0.13"
-            },
-            "filter_chain": "loudnorm=I=-16.30:TP=-2.50:LRA=7:measured_I=-16.72:measured_TP=-0.09:measured_LRA=1.90:measured_thresh=-26.99:offset=0.13:linear=true,alimiter=limit=0.720:attack=5:release=50:level=false",
-            "probe_mp3": {
-              "integrated_lufs": -16.7,
-              "lra_lu": 1.9,
-              "true_peak_dbfs": -3.1
-            },
-            "calibration_gain_db": 0.0,
-            "target_lufs": -16.7,
-            "target_peak_ceiling_dbfs": -2.2
-          }
+          "wpm": 173.7,
+          "expected_duration_seconds": 54.3,
+          "encoded_duration_seconds": 54.36
         },
         "1.08": {
           "file": "speed/G_1_zheng_qinwen_振奋鼓舞__speed_1.08.mp3",
           "factor": 1.08,
           "processing_factor_vs_original": 1.188,
-          "wpm": 180.6,
-          "expected_duration_seconds": 51.81,
-          "encoded_duration_seconds": 51.81,
-          "loudness": {
-            "integrated_lufs": -16.7,
-            "lra_lu": 2.2,
-            "true_peak_dbfs": -3.1
-          },
-          "speed_mastering": {
-            "premaster_loudnorm_stats": {
-              "input_i": "-16.85",
-              "input_tp": "-0.00",
-              "input_lra": "2.40",
-              "input_thresh": "-27.11",
-              "output_i": "-16.43",
-              "output_tp": "-2.50",
-              "output_lra": "2.30",
-              "output_thresh": "-26.71",
-              "normalization_type": "dynamic",
-              "target_offset": "0.43"
-            },
-            "filter_chain": "loudnorm=I=-16.30:TP=-2.50:LRA=7:measured_I=-16.85:measured_TP=-0.00:measured_LRA=2.40:measured_thresh=-27.11:offset=0.43:linear=true,alimiter=limit=0.720:attack=5:release=50:level=false",
-            "probe_mp3": {
-              "integrated_lufs": -16.8,
-              "lra_lu": 2.2,
-              "true_peak_dbfs": -3.2
-            },
-            "calibration_gain_db": 0.1,
-            "target_lufs": -16.7,
-            "target_peak_ceiling_dbfs": -2.2
-          }
+          "wpm": 177.0,
+          "expected_duration_seconds": 53.438,
+          "encoded_duration_seconds": 53.496
         },
         "1.10": {
           "file": "speed/G_1_zheng_qinwen_振奋鼓舞__speed_1.10.mp3",
           "factor": 1.1,
           "processing_factor_vs_original": 1.21,
-          "wpm": 184.0,
-          "expected_duration_seconds": 50.943,
-          "encoded_duration_seconds": 50.943,
-          "loudness": {
-            "integrated_lufs": -16.7,
-            "lra_lu": 1.9,
-            "true_peak_dbfs": -2.8
-          },
-          "speed_mastering": {
-            "premaster_loudnorm_stats": {
-              "input_i": "-16.47",
-              "input_tp": "-0.26",
-              "input_lra": "2.20",
-              "input_thresh": "-26.75",
-              "output_i": "-16.42",
-              "output_tp": "-2.50",
-              "output_lra": "1.70",
-              "output_thresh": "-26.71",
-              "normalization_type": "dynamic",
-              "target_offset": "0.42"
-            },
-            "filter_chain": "loudnorm=I=-16.30:TP=-2.50:LRA=7:measured_I=-16.47:measured_TP=-0.26:measured_LRA=2.20:measured_thresh=-26.75:offset=0.42:linear=true,alimiter=limit=0.720:attack=5:release=50:level=false",
-            "probe_mp3": {
-              "integrated_lufs": -16.8,
-              "lra_lu": 1.9,
-              "true_peak_dbfs": -2.9
-            },
-            "calibration_gain_db": 0.1,
-            "target_lufs": -16.7,
-            "target_peak_ceiling_dbfs": -2.2
-          }
+          "wpm": 180.3,
+          "expected_duration_seconds": 52.608,
+          "encoded_duration_seconds": 52.656
         }
       }
     },
     "story-2": {
       "source": "G_2_kiptum_沉痛哀悼.mp3",
-      "speed_reference_shift_vs_original": 1.0,
-      "display_1_00_equals_original_factor": 1.0,
-      "original_baseline_duration_seconds": 36.919,
-      "original_baseline_wpm": 143.0,
-      "baseline_duration_seconds": 36.919,
-      "baseline_wpm": 143.0,
-      "speech_segment_count": 6,
-      "protected_pause_count": 5,
-      "speech_seconds": 32.172,
-      "preserved_non_speech_seconds": 4.747,
+      "baseline_duration_seconds": 35.815,
+      "baseline_wpm": 147.4,
+      "speech_segment_count": 14,
+      "protected_pause_count": 13,
+      "speech_seconds": 29.53,
+      "preserved_non_speech_seconds": 6.285,
       "speech_segments": [
         [
-          0.677,
-          7.407
+          0.74,
+          3.7
         ],
         [
-          8.147,
-          13.677
+          3.91,
+          7.37
         ],
         [
-          14.547,
-          18.927
+          8.03,
+          10.65
         ],
         [
-          19.687,
-          25.327
+          10.81,
+          11.77
         ],
         [
-          26.217,
-          29.177
+          12.01,
+          12.91
         ],
         [
-          29.987,
-          36.919
+          13.62,
+          15.52
+        ],
+        [
+          15.89,
+          17.59
+        ],
+        [
+          18.25,
+          23.48
+        ],
+        [
+          24.19,
+          25.29
+        ],
+        [
+          25.6,
+          26.37
+        ],
+        [
+          26.57,
+          27.64
+        ],
+        [
+          28.27,
+          31.43
+        ],
+        [
+          31.63,
+          32.93
+        ],
+        [
+          33.1,
+          35.5
         ]
       ],
-      "breath_refresh": {
-        "opening_source_speech_start_seconds": 0.15,
-        "opening_prefix_samples": 16248,
-        "sentence_gap_count": 5,
-        "replacements": [
-          {
-            "name": "opening",
-            "donor": "V",
-            "lead_silence_seconds": 0.26,
-            "tail_silence_seconds": 0.135,
-            "donor_placement_seconds": [
-              0.26,
-              0.552
-            ]
-          },
-          {
-            "name": "sentence_1_to_2",
-            "donor": "H",
-            "final_gap_samples": [
-              177768,
-              195528
-            ],
-            "source_silence_seconds": [
-              6.82,
-              7.63
-            ],
-            "final_silence_seconds": [
-              6.87,
-              7.61
-            ],
-            "donor_placement_seconds": [
-              7.767,
-              8.022
-            ],
-            "lead_silence_seconds": 0.36,
-            "tail_silence_seconds": 0.125
-          },
-          {
-            "name": "sentence_2_to_3",
-            "donor": "V",
-            "final_gap_samples": [
-              328248,
-              349128
-            ],
-            "source_silence_seconds": [
-              13.09,
-              14.03
-            ],
-            "final_silence_seconds": [
-              13.14,
-              14.01
-            ],
-            "donor_placement_seconds": [
-              14.13,
-              14.422
-            ],
-            "lead_silence_seconds": 0.453,
-            "tail_silence_seconds": 0.125
-          },
-          {
-            "name": "sentence_3_to_4",
-            "donor": "H",
-            "final_gap_samples": [
-              454248,
-              472488
-            ],
-            "source_silence_seconds": [
-              18.34,
-              19.17
-            ],
-            "final_silence_seconds": [
-              18.39,
-              19.15
-            ],
-            "donor_placement_seconds": [
-              19.307,
-              19.562
-            ],
-            "lead_silence_seconds": 0.38,
-            "tail_silence_seconds": 0.125
-          },
-          {
-            "name": "sentence_4_to_5",
-            "donor": "V",
-            "final_gap_samples": [
-              607848,
-              629208
-            ],
-            "source_silence_seconds": [
-              24.74,
-              25.7
-            ],
-            "final_silence_seconds": [
-              24.79,
-              25.68
-            ],
-            "donor_placement_seconds": [
-              25.8,
-              26.092
-            ],
-            "lead_silence_seconds": 0.473,
-            "tail_silence_seconds": 0.125
-          },
-          {
-            "name": "sentence_5_to_6",
-            "donor": "H",
-            "final_gap_samples": [
-              700248,
-              719688
-            ],
-            "source_silence_seconds": [
-              28.59,
-              29.47
-            ],
-            "final_silence_seconds": [
-              28.64,
-              29.45
-            ],
-            "donor_placement_seconds": [
-              29.607,
-              29.862
-            ],
-            "lead_silence_seconds": 0.43,
-            "tail_silence_seconds": 0.125
-          }
-        ],
-        "final_tail_breath_added": false
-      },
-      "mastering": {
-        "source": "/Users/zhangjieqiong/Documents/ChatGPT/CGTN/outputs/20261218_g_quality_rebuild/qwen_g8_wav/story_2/G2_rate_1_10__tag.wav",
-        "eq_compress_filter": "highpass=f=68:poles=2,equalizer=f=700:t=q:w=0.85:g=1.8,equalizer=f=360:t=q:w=1.1:g=-0.5,equalizer=f=3000:t=q:w=1.0:g=0.4,highshelf=f=8000:t=q:w=0.7:g=0.5,deesser=i=0.08:m=0.25:f=0.55:s=o,acompressor=threshold=0.11:ratio=1.35:attack=20:release=180:knee=2.5:makeup=1",
-        "loudnorm_first_pass": {
-          "input_i": "-18.36",
-          "input_tp": "-0.29",
-          "input_lra": "2.90",
-          "input_thresh": "-28.59",
-          "output_i": "-16.60",
-          "output_tp": "-2.50",
-          "output_lra": "2.40",
-          "output_thresh": "-26.82",
-          "normalization_type": "dynamic",
-          "target_offset": "0.60"
-        },
-        "loudnorm_second_pass": "loudnorm=I=-16:TP=-2.5:LRA=7:measured_I=-18.36:measured_TP=-0.29:measured_LRA=2.90:measured_thresh=-28.59:offset=0.60:linear=true,alimiter=limit=0.750:attack=5:release=50:level=false",
-        "integrated_lufs": -16.2,
-        "lra_lu": 2.3,
-        "true_peak_dbfs": -2.3
-      },
-      "root_audio_loudness": {
-        "integrated_lufs": -16.7,
-        "lra_lu": 2.3,
-        "true_peak_dbfs": -2.7
-      },
       "variants": {
         "0.90": {
           "file": "speed/G_2_kiptum_沉痛哀悼__speed_0.90.mp3",
           "factor": 0.9,
-          "processing_factor_vs_original": 0.9,
-          "wpm": 128.7,
-          "expected_duration_seconds": 40.493,
-          "encoded_duration_seconds": 40.493,
-          "loudness": {
-            "integrated_lufs": -16.7,
-            "lra_lu": 2.5,
-            "true_peak_dbfs": -3.1
-          },
-          "speed_mastering": {
-            "premaster_loudnorm_stats": {
-              "input_i": "-16.60",
-              "input_tp": "0.36",
-              "input_lra": "2.40",
-              "input_thresh": "-27.04",
-              "output_i": "-16.35",
-              "output_tp": "-2.50",
-              "output_lra": "2.20",
-              "output_thresh": "-26.80",
-              "normalization_type": "dynamic",
-              "target_offset": "0.35"
-            },
-            "filter_chain": "loudnorm=I=-16.30:TP=-2.50:LRA=7:measured_I=-16.60:measured_TP=0.36:measured_LRA=2.40:measured_thresh=-27.04:offset=0.35:linear=true,alimiter=limit=0.720:attack=5:release=50:level=false",
-            "probe_mp3": {
-              "integrated_lufs": -16.7,
-              "lra_lu": 2.5,
-              "true_peak_dbfs": -3.1
-            },
-            "calibration_gain_db": 0.0,
-            "target_lufs": -16.7,
-            "target_peak_ceiling_dbfs": -2.2
-          }
+          "wpm": 132.7,
+          "expected_duration_seconds": 39.096,
+          "encoded_duration_seconds": 39.098
         },
         "0.92": {
           "file": "speed/G_2_kiptum_沉痛哀悼__speed_0.92.mp3",
           "factor": 0.92,
-          "processing_factor_vs_original": 0.92,
-          "wpm": 131.6,
-          "expected_duration_seconds": 39.716,
-          "encoded_duration_seconds": 39.716,
-          "loudness": {
-            "integrated_lufs": -16.7,
-            "lra_lu": 2.2,
-            "true_peak_dbfs": -3.0
-          },
-          "speed_mastering": {
-            "premaster_loudnorm_stats": {
-              "input_i": "-16.61",
-              "input_tp": "0.11",
-              "input_lra": "2.10",
-              "input_thresh": "-27.08",
-              "output_i": "-16.26",
-              "output_tp": "-2.50",
-              "output_lra": "1.80",
-              "output_thresh": "-26.74",
-              "normalization_type": "dynamic",
-              "target_offset": "0.26"
-            },
-            "filter_chain": "loudnorm=I=-16.30:TP=-2.50:LRA=7:measured_I=-16.61:measured_TP=0.11:measured_LRA=2.10:measured_thresh=-27.08:offset=0.26:linear=true,alimiter=limit=0.720:attack=5:release=50:level=false",
-            "probe_mp3": {
-              "integrated_lufs": -16.7,
-              "lra_lu": 2.2,
-              "true_peak_dbfs": -3.0
-            },
-            "calibration_gain_db": 0.0,
-            "target_lufs": -16.7,
-            "target_peak_ceiling_dbfs": -2.2
-          }
+          "wpm": 135.6,
+          "expected_duration_seconds": 38.383,
+          "encoded_duration_seconds": 38.383
         },
         "0.94": {
           "file": "speed/G_2_kiptum_沉痛哀悼__speed_0.94.mp3",
           "factor": 0.94,
-          "processing_factor_vs_original": 0.94,
-          "wpm": 134.4,
-          "expected_duration_seconds": 38.972,
-          "encoded_duration_seconds": 38.972,
-          "loudness": {
-            "integrated_lufs": -16.7,
-            "lra_lu": 2.3,
-            "true_peak_dbfs": -3.1
-          },
-          "speed_mastering": {
-            "premaster_loudnorm_stats": {
-              "input_i": "-16.55",
-              "input_tp": "0.19",
-              "input_lra": "2.30",
-              "input_thresh": "-27.01",
-              "output_i": "-16.23",
-              "output_tp": "-2.50",
-              "output_lra": "2.20",
-              "output_thresh": "-26.67",
-              "normalization_type": "dynamic",
-              "target_offset": "0.23"
-            },
-            "filter_chain": "loudnorm=I=-16.30:TP=-2.50:LRA=7:measured_I=-16.55:measured_TP=0.19:measured_LRA=2.30:measured_thresh=-27.01:offset=0.23:linear=true,alimiter=limit=0.720:attack=5:release=50:level=false",
-            "probe_mp3": {
-              "integrated_lufs": -16.7,
-              "lra_lu": 2.3,
-              "true_peak_dbfs": -3.1
-            },
-            "calibration_gain_db": 0.0,
-            "target_lufs": -16.7,
-            "target_peak_ceiling_dbfs": -2.2
-          }
+          "wpm": 138.6,
+          "expected_duration_seconds": 37.7,
+          "encoded_duration_seconds": 37.7
         },
         "0.96": {
           "file": "speed/G_2_kiptum_沉痛哀悼__speed_0.96.mp3",
           "factor": 0.96,
-          "processing_factor_vs_original": 0.96,
-          "wpm": 137.3,
-          "expected_duration_seconds": 38.259,
-          "encoded_duration_seconds": 38.259,
-          "loudness": {
-            "integrated_lufs": -16.7,
-            "lra_lu": 2.1,
-            "true_peak_dbfs": -3.1
-          },
-          "speed_mastering": {
-            "premaster_loudnorm_stats": {
-              "input_i": "-16.83",
-              "input_tp": "0.32",
-              "input_lra": "2.10",
-              "input_thresh": "-27.27",
-              "output_i": "-16.28",
-              "output_tp": "-2.50",
-              "output_lra": "1.50",
-              "output_thresh": "-26.76",
-              "normalization_type": "dynamic",
-              "target_offset": "0.28"
-            },
-            "filter_chain": "loudnorm=I=-16.30:TP=-2.50:LRA=7:measured_I=-16.83:measured_TP=0.32:measured_LRA=2.10:measured_thresh=-27.27:offset=0.28:linear=true,alimiter=limit=0.720:attack=5:release=50:level=false",
-            "probe_mp3": {
-              "integrated_lufs": -16.7,
-              "lra_lu": 2.1,
-              "true_peak_dbfs": -3.1
-            },
-            "calibration_gain_db": 0.0,
-            "target_lufs": -16.7,
-            "target_peak_ceiling_dbfs": -2.2
-          }
+          "wpm": 141.5,
+          "expected_duration_seconds": 37.045,
+          "encoded_duration_seconds": 37.045
         },
         "0.98": {
           "file": "speed/G_2_kiptum_沉痛哀悼__speed_0.98.mp3",
           "factor": 0.98,
-          "processing_factor_vs_original": 0.98,
-          "wpm": 140.2,
-          "expected_duration_seconds": 37.575,
-          "encoded_duration_seconds": 37.575,
-          "loudness": {
-            "integrated_lufs": -16.7,
-            "lra_lu": 2.5,
-            "true_peak_dbfs": -3.0
-          },
-          "speed_mastering": {
-            "premaster_loudnorm_stats": {
-              "input_i": "-17.00",
-              "input_tp": "0.04",
-              "input_lra": "3.00",
-              "input_thresh": "-27.48",
-              "output_i": "-16.08",
-              "output_tp": "-2.50",
-              "output_lra": "2.40",
-              "output_thresh": "-26.57",
-              "normalization_type": "dynamic",
-              "target_offset": "0.08"
-            },
-            "filter_chain": "loudnorm=I=-16.30:TP=-2.50:LRA=7:measured_I=-17.00:measured_TP=0.04:measured_LRA=3.00:measured_thresh=-27.48:offset=0.08:linear=true,alimiter=limit=0.720:attack=5:release=50:level=false",
-            "probe_mp3": {
-              "integrated_lufs": -16.7,
-              "lra_lu": 2.5,
-              "true_peak_dbfs": -3.0
-            },
-            "calibration_gain_db": 0.0,
-            "target_lufs": -16.7,
-            "target_peak_ceiling_dbfs": -2.2
-          }
+          "wpm": 144.5,
+          "expected_duration_seconds": 36.418,
+          "encoded_duration_seconds": 36.418
         },
         "1.00": {
           "file": "G_2_kiptum_沉痛哀悼.mp3",
           "factor": 1.0,
-          "processing_factor_vs_original": 1.0,
-          "wpm": 143.0,
-          "expected_duration_seconds": 36.919,
-          "encoded_duration_seconds": 36.919,
-          "loudness": {
-            "integrated_lufs": -16.7,
-            "lra_lu": 2.3,
-            "true_peak_dbfs": -2.7
-          }
+          "wpm": 147.4,
+          "expected_duration_seconds": 35.815,
+          "encoded_duration_seconds": 35.815
         },
         "1.02": {
           "file": "speed/G_2_kiptum_沉痛哀悼__speed_1.02.mp3",
           "factor": 1.02,
-          "processing_factor_vs_original": 1.02,
-          "wpm": 145.9,
-          "expected_duration_seconds": 36.288,
-          "encoded_duration_seconds": 36.29,
-          "loudness": {
-            "integrated_lufs": -16.7,
-            "lra_lu": 2.2,
-            "true_peak_dbfs": -3.0
-          },
-          "speed_mastering": {
-            "premaster_loudnorm_stats": {
-              "input_i": "-16.64",
-              "input_tp": "0.27",
-              "input_lra": "2.00",
-              "input_thresh": "-27.11",
-              "output_i": "-16.41",
-              "output_tp": "-2.50",
-              "output_lra": "2.10",
-              "output_thresh": "-26.90",
-              "normalization_type": "dynamic",
-              "target_offset": "0.41"
-            },
-            "filter_chain": "loudnorm=I=-16.30:TP=-2.50:LRA=7:measured_I=-16.64:measured_TP=0.27:measured_LRA=2.00:measured_thresh=-27.11:offset=0.41:linear=true,alimiter=limit=0.720:attack=5:release=50:level=false",
-            "probe_mp3": {
-              "integrated_lufs": -16.8,
-              "lra_lu": 2.2,
-              "true_peak_dbfs": -3.1
-            },
-            "calibration_gain_db": 0.1,
-            "target_lufs": -16.7,
-            "target_peak_ceiling_dbfs": -2.2
-          }
+          "wpm": 150.4,
+          "expected_duration_seconds": 35.236,
+          "encoded_duration_seconds": 35.236
         },
         "1.04": {
           "file": "speed/G_2_kiptum_沉痛哀悼__speed_1.04.mp3",
           "factor": 1.04,
-          "processing_factor_vs_original": 1.04,
-          "wpm": 148.7,
-          "expected_duration_seconds": 35.681,
-          "encoded_duration_seconds": 35.681,
-          "loudness": {
-            "integrated_lufs": -16.7,
-            "lra_lu": 3.2,
-            "true_peak_dbfs": -3.0
-          },
-          "speed_mastering": {
-            "premaster_loudnorm_stats": {
-              "input_i": "-17.15",
-              "input_tp": "0.28",
-              "input_lra": "3.60",
-              "input_thresh": "-27.61",
-              "output_i": "-16.70",
-              "output_tp": "-2.50",
-              "output_lra": "3.10",
-              "output_thresh": "-27.18",
-              "normalization_type": "dynamic",
-              "target_offset": "0.70"
-            },
-            "filter_chain": "loudnorm=I=-16.30:TP=-2.50:LRA=7:measured_I=-17.15:measured_TP=0.28:measured_LRA=3.60:measured_thresh=-27.61:offset=0.70:linear=true,alimiter=limit=0.720:attack=5:release=50:level=false",
-            "probe_mp3": {
-              "integrated_lufs": -16.8,
-              "lra_lu": 3.2,
-              "true_peak_dbfs": -3.1
-            },
-            "calibration_gain_db": 0.1,
-            "target_lufs": -16.7,
-            "target_peak_ceiling_dbfs": -2.2
-          }
+          "wpm": 153.3,
+          "expected_duration_seconds": 34.679,
+          "encoded_duration_seconds": 34.679
         },
         "1.06": {
           "file": "speed/G_2_kiptum_沉痛哀悼__speed_1.06.mp3",
           "factor": 1.06,
-          "processing_factor_vs_original": 1.06,
-          "wpm": 151.6,
-          "expected_duration_seconds": 35.098,
-          "encoded_duration_seconds": 35.098,
-          "loudness": {
-            "integrated_lufs": -16.7,
-            "lra_lu": 2.3,
-            "true_peak_dbfs": -3.1
-          },
-          "speed_mastering": {
-            "premaster_loudnorm_stats": {
-              "input_i": "-16.38",
-              "input_tp": "0.04",
-              "input_lra": "1.90",
-              "input_thresh": "-26.87",
-              "output_i": "-16.23",
-              "output_tp": "-2.50",
-              "output_lra": "1.90",
-              "output_thresh": "-26.74",
-              "normalization_type": "dynamic",
-              "target_offset": "0.23"
-            },
-            "filter_chain": "loudnorm=I=-16.30:TP=-2.50:LRA=7:measured_I=-16.38:measured_TP=0.04:measured_LRA=1.90:measured_thresh=-26.87:offset=0.23:linear=true,alimiter=limit=0.720:attack=5:release=50:level=false",
-            "probe_mp3": {
-              "integrated_lufs": -16.7,
-              "lra_lu": 2.3,
-              "true_peak_dbfs": -3.1
-            },
-            "calibration_gain_db": 0.0,
-            "target_lufs": -16.7,
-            "target_peak_ceiling_dbfs": -2.2
-          }
+          "wpm": 156.3,
+          "expected_duration_seconds": 34.143,
+          "encoded_duration_seconds": 34.144
         },
         "1.08": {
           "file": "speed/G_2_kiptum_沉痛哀悼__speed_1.08.mp3",
           "factor": 1.08,
-          "processing_factor_vs_original": 1.08,
-          "wpm": 154.5,
-          "expected_duration_seconds": 34.536,
-          "encoded_duration_seconds": 34.536,
-          "loudness": {
-            "integrated_lufs": -16.7,
-            "lra_lu": 2.3,
-            "true_peak_dbfs": -3.3
-          },
-          "speed_mastering": {
-            "premaster_loudnorm_stats": {
-              "input_i": "-16.79",
-              "input_tp": "0.13",
-              "input_lra": "2.70",
-              "input_thresh": "-27.27",
-              "output_i": "-15.93",
-              "output_tp": "-2.50",
-              "output_lra": "2.10",
-              "output_thresh": "-26.43",
-              "normalization_type": "dynamic",
-              "target_offset": "-0.07"
-            },
-            "filter_chain": "loudnorm=I=-16.30:TP=-2.50:LRA=7:measured_I=-16.79:measured_TP=0.13:measured_LRA=2.70:measured_thresh=-27.27:offset=-0.07:linear=true,alimiter=limit=0.720:attack=5:release=50:level=false",
-            "probe_mp3": {
-              "integrated_lufs": -16.6,
-              "lra_lu": 2.3,
-              "true_peak_dbfs": -3.2
-            },
-            "calibration_gain_db": -0.1,
-            "target_lufs": -16.7,
-            "target_peak_ceiling_dbfs": -2.2
-          }
+          "wpm": 159.2,
+          "expected_duration_seconds": 33.628,
+          "encoded_duration_seconds": 33.628
         },
         "1.10": {
           "file": "speed/G_2_kiptum_沉痛哀悼__speed_1.10.mp3",
           "factor": 1.1,
-          "processing_factor_vs_original": 1.1,
-          "wpm": 157.3,
-          "expected_duration_seconds": 33.994,
-          "encoded_duration_seconds": 33.994,
-          "loudness": {
-            "integrated_lufs": -16.7,
-            "lra_lu": 2.2,
-            "true_peak_dbfs": -3.2
-          },
-          "speed_mastering": {
-            "premaster_loudnorm_stats": {
-              "input_i": "-16.53",
-              "input_tp": "0.21",
-              "input_lra": "1.90",
-              "input_thresh": "-27.00",
-              "output_i": "-16.32",
-              "output_tp": "-2.50",
-              "output_lra": "2.20",
-              "output_thresh": "-26.79",
-              "normalization_type": "dynamic",
-              "target_offset": "0.32"
-            },
-            "filter_chain": "loudnorm=I=-16.30:TP=-2.50:LRA=7:measured_I=-16.53:measured_TP=0.21:measured_LRA=1.90:measured_thresh=-27.00:offset=0.32:linear=true,alimiter=limit=0.720:attack=5:release=50:level=false",
-            "probe_mp3": {
-              "integrated_lufs": -16.7,
-              "lra_lu": 2.2,
-              "true_peak_dbfs": -3.2
-            },
-            "calibration_gain_db": 0.0,
-            "target_lufs": -16.7,
-            "target_peak_ceiling_dbfs": -2.2
-          }
+          "wpm": 162.2,
+          "expected_duration_seconds": 33.13,
+          "encoded_duration_seconds": 33.13
         }
       }
     },
     "story-3": {
       "source": "G_3_uefa_fifa_严肃审慎.mp3",
-      "speed_reference_shift_vs_original": 1.0,
-      "display_1_00_equals_original_factor": 1.0,
-      "original_baseline_duration_seconds": 42.812,
-      "original_baseline_wpm": 140.1,
-      "baseline_duration_seconds": 42.812,
-      "baseline_wpm": 140.1,
-      "speech_segment_count": 3,
-      "protected_pause_count": 2,
-      "speech_seconds": 40.805,
-      "preserved_non_speech_seconds": 2.007,
+      "baseline_duration_seconds": 40.279,
+      "baseline_wpm": 149.0,
+      "speech_segment_count": 13,
+      "protected_pause_count": 12,
+      "speech_seconds": 34.02,
+      "preserved_non_speech_seconds": 6.259,
       "speech_segments": [
         [
-          0.677,
-          14.977
+          0.71,
+          2.78
         ],
         [
-          15.657,
-          32.517
+          3.12,
+          3.89
         ],
         [
-          33.167,
-          42.812
+          4.31,
+          5.48
+        ],
+        [
+          5.73,
+          6.91
+        ],
+        [
+          7.09,
+          8.24
+        ],
+        [
+          8.77,
+          14.31
+        ],
+        [
+          15.3,
+          18.56
+        ],
+        [
+          18.73,
+          22.36
+        ],
+        [
+          22.72,
+          27.3
+        ],
+        [
+          27.7,
+          30.54
+        ],
+        [
+          31.55,
+          36.27
+        ],
+        [
+          36.61,
+          37.81
+        ],
+        [
+          38.02,
+          39.93
         ]
       ],
-      "breath_refresh": {
-        "opening_source_speech_start_seconds": 0.18,
-        "opening_prefix_samples": 16248,
-        "sentence_gap_count": 2,
-        "replacements": [
-          {
-            "name": "opening",
-            "donor": "V",
-            "lead_silence_seconds": 0.26,
-            "tail_silence_seconds": 0.135,
-            "donor_placement_seconds": [
-              0.26,
-              0.552
-            ]
-          },
-          {
-            "name": "sentence_1_to_2",
-            "donor": "H",
-            "final_gap_samples": [
-              359448,
-              375768
-            ],
-            "source_silence_seconds": [
-              14.42,
-              15.17
-            ],
-            "final_silence_seconds": [
-              14.47,
-              15.15
-            ],
-            "donor_placement_seconds": [
-              15.277,
-              15.532
-            ],
-            "lead_silence_seconds": 0.3,
-            "tail_silence_seconds": 0.125
-          },
-          {
-            "name": "sentence_2_to_3",
-            "donor": "V",
-            "final_gap_samples": [
-              780408,
-              796008
-            ],
-            "source_silence_seconds": [
-              31.96,
-              32.68
-            ],
-            "final_silence_seconds": [
-              32.01,
-              32.66
-            ],
-            "donor_placement_seconds": [
-              32.75,
-              33.042
-            ],
-            "lead_silence_seconds": 0.233,
-            "tail_silence_seconds": 0.125
-          }
-        ],
-        "final_tail_breath_added": false
-      },
-      "mastering": {
-        "source": "/Users/zhangjieqiong/Documents/ChatGPT/CGTN/outputs/20261218_g_quality_rebuild/qwen_g8_wav/story_3/G3_rate_1_10__tag.wav",
-        "eq_compress_filter": "highpass=f=68:poles=2,equalizer=f=700:t=q:w=0.85:g=1.8,equalizer=f=360:t=q:w=1.1:g=-0.5,equalizer=f=3000:t=q:w=1.0:g=0.4,highshelf=f=8000:t=q:w=0.7:g=0.5,deesser=i=0.08:m=0.25:f=0.55:s=o,acompressor=threshold=0.11:ratio=1.35:attack=20:release=180:knee=2.5:makeup=1",
-        "loudnorm_first_pass": {
-          "input_i": "-17.46",
-          "input_tp": "-0.28",
-          "input_lra": "2.90",
-          "input_thresh": "-27.63",
-          "output_i": "-16.48",
-          "output_tp": "-2.50",
-          "output_lra": "2.30",
-          "output_thresh": "-26.59",
-          "normalization_type": "dynamic",
-          "target_offset": "0.48"
-        },
-        "loudnorm_second_pass": "loudnorm=I=-16:TP=-2.5:LRA=7:measured_I=-17.46:measured_TP=-0.28:measured_LRA=2.90:measured_thresh=-27.63:offset=0.48:linear=true,alimiter=limit=0.750:attack=5:release=50:level=false",
-        "integrated_lufs": -16.2,
-        "lra_lu": 2.4,
-        "true_peak_dbfs": -2.3
-      },
-      "root_audio_loudness": {
-        "integrated_lufs": -16.6,
-        "lra_lu": 2.4,
-        "true_peak_dbfs": -2.7
-      },
       "variants": {
         "0.90": {
           "file": "speed/G_3_uefa_fifa_严肃审慎__speed_0.90.mp3",
           "factor": 0.9,
-          "processing_factor_vs_original": 0.9,
-          "wpm": 126.1,
-          "expected_duration_seconds": 47.346,
-          "encoded_duration_seconds": 47.346,
-          "loudness": {
-            "integrated_lufs": -16.6,
-            "lra_lu": 1.8,
-            "true_peak_dbfs": -3.1
-          },
-          "speed_mastering": {
-            "premaster_loudnorm_stats": {
-              "input_i": "-16.74",
-              "input_tp": "0.21",
-              "input_lra": "2.70",
-              "input_thresh": "-27.01",
-              "output_i": "-16.15",
-              "output_tp": "-2.50",
-              "output_lra": "2.00",
-              "output_thresh": "-26.41",
-              "normalization_type": "dynamic",
-              "target_offset": "0.15"
-            },
-            "filter_chain": "loudnorm=I=-16.20:TP=-2.50:LRA=7:measured_I=-16.74:measured_TP=0.21:measured_LRA=2.70:measured_thresh=-27.01:offset=0.15:linear=true,alimiter=limit=0.720:attack=5:release=50:level=false",
-            "probe_mp3": {
-              "integrated_lufs": -16.6,
-              "lra_lu": 1.8,
-              "true_peak_dbfs": -3.1
-            },
-            "calibration_gain_db": 0.0,
-            "target_lufs": -16.6,
-            "target_peak_ceiling_dbfs": -2.2
-          }
+          "wpm": 134.1,
+          "expected_duration_seconds": 44.059,
+          "encoded_duration_seconds": 44.059
         },
         "0.92": {
           "file": "speed/G_3_uefa_fifa_严肃审慎__speed_0.92.mp3",
           "factor": 0.92,
-          "processing_factor_vs_original": 0.92,
-          "wpm": 128.9,
-          "expected_duration_seconds": 46.361,
-          "encoded_duration_seconds": 46.361,
-          "loudness": {
-            "integrated_lufs": -16.6,
-            "lra_lu": 2.0,
-            "true_peak_dbfs": -3.0
-          },
-          "speed_mastering": {
-            "premaster_loudnorm_stats": {
-              "input_i": "-17.09",
-              "input_tp": "0.07",
-              "input_lra": "2.40",
-              "input_thresh": "-27.34",
-              "output_i": "-16.41",
-              "output_tp": "-2.50",
-              "output_lra": "2.00",
-              "output_thresh": "-26.61",
-              "normalization_type": "dynamic",
-              "target_offset": "0.41"
-            },
-            "filter_chain": "loudnorm=I=-16.20:TP=-2.50:LRA=7:measured_I=-17.09:measured_TP=0.07:measured_LRA=2.40:measured_thresh=-27.34:offset=0.41:linear=true,alimiter=limit=0.720:attack=5:release=50:level=false",
-            "probe_mp3": {
-              "integrated_lufs": -16.7,
-              "lra_lu": 2.0,
-              "true_peak_dbfs": -3.1
-            },
-            "calibration_gain_db": 0.1,
-            "target_lufs": -16.6,
-            "target_peak_ceiling_dbfs": -2.2
-          }
+          "wpm": 137.0,
+          "expected_duration_seconds": 43.237,
+          "encoded_duration_seconds": 43.237
         },
         "0.94": {
           "file": "speed/G_3_uefa_fifa_严肃审慎__speed_0.94.mp3",
           "factor": 0.94,
-          "processing_factor_vs_original": 0.94,
-          "wpm": 131.7,
-          "expected_duration_seconds": 45.417,
-          "encoded_duration_seconds": 45.417,
-          "loudness": {
-            "integrated_lufs": -16.6,
-            "lra_lu": 2.4,
-            "true_peak_dbfs": -3.0
-          },
-          "speed_mastering": {
-            "premaster_loudnorm_stats": {
-              "input_i": "-17.19",
-              "input_tp": "0.21",
-              "input_lra": "3.40",
-              "input_thresh": "-27.41",
-              "output_i": "-16.50",
-              "output_tp": "-2.50",
-              "output_lra": "2.60",
-              "output_thresh": "-26.70",
-              "normalization_type": "dynamic",
-              "target_offset": "0.50"
-            },
-            "filter_chain": "loudnorm=I=-16.20:TP=-2.50:LRA=7:measured_I=-17.19:measured_TP=0.21:measured_LRA=3.40:measured_thresh=-27.41:offset=0.50:linear=true,alimiter=limit=0.720:attack=5:release=50:level=false",
-            "probe_mp3": {
-              "integrated_lufs": -16.7,
-              "lra_lu": 2.4,
-              "true_peak_dbfs": -3.1
-            },
-            "calibration_gain_db": 0.1,
-            "target_lufs": -16.6,
-            "target_peak_ceiling_dbfs": -2.2
-          }
+          "wpm": 140.0,
+          "expected_duration_seconds": 42.45,
+          "encoded_duration_seconds": 42.451
         },
         "0.96": {
           "file": "speed/G_3_uefa_fifa_严肃审慎__speed_0.96.mp3",
           "factor": 0.96,
-          "processing_factor_vs_original": 0.96,
-          "wpm": 134.5,
-          "expected_duration_seconds": 44.513,
-          "encoded_duration_seconds": 44.513,
-          "loudness": {
-            "integrated_lufs": -16.6,
-            "lra_lu": 2.5,
-            "true_peak_dbfs": -3.0
-          },
-          "speed_mastering": {
-            "premaster_loudnorm_stats": {
-              "input_i": "-17.13",
-              "input_tp": "-0.15",
-              "input_lra": "3.30",
-              "input_thresh": "-27.38",
-              "output_i": "-16.56",
-              "output_tp": "-2.50",
-              "output_lra": "2.50",
-              "output_thresh": "-26.77",
-              "normalization_type": "dynamic",
-              "target_offset": "0.56"
-            },
-            "filter_chain": "loudnorm=I=-16.20:TP=-2.50:LRA=7:measured_I=-17.13:measured_TP=-0.15:measured_LRA=3.30:measured_thresh=-27.38:offset=0.56:linear=true,alimiter=limit=0.720:attack=5:release=50:level=false",
-            "probe_mp3": {
-              "integrated_lufs": -16.8,
-              "lra_lu": 2.5,
-              "true_peak_dbfs": -3.2
-            },
-            "calibration_gain_db": 0.2,
-            "target_lufs": -16.6,
-            "target_peak_ceiling_dbfs": -2.2
-          }
+          "wpm": 143.0,
+          "expected_duration_seconds": 41.697,
+          "encoded_duration_seconds": 41.697
         },
         "0.98": {
           "file": "speed/G_3_uefa_fifa_严肃审慎__speed_0.98.mp3",
           "factor": 0.98,
-          "processing_factor_vs_original": 0.98,
-          "wpm": 137.3,
-          "expected_duration_seconds": 43.645,
-          "encoded_duration_seconds": 43.645,
-          "loudness": {
-            "integrated_lufs": -16.6,
-            "lra_lu": 1.9,
-            "true_peak_dbfs": -3.0
-          },
-          "speed_mastering": {
-            "premaster_loudnorm_stats": {
-              "input_i": "-17.06",
-              "input_tp": "-0.07",
-              "input_lra": "2.50",
-              "input_thresh": "-27.32",
-              "output_i": "-16.37",
-              "output_tp": "-2.50",
-              "output_lra": "1.60",
-              "output_thresh": "-26.59",
-              "normalization_type": "dynamic",
-              "target_offset": "0.37"
-            },
-            "filter_chain": "loudnorm=I=-16.20:TP=-2.50:LRA=7:measured_I=-17.06:measured_TP=-0.07:measured_LRA=2.50:measured_thresh=-27.32:offset=0.37:linear=true,alimiter=limit=0.720:attack=5:release=50:level=false",
-            "probe_mp3": {
-              "integrated_lufs": -16.7,
-              "lra_lu": 1.9,
-              "true_peak_dbfs": -3.1
-            },
-            "calibration_gain_db": 0.1,
-            "target_lufs": -16.6,
-            "target_peak_ceiling_dbfs": -2.2
-          }
+          "wpm": 146.0,
+          "expected_duration_seconds": 40.973,
+          "encoded_duration_seconds": 40.973
         },
         "1.00": {
           "file": "G_3_uefa_fifa_严肃审慎.mp3",
           "factor": 1.0,
-          "processing_factor_vs_original": 1.0,
-          "wpm": 140.1,
-          "expected_duration_seconds": 42.812,
-          "encoded_duration_seconds": 42.812,
-          "loudness": {
-            "integrated_lufs": -16.6,
-            "lra_lu": 2.4,
-            "true_peak_dbfs": -2.7
-          }
+          "wpm": 149.0,
+          "expected_duration_seconds": 40.279,
+          "encoded_duration_seconds": 40.279
         },
         "1.02": {
           "file": "speed/G_3_uefa_fifa_严肃审慎__speed_1.02.mp3",
           "factor": 1.02,
-          "processing_factor_vs_original": 1.02,
-          "wpm": 142.9,
-          "expected_duration_seconds": 42.012,
-          "encoded_duration_seconds": 42.012,
-          "loudness": {
-            "integrated_lufs": -16.6,
-            "lra_lu": 1.8,
-            "true_peak_dbfs": -3.0
-          },
-          "speed_mastering": {
-            "premaster_loudnorm_stats": {
-              "input_i": "-16.56",
-              "input_tp": "0.12",
-              "input_lra": "2.40",
-              "input_thresh": "-26.79",
-              "output_i": "-16.31",
-              "output_tp": "-2.50",
-              "output_lra": "1.90",
-              "output_thresh": "-26.52",
-              "normalization_type": "dynamic",
-              "target_offset": "0.31"
-            },
-            "filter_chain": "loudnorm=I=-16.20:TP=-2.50:LRA=7:measured_I=-16.56:measured_TP=0.12:measured_LRA=2.40:measured_thresh=-26.79:offset=0.31:linear=true,alimiter=limit=0.720:attack=5:release=50:level=false",
-            "probe_mp3": {
-              "integrated_lufs": -16.7,
-              "lra_lu": 1.9,
-              "true_peak_dbfs": -3.2
-            },
-            "calibration_gain_db": 0.1,
-            "target_lufs": -16.6,
-            "target_peak_ceiling_dbfs": -2.2
-          }
+          "wpm": 151.9,
+          "expected_duration_seconds": 39.612,
+          "encoded_duration_seconds": 39.612
         },
         "1.04": {
           "file": "speed/G_3_uefa_fifa_严肃审慎__speed_1.04.mp3",
           "factor": 1.04,
-          "processing_factor_vs_original": 1.04,
-          "wpm": 145.8,
-          "expected_duration_seconds": 41.243,
-          "encoded_duration_seconds": 41.243,
-          "loudness": {
-            "integrated_lufs": -16.6,
-            "lra_lu": 2.1,
-            "true_peak_dbfs": -3.0
-          },
-          "speed_mastering": {
-            "premaster_loudnorm_stats": {
-              "input_i": "-17.44",
-              "input_tp": "-0.31",
-              "input_lra": "2.80",
-              "input_thresh": "-27.64",
-              "output_i": "-16.41",
-              "output_tp": "-2.50",
-              "output_lra": "2.00",
-              "output_thresh": "-26.60",
-              "normalization_type": "dynamic",
-              "target_offset": "0.41"
-            },
-            "filter_chain": "loudnorm=I=-16.20:TP=-2.50:LRA=7:measured_I=-17.44:measured_TP=-0.31:measured_LRA=2.80:measured_thresh=-27.64:offset=0.41:linear=true,alimiter=limit=0.720:attack=5:release=50:level=false",
-            "probe_mp3": {
-              "integrated_lufs": -16.7,
-              "lra_lu": 2.1,
-              "true_peak_dbfs": -3.1
-            },
-            "calibration_gain_db": 0.1,
-            "target_lufs": -16.6,
-            "target_peak_ceiling_dbfs": -2.2
-          }
+          "wpm": 154.9,
+          "expected_duration_seconds": 38.971,
+          "encoded_duration_seconds": 38.97
         },
         "1.06": {
           "file": "speed/G_3_uefa_fifa_严肃审慎__speed_1.06.mp3",
           "factor": 1.06,
-          "processing_factor_vs_original": 1.06,
-          "wpm": 148.6,
-          "expected_duration_seconds": 40.503,
-          "encoded_duration_seconds": 40.503,
-          "loudness": {
-            "integrated_lufs": -16.6,
-            "lra_lu": 1.6,
-            "true_peak_dbfs": -3.2
-          },
-          "speed_mastering": {
-            "premaster_loudnorm_stats": {
-              "input_i": "-16.75",
-              "input_tp": "-0.21",
-              "input_lra": "2.20",
-              "input_thresh": "-26.96",
-              "output_i": "-16.15",
-              "output_tp": "-2.50",
-              "output_lra": "1.70",
-              "output_thresh": "-26.37",
-              "normalization_type": "dynamic",
-              "target_offset": "0.15"
-            },
-            "filter_chain": "loudnorm=I=-16.20:TP=-2.50:LRA=7:measured_I=-16.75:measured_TP=-0.21:measured_LRA=2.20:measured_thresh=-26.96:offset=0.15:linear=true,alimiter=limit=0.720:attack=5:release=50:level=false",
-            "probe_mp3": {
-              "integrated_lufs": -16.6,
-              "lra_lu": 1.6,
-              "true_peak_dbfs": -3.2
-            },
-            "calibration_gain_db": 0.0,
-            "target_lufs": -16.6,
-            "target_peak_ceiling_dbfs": -2.2
-          }
+          "wpm": 157.9,
+          "expected_duration_seconds": 38.353,
+          "encoded_duration_seconds": 38.354
         },
         "1.08": {
           "file": "speed/G_3_uefa_fifa_严肃审慎__speed_1.08.mp3",
           "factor": 1.08,
-          "processing_factor_vs_original": 1.08,
-          "wpm": 151.4,
-          "expected_duration_seconds": 39.79,
-          "encoded_duration_seconds": 39.79,
-          "loudness": {
-            "integrated_lufs": -16.6,
-            "lra_lu": 1.8,
-            "true_peak_dbfs": -3.0
-          },
-          "speed_mastering": {
-            "premaster_loudnorm_stats": {
-              "input_i": "-16.28",
-              "input_tp": "-0.39",
-              "input_lra": "1.90",
-              "input_thresh": "-26.49",
-              "output_i": "-16.26",
-              "output_tp": "-2.50",
-              "output_lra": "1.40",
-              "output_thresh": "-26.46",
-              "normalization_type": "dynamic",
-              "target_offset": "0.26"
-            },
-            "filter_chain": "loudnorm=I=-16.20:TP=-2.50:LRA=7:measured_I=-16.28:measured_TP=-0.39:measured_LRA=1.90:measured_thresh=-26.49:offset=0.26:linear=true,alimiter=limit=0.720:attack=5:release=50:level=false",
-            "probe_mp3": {
-              "integrated_lufs": -16.7,
-              "lra_lu": 1.8,
-              "true_peak_dbfs": -3.1
-            },
-            "calibration_gain_db": 0.1,
-            "target_lufs": -16.6,
-            "target_peak_ceiling_dbfs": -2.2
-          }
+          "wpm": 160.9,
+          "expected_duration_seconds": 37.759,
+          "encoded_duration_seconds": 37.759
         },
         "1.10": {
           "file": "speed/G_3_uefa_fifa_严肃审慎__speed_1.10.mp3",
           "factor": 1.1,
-          "processing_factor_vs_original": 1.1,
-          "wpm": 154.2,
-          "expected_duration_seconds": 39.103,
-          "encoded_duration_seconds": 39.103,
-          "loudness": {
-            "integrated_lufs": -16.6,
-            "lra_lu": 1.7,
-            "true_peak_dbfs": -3.1
-          },
-          "speed_mastering": {
-            "premaster_loudnorm_stats": {
-              "input_i": "-16.33",
-              "input_tp": "-0.35",
-              "input_lra": "1.70",
-              "input_thresh": "-26.53",
-              "output_i": "-16.26",
-              "output_tp": "-2.50",
-              "output_lra": "1.30",
-              "output_thresh": "-26.45",
-              "normalization_type": "dynamic",
-              "target_offset": "0.26"
-            },
-            "filter_chain": "loudnorm=I=-16.20:TP=-2.50:LRA=7:measured_I=-16.33:measured_TP=-0.35:measured_LRA=1.70:measured_thresh=-26.53:offset=0.26:linear=true,alimiter=limit=0.720:attack=5:release=50:level=false",
-            "probe_mp3": {
-              "integrated_lufs": -16.7,
-              "lra_lu": 1.7,
-              "true_peak_dbfs": -3.2
-            },
-            "calibration_gain_db": 0.1,
-            "target_lufs": -16.6,
-            "target_peak_ceiling_dbfs": -2.2
-          }
+          "wpm": 163.9,
+          "expected_duration_seconds": 37.186,
+          "encoded_duration_seconds": 37.186
         }
       }
     }
   },
-  "story_1_speed_reference": "display 1.00x = previous 1.10x; every slower/faster step shifts proportionally while breaths and pauses remain untouched",
-  "audio_version": "20261218_g8_natural_v2",
-  "voice_source": "original five 1211 sources only; source_5=40%, source_1..4=15% each"
+  "story_1_speed_reference": "display 1.00x = previous 1.10x; every slower/faster step shifts proportionally while breaths and pauses remain untouched"
 }
