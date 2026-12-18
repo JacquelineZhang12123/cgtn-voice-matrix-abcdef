@@ -98,91 +98,170 @@
         ]
       ],
       "breath_refresh": {
+        "method": "clean H/V donor extraction + original-timeline-safe placement",
         "original_duration_seconds": 62.025,
         "modified_duration_seconds": 62.025,
-        "timeline_unchanged": true,
+        "added_pause_seconds": 0.0,
         "donors": {
-          "A": {
-            "label": "Her ranking... 句首喘气",
-            "start": 32.473,
-            "end": 32.811,
-            "samples": 8112,
-            "seconds": 0.338
+          "H": {
+            "label": "Her ranking subsequently fell... 句首喘气",
+            "start": 42.925,
+            "end": 43.18,
+            "samples": 6120,
+            "seconds": 0.255,
+            "rms_dbfs": -47.99,
+            "peak_dbfs": -34.14,
+            "harmonicity": 0.2962
           },
-          "B": {
-            "label": "The victory earned... 句首喘气",
-            "start": 42.78,
-            "end": 43.184,
-            "samples": 9696,
-            "seconds": 0.404
+          "V": {
+            "label": "The victory earned Zheng... 句首喘气",
+            "start": 51.42,
+            "end": 51.712,
+            "samples": 7008,
+            "seconds": 0.292,
+            "rms_dbfs": -47.1,
+            "peak_dbfs": -32.95,
+            "harmonicity": 0.2744
           }
         },
         "replacements": [
           {
             "name": "opening",
-            "gap_seconds": [
+            "source_region_seconds": [
               0.0,
-              0.776
+              0.786
             ],
-            "donor": "B",
+            "source_region_samples": [
+              0,
+              18864
+            ],
+            "new_region_seconds": [
+              0.0,
+              0.786
+            ],
+            "donor": "V",
+            "donor_label": "The victory earned Zheng... 句首喘气",
             "donor_placement_seconds": [
-              0.212,
-              0.616
+              0.34,
+              0.632
             ],
-            "lead_silence_seconds": 0.212,
-            "trail_silence_seconds": 0.16
+            "lead_silence_seconds": 0.34,
+            "tail_silence_seconds": 0.154,
+            "added_pause_seconds": 0.0
+          },
+          {
+            "name": "sunday_to_defeating",
+            "source_region_seconds": [
+              6.44,
+              6.715
+            ],
+            "source_region_samples": [
+              154560,
+              161160
+            ],
+            "new_region_seconds": [
+              6.44,
+              6.715
+            ],
+            "donor": "H",
+            "donor_label": "Her ranking subsequently fell... 句首喘气",
+            "donor_placement_seconds": [
+              6.445,
+              6.7
+            ],
+            "lead_silence_seconds": 0.005,
+            "tail_silence_seconds": 0.015,
+            "added_pause_seconds": 0.0
           },
           {
             "name": "sentence_1_to_2",
-            "gap_seconds": [
-              6.385,
-              6.738
+            "source_region_seconds": [
+              14.69,
+              15.705
             ],
-            "donor": "A",
+            "source_region_samples": [
+              352560,
+              376920
+            ],
+            "new_region_seconds": [
+              14.69,
+              15.705
+            ],
+            "donor": "V",
+            "donor_label": "The victory earned Zheng... 句首喘气",
             "donor_placement_seconds": [
-              6.3925,
-              6.7305
+              15.263,
+              15.555
             ],
-            "lead_silence_seconds": 0.0075,
-            "trail_silence_seconds": 0.0075
+            "lead_silence_seconds": 0.573,
+            "tail_silence_seconds": 0.15,
+            "added_pause_seconds": 0.0
           },
           {
             "name": "sentence_2_to_3",
-            "gap_seconds": [
-              14.688,
-              15.696
+            "source_region_seconds": [
+              21.58,
+              22.125
             ],
-            "donor": "B",
+            "source_region_samples": [
+              517920,
+              531000
+            ],
+            "new_region_seconds": [
+              21.58,
+              22.125
+            ],
+            "donor": "H",
+            "donor_label": "Her ranking subsequently fell... 句首喘气",
             "donor_placement_seconds": [
-              15.052,
-              15.456
+              21.72,
+              21.975
             ],
-            "lead_silence_seconds": 0.364,
-            "trail_silence_seconds": 0.24
+            "lead_silence_seconds": 0.14,
+            "tail_silence_seconds": 0.15,
+            "added_pause_seconds": 0.0
           },
           {
             "name": "sentence_3_to_4",
-            "gap_seconds": [
-              21.568,
-              22.108
+            "source_region_seconds": [
+              32.33,
+              33.0
             ],
-            "donor": "A",
+            "source_region_samples": [
+              775920,
+              792000
+            ],
+            "new_region_seconds": [
+              32.33,
+              33.0
+            ],
+            "donor": "H",
+            "donor_label": "Her ranking subsequently fell... 句首喘气",
             "donor_placement_seconds": [
-              21.65,
-              21.988
+              32.6,
+              32.855
             ],
-            "lead_silence_seconds": 0.082,
-            "trail_silence_seconds": 0.12
+            "lead_silence_seconds": 0.27,
+            "tail_silence_seconds": 0.145,
+            "added_pause_seconds": 0.0
           }
         ],
-        "untouched_breaths": [
+        "untouched_approved_breaths": [
           {
             "name": "sentence_4_to_5",
-            "source": "original approved breath A"
+            "donor": "H",
+            "seconds": [
+              42.925,
+              43.18
+            ]
           },
           {
             "name": "sentence_5_to_6",
-            "source": "original approved breath B"
+            "donor": "V",
+            "seconds": [
+              51.42,
+              51.712
+            ]
           }
         ]
       },
