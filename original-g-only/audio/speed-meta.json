@@ -1503,12 +1503,12 @@
     },
     "story-3": {
       "source": "G_3_uefa_fifa_严肃审慎.mp3",
-      "baseline_duration_seconds": 41.712,
-      "baseline_wpm": 143.8,
-      "speech_segment_count": 13,
-      "protected_pause_count": 12,
-      "speech_seconds": 35.35,
-      "preserved_non_speech_seconds": 6.294,
+      "baseline_duration_seconds": 42.264,
+      "baseline_wpm": 142.0,
+      "speech_segment_count": 11,
+      "protected_pause_count": 10,
+      "speech_seconds": 36.47,
+      "preserved_non_speech_seconds": 5.729,
       "speech_segments": [
         [
           0.71,
@@ -1535,126 +1535,170 @@
           14.31
         ],
         [
-          15.3,
-          18.56
+          15.31,
+          27.68
         ],
         [
-          18.73,
-          22.36
+          28.05,
+          32.44
         ],
         [
-          22.72,
-          27.3
+          33.47,
+          38.19
         ],
         [
-          27.71,
-          31.89
+          38.53,
+          39.73
         ],
         [
-          32.91,
-          37.63
-        ],
-        [
-          37.98,
-          39.18
-        ],
-        [
-          39.39,
-          41.29
+          39.94,
+          41.85
         ]
       ],
       "variants": {
         "0.90": {
           "file": "speed/G_3_uefa_fifa_严肃审慎__speed_0.90.mp3",
           "factor": 0.9,
-          "wpm": 129.4,
-          "expected_duration_seconds": 45.572,
-          "encoded_duration_seconds": 45.624
+          "wpm": 127.8,
+          "expected_duration_seconds": 46.251,
+          "encoded_duration_seconds": 46.32
         },
         "0.92": {
           "file": "speed/G_3_uefa_fifa_严肃审慎__speed_0.92.mp3",
           "factor": 0.92,
-          "wpm": 132.3,
-          "expected_duration_seconds": 44.718,
-          "encoded_duration_seconds": 44.784
+          "wpm": 130.6,
+          "expected_duration_seconds": 45.37,
+          "encoded_duration_seconds": 45.432
         },
         "0.94": {
           "file": "speed/G_3_uefa_fifa_严肃审慎__speed_0.94.mp3",
           "factor": 0.94,
-          "wpm": 135.2,
-          "expected_duration_seconds": 43.9,
-          "encoded_duration_seconds": 43.968
+          "wpm": 133.5,
+          "expected_duration_seconds": 44.527,
+          "encoded_duration_seconds": 44.592
         },
         "0.96": {
           "file": "speed/G_3_uefa_fifa_严肃审慎__speed_0.96.mp3",
           "factor": 0.96,
-          "wpm": 138.0,
-          "expected_duration_seconds": 43.117,
-          "encoded_duration_seconds": 43.176
+          "wpm": 136.3,
+          "expected_duration_seconds": 43.719,
+          "encoded_duration_seconds": 43.776
         },
         "0.98": {
           "file": "speed/G_3_uefa_fifa_严肃审慎__speed_0.98.mp3",
           "factor": 0.98,
-          "wpm": 140.9,
-          "expected_duration_seconds": 42.365,
-          "encoded_duration_seconds": 42.432
+          "wpm": 139.2,
+          "expected_duration_seconds": 42.943,
+          "encoded_duration_seconds": 43.008
         },
         "1.00": {
           "file": "G_3_uefa_fifa_严肃审慎.mp3",
           "factor": 1.0,
-          "wpm": 143.8,
-          "expected_duration_seconds": 41.644,
-          "encoded_duration_seconds": 41.712
+          "wpm": 142.0,
+          "expected_duration_seconds": 42.199,
+          "encoded_duration_seconds": 42.264
         },
         "1.02": {
           "file": "speed/G_3_uefa_fifa_严肃审慎__speed_1.02.mp3",
           "factor": 1.02,
-          "wpm": 146.7,
-          "expected_duration_seconds": 40.951,
-          "encoded_duration_seconds": 41.016
+          "wpm": 144.8,
+          "expected_duration_seconds": 41.484,
+          "encoded_duration_seconds": 41.544
         },
         "1.04": {
           "file": "speed/G_3_uefa_fifa_严肃审慎__speed_1.04.mp3",
           "factor": 1.04,
-          "wpm": 149.6,
-          "expected_duration_seconds": 40.284,
-          "encoded_duration_seconds": 40.344
+          "wpm": 147.7,
+          "expected_duration_seconds": 40.796,
+          "encoded_duration_seconds": 40.848
         },
         "1.06": {
           "file": "speed/G_3_uefa_fifa_严肃审慎__speed_1.06.mp3",
           "factor": 1.06,
-          "wpm": 152.4,
-          "expected_duration_seconds": 39.643,
-          "encoded_duration_seconds": 39.696
+          "wpm": 150.5,
+          "expected_duration_seconds": 40.135,
+          "encoded_duration_seconds": 40.2
         },
         "1.08": {
           "file": "speed/G_3_uefa_fifa_严肃审慎__speed_1.08.mp3",
           "factor": 1.08,
-          "wpm": 155.3,
-          "expected_duration_seconds": 39.025,
-          "encoded_duration_seconds": 39.096
+          "wpm": 153.4,
+          "expected_duration_seconds": 39.498,
+          "encoded_duration_seconds": 39.552
         },
         "1.10": {
           "file": "speed/G_3_uefa_fifa_严肃审慎__speed_1.10.mp3",
           "factor": 1.1,
-          "wpm": 158.2,
-          "expected_duration_seconds": 38.43,
-          "encoded_duration_seconds": 38.496
+          "wpm": 156.2,
+          "expected_duration_seconds": 38.884,
+          "encoded_duration_seconds": 38.952
         }
       },
-      "sentence_2_final_clause_regeneration": {
-        "text": "with a twenty percent stake to be sold to private investors.",
-        "candidate": "S741",
+      "sentence_2_full_regeneration": {
+        "text": "The unanimous vote by UEFA's member federations comes in protest against FIFA President Gianni Infantino's proposal to spin off the governing body's commercial operations in a 20-billion-dollar deal, with a 20 percent stake to be sold to private investors.",
         "voice_id": "qwen-audio-3.1-tts-plus-cgtng2324-8c8d854c012546339e8a96851075a282",
-        "reason": "Only the final clause accelerated; regenerate it as a comma continuation at the approved opening pace while preserving the prefix and both approved breaths.",
-        "speech_rate": 0.74,
-        "pitch_rate": 1.09,
-        "volume": 48,
-        "seed": 9203,
-        "old_clause_seconds": 2.84,
-        "new_clause_seconds": 4.18,
-        "timeline_shift_seconds": 1.365,
-        "active_rms_gain_db": 0.671
+        "reason": "Sentence 2 accelerated through the final clause; both halves were freshly synthesized with the original G voice and rejoined at the comma with a short original-style pause, keeping the approved surrounding breaths.",
+        "parts": [
+          {
+            "role": "prefix",
+            "candidate": "A24",
+            "text": "The unanimous vote by you-AY-fuh's member federations comes in protest against FEE-fuh President Gianni Infantino's proposal to spin off the governing body's commercial operations in a 20-billion-dollar deal,",
+            "speech_rate": 1.04,
+            "pitch_rate": 1.03,
+            "volume": 47,
+            "seed": 9547,
+            "active_seconds": 12.4,
+            "source_active_rms_dbfs": -16.257,
+            "target_active_rms_dbfs": -15.848,
+            "gain_db": 0.409,
+            "post_limit_active_rms_dbfs": -16.143,
+            "sample_peak_ceiling_dbfs": -3.45
+          },
+          {
+            "role": "clause",
+            "candidate": "B11",
+            "text": "with a twenty percent stake to be sold to private investors.",
+            "speech_rate": 0.74,
+            "pitch_rate": 1.03,
+            "volume": 47,
+            "seed": 9601,
+            "active_seconds": 4.42,
+            "source_active_rms_dbfs": -16.394,
+            "target_active_rms_dbfs": -15.848,
+            "gain_db": 0.545,
+            "post_limit_active_rms_dbfs": -16.384,
+            "sample_peak_ceiling_dbfs": -3.45
+          }
+        ],
+        "bridge_silence_seconds": 0.3,
+        "mid_sentence_pause_seconds": 0.37,
+        "new_sentence_segments": [
+          [
+            15.31,
+            27.68
+          ],
+          [
+            28.05,
+            32.44
+          ]
+        ],
+        "old_sentence_seconds": 15.24,
+        "new_sentence_seconds": 17.13,
+        "timeline_shift_seconds": 1.92,
+        "approved_breaths_preserved": [
+          {
+            "before_sentence_2": [
+              14.31,
+              15.3
+            ],
+            "after_sentence_2": [
+              30.54,
+              31.55
+            ],
+            "cut_start_seconds": 15.27,
+            "cut_end_seconds": 30.56
+          }
+        ]
       }
     }
   },
