@@ -23,14 +23,14 @@
       "source": "G_1_zheng_qinwen_振奋鼓舞.mp3",
       "speed_reference_shift_vs_original": 1.1,
       "display_1_00_equals_original_factor": 1.1,
-      "original_baseline_duration_seconds": 62.025,
-      "original_baseline_wpm": 149.0,
-      "baseline_duration_seconds": 57.144,
-      "baseline_wpm": 163.9,
+      "original_baseline_duration_seconds": 61.565,
+      "original_baseline_wpm": 150.1,
+      "baseline_duration_seconds": 56.688,
+      "baseline_wpm": 165.1,
       "speech_segment_count": 16,
       "protected_pause_count": 15,
       "speech_seconds": 54.26,
-      "preserved_non_speech_seconds": 7.765,
+      "preserved_non_speech_seconds": 7.305,
       "speech_segments": [
         [
           0.8,
@@ -49,52 +49,52 @@
           14.66
         ],
         [
-          15.75,
-          21.45
+          15.29,
+          20.99
         ],
         [
-          22.15,
-          26.86
+          21.69,
+          26.4
         ],
         [
-          27.2,
-          29.37
+          26.74,
+          28.91
         ],
         [
-          29.55,
-          32.32
+          29.09,
+          31.86
         ],
         [
-          33.02,
-          36.32
+          32.56,
+          35.86
         ],
         [
-          36.49,
-          39.86
+          36.03,
+          39.4
         ],
         [
-          40.23,
-          42.77
+          39.77,
+          42.31
         ],
         [
-          43.35,
-          47.81
+          42.89,
+          47.35
         ],
         [
-          48.13,
-          51.25
+          47.67,
+          50.79
         ],
         [
-          51.85,
-          54.47
+          51.39,
+          54.01
         ],
         [
-          54.75,
-          57.82
+          54.29,
+          57.36
         ],
         [
-          58.21,
-          61.66
+          57.75,
+          61.2
         ]
       ],
       "breath_refresh": {
@@ -270,43 +270,35 @@
           "file": "speed/G_1_zheng_qinwen_振奋鼓舞__speed_0.90.mp3",
           "factor": 0.9,
           "processing_factor_vs_original": 0.99,
-          "wpm": 147.5,
-          "expected_duration_seconds": 62.573,
-          "encoded_duration_seconds": 62.64
-        },
-        "0.91": {
-          "file": "speed/G_1_zheng_qinwen_振奋鼓舞__speed_0.91.mp3",
-          "factor": 0.91,
-          "processing_factor_vs_original": 1.001,
-          "wpm": 149.1,
-          "expected_duration_seconds": 61.971,
-          "encoded_duration_seconds": 62.04,
+          "wpm": 148.6,
+          "expected_duration_seconds": 62.113,
+          "encoded_duration_seconds": 62.184,
           "loudness": {
             "integrated_lufs": -17.2,
-            "lra_lu": 1.9,
-            "true_peak_dbfs": -1.4
+            "lra_lu": 1.6,
+            "true_peak_dbfs": -1.6
           },
           "speed_mastering": {
             "premaster_loudnorm_stats": {
-              "input_i": "-16.97",
-              "input_tp": "-0.20",
+              "input_i": "-17.10",
+              "input_tp": "-1.15",
               "input_lra": "1.70",
-              "input_thresh": "-27.20",
-              "output_i": "-16.97",
-              "output_tp": "-1.30",
-              "output_lra": "1.80",
-              "output_thresh": "-27.21",
+              "input_thresh": "-27.30",
+              "output_i": "-17.39",
+              "output_tp": "-1.68",
+              "output_lra": "1.70",
+              "output_thresh": "-27.61",
               "normalization_type": "dynamic",
-              "target_offset": "-0.23"
+              "target_offset": "-0.01"
             },
-            "filter_chain": "loudnorm=I=-17.40:TP=-1.60:LRA=7:measured_I=-16.97:measured_TP=-0.20:measured_LRA=1.70:measured_thresh=-27.20:offset=-0.23:linear=true,alimiter=limit=0.840:attack=5:release=50:level=false",
+            "filter_chain": "loudnorm=I=-17.40:TP=-1.60:LRA=7:measured_I=-17.10:measured_TP=-1.15:measured_LRA=1.70:measured_thresh=-27.30:offset=-0.01:linear=true,alimiter=limit=0.840:attack=5:release=50:level=false",
             "calibration": [
               {
                 "attempt": 1,
                 "probe": {
                   "integrated_lufs": -17.8,
-                  "lra_lu": 1.9,
-                  "true_peak_dbfs": -2.0
+                  "lra_lu": 1.6,
+                  "true_peak_dbfs": -2.2
                 },
                 "gain_db": 0.6
               },
@@ -314,8 +306,58 @@
                 "attempt": 2,
                 "probe": {
                   "integrated_lufs": -17.2,
-                  "lra_lu": 1.9,
-                  "true_peak_dbfs": -1.4
+                  "lra_lu": 1.6,
+                  "true_peak_dbfs": -1.6
+                },
+                "gain_db": 0.0
+              }
+            ],
+            "target_lufs": -17.2,
+            "target_peak_ceiling_dbfs": -1.2
+          }
+        },
+        "0.91": {
+          "file": "speed/G_1_zheng_qinwen_振奋鼓舞__speed_0.91.mp3",
+          "factor": 0.91,
+          "processing_factor_vs_original": 1.001,
+          "wpm": 150.2,
+          "expected_duration_seconds": 61.511,
+          "encoded_duration_seconds": 61.56,
+          "loudness": {
+            "integrated_lufs": -17.2,
+            "lra_lu": 1.5,
+            "true_peak_dbfs": -1.5
+          },
+          "speed_mastering": {
+            "premaster_loudnorm_stats": {
+              "input_i": "-17.09",
+              "input_tp": "-0.51",
+              "input_lra": "1.50",
+              "input_thresh": "-27.31",
+              "output_i": "-17.41",
+              "output_tp": "-1.60",
+              "output_lra": "1.50",
+              "output_thresh": "-27.64",
+              "normalization_type": "dynamic",
+              "target_offset": "0.01"
+            },
+            "filter_chain": "loudnorm=I=-17.40:TP=-1.60:LRA=7:measured_I=-17.09:measured_TP=-0.51:measured_LRA=1.50:measured_thresh=-27.31:offset=0.01:linear=true,alimiter=limit=0.840:attack=5:release=50:level=false",
+            "calibration": [
+              {
+                "attempt": 1,
+                "probe": {
+                  "integrated_lufs": -17.8,
+                  "lra_lu": 1.5,
+                  "true_peak_dbfs": -2.1
+                },
+                "gain_db": 0.6
+              },
+              {
+                "attempt": 2,
+                "probe": {
+                  "integrated_lufs": -17.2,
+                  "lra_lu": 1.5,
+                  "true_peak_dbfs": -1.5
                 },
                 "gain_db": 0.0
               }
@@ -328,43 +370,35 @@
           "file": "speed/G_1_zheng_qinwen_振奋鼓舞__speed_0.92.mp3",
           "factor": 0.92,
           "processing_factor_vs_original": 1.012,
-          "wpm": 150.8,
-          "expected_duration_seconds": 61.382,
-          "encoded_duration_seconds": 61.44
-        },
-        "0.93": {
-          "file": "speed/G_1_zheng_qinwen_振奋鼓舞__speed_0.93.mp3",
-          "factor": 0.93,
-          "processing_factor_vs_original": 1.023,
-          "wpm": 152.4,
-          "expected_duration_seconds": 60.805,
-          "encoded_duration_seconds": 60.864,
+          "wpm": 151.9,
+          "expected_duration_seconds": 60.922,
+          "encoded_duration_seconds": 60.984,
           "loudness": {
             "integrated_lufs": -17.2,
-            "lra_lu": 1.9,
+            "lra_lu": 1.6,
             "true_peak_dbfs": -1.4
           },
           "speed_mastering": {
             "premaster_loudnorm_stats": {
-              "input_i": "-16.98",
-              "input_tp": "0.26",
-              "input_lra": "2.00",
-              "input_thresh": "-27.21",
-              "output_i": "-17.03",
-              "output_tp": "-1.30",
-              "output_lra": "2.00",
-              "output_thresh": "-27.27",
+              "input_i": "-17.11",
+              "input_tp": "0.18",
+              "input_lra": "1.60",
+              "input_thresh": "-27.32",
+              "output_i": "-17.40",
+              "output_tp": "-1.60",
+              "output_lra": "1.40",
+              "output_thresh": "-27.61",
               "normalization_type": "dynamic",
-              "target_offset": "-0.17"
+              "target_offset": "0.00"
             },
-            "filter_chain": "loudnorm=I=-17.40:TP=-1.60:LRA=7:measured_I=-16.98:measured_TP=0.26:measured_LRA=2.00:measured_thresh=-27.21:offset=-0.17:linear=true,alimiter=limit=0.840:attack=5:release=50:level=false",
+            "filter_chain": "loudnorm=I=-17.40:TP=-1.60:LRA=7:measured_I=-17.11:measured_TP=0.18:measured_LRA=1.60:measured_thresh=-27.32:offset=0.00:linear=true,alimiter=limit=0.840:attack=5:release=50:level=false",
             "calibration": [
               {
                 "attempt": 1,
                 "probe": {
                   "integrated_lufs": -17.8,
-                  "lra_lu": 1.9,
-                  "true_peak_dbfs": -1.9
+                  "lra_lu": 1.6,
+                  "true_peak_dbfs": -2.1
                 },
                 "gain_db": 0.6
               },
@@ -372,7 +406,57 @@
                 "attempt": 2,
                 "probe": {
                   "integrated_lufs": -17.2,
-                  "lra_lu": 1.9,
+                  "lra_lu": 1.6,
+                  "true_peak_dbfs": -1.4
+                },
+                "gain_db": 0.0
+              }
+            ],
+            "target_lufs": -17.2,
+            "target_peak_ceiling_dbfs": -1.2
+          }
+        },
+        "0.93": {
+          "file": "speed/G_1_zheng_qinwen_振奋鼓舞__speed_0.93.mp3",
+          "factor": 0.93,
+          "processing_factor_vs_original": 1.023,
+          "wpm": 153.5,
+          "expected_duration_seconds": 60.345,
+          "encoded_duration_seconds": 60.408,
+          "loudness": {
+            "integrated_lufs": -17.2,
+            "lra_lu": 1.5,
+            "true_peak_dbfs": -1.4
+          },
+          "speed_mastering": {
+            "premaster_loudnorm_stats": {
+              "input_i": "-17.10",
+              "input_tp": "0.46",
+              "input_lra": "1.40",
+              "input_thresh": "-27.33",
+              "output_i": "-17.40",
+              "output_tp": "-1.60",
+              "output_lra": "1.30",
+              "output_thresh": "-27.63",
+              "normalization_type": "dynamic",
+              "target_offset": "0.00"
+            },
+            "filter_chain": "loudnorm=I=-17.40:TP=-1.60:LRA=7:measured_I=-17.10:measured_TP=0.46:measured_LRA=1.40:measured_thresh=-27.33:offset=0.00:linear=true,alimiter=limit=0.840:attack=5:release=50:level=false",
+            "calibration": [
+              {
+                "attempt": 1,
+                "probe": {
+                  "integrated_lufs": -17.8,
+                  "lra_lu": 1.5,
+                  "true_peak_dbfs": -2.1
+                },
+                "gain_db": 0.6
+              },
+              {
+                "attempt": 2,
+                "probe": {
+                  "integrated_lufs": -17.2,
+                  "lra_lu": 1.5,
                   "true_peak_dbfs": -1.4
                 },
                 "gain_db": 0.0
@@ -386,43 +470,35 @@
           "file": "speed/G_1_zheng_qinwen_振奋鼓舞__speed_0.94.mp3",
           "factor": 0.94,
           "processing_factor_vs_original": 1.034,
-          "wpm": 154.0,
-          "expected_duration_seconds": 60.241,
-          "encoded_duration_seconds": 60.312
-        },
-        "0.95": {
-          "file": "speed/G_1_zheng_qinwen_振奋鼓舞__speed_0.95.mp3",
-          "factor": 0.95,
-          "processing_factor_vs_original": 1.045,
-          "wpm": 155.7,
-          "expected_duration_seconds": 59.688,
-          "encoded_duration_seconds": 59.76,
+          "wpm": 155.2,
+          "expected_duration_seconds": 59.781,
+          "encoded_duration_seconds": 59.832,
           "loudness": {
             "integrated_lufs": -17.2,
-            "lra_lu": 1.9,
-            "true_peak_dbfs": -1.4
+            "lra_lu": 1.5,
+            "true_peak_dbfs": -1.5
           },
           "speed_mastering": {
             "premaster_loudnorm_stats": {
-              "input_i": "-16.94",
-              "input_tp": "0.10",
-              "input_lra": "1.90",
-              "input_thresh": "-27.20",
-              "output_i": "-17.15",
-              "output_tp": "-1.30",
-              "output_lra": "1.80",
-              "output_thresh": "-27.41",
+              "input_i": "-17.11",
+              "input_tp": "0.23",
+              "input_lra": "1.60",
+              "input_thresh": "-27.34",
+              "output_i": "-17.39",
+              "output_tp": "-1.60",
+              "output_lra": "1.60",
+              "output_thresh": "-27.62",
               "normalization_type": "dynamic",
-              "target_offset": "-0.05"
+              "target_offset": "-0.01"
             },
-            "filter_chain": "loudnorm=I=-17.40:TP=-1.60:LRA=7:measured_I=-16.94:measured_TP=0.10:measured_LRA=1.90:measured_thresh=-27.20:offset=-0.05:linear=true,alimiter=limit=0.840:attack=5:release=50:level=false",
+            "filter_chain": "loudnorm=I=-17.40:TP=-1.60:LRA=7:measured_I=-17.11:measured_TP=0.23:measured_LRA=1.60:measured_thresh=-27.34:offset=-0.01:linear=true,alimiter=limit=0.840:attack=5:release=50:level=false",
             "calibration": [
               {
                 "attempt": 1,
                 "probe": {
                   "integrated_lufs": -17.8,
-                  "lra_lu": 1.9,
-                  "true_peak_dbfs": -2.0
+                  "lra_lu": 1.6,
+                  "true_peak_dbfs": -2.1
                 },
                 "gain_db": 0.6
               },
@@ -430,8 +506,58 @@
                 "attempt": 2,
                 "probe": {
                   "integrated_lufs": -17.2,
-                  "lra_lu": 1.9,
-                  "true_peak_dbfs": -1.4
+                  "lra_lu": 1.5,
+                  "true_peak_dbfs": -1.5
+                },
+                "gain_db": 0.0
+              }
+            ],
+            "target_lufs": -17.2,
+            "target_peak_ceiling_dbfs": -1.2
+          }
+        },
+        "0.95": {
+          "file": "speed/G_1_zheng_qinwen_振奋鼓舞__speed_0.95.mp3",
+          "factor": 0.95,
+          "processing_factor_vs_original": 1.045,
+          "wpm": 156.8,
+          "expected_duration_seconds": 59.228,
+          "encoded_duration_seconds": 59.28,
+          "loudness": {
+            "integrated_lufs": -17.2,
+            "lra_lu": 1.6,
+            "true_peak_dbfs": -1.5
+          },
+          "speed_mastering": {
+            "premaster_loudnorm_stats": {
+              "input_i": "-17.12",
+              "input_tp": "-1.19",
+              "input_lra": "1.50",
+              "input_thresh": "-27.35",
+              "output_i": "-17.39",
+              "output_tp": "-1.60",
+              "output_lra": "1.50",
+              "output_thresh": "-27.62",
+              "normalization_type": "dynamic",
+              "target_offset": "-0.01"
+            },
+            "filter_chain": "loudnorm=I=-17.40:TP=-1.60:LRA=7:measured_I=-17.12:measured_TP=-1.19:measured_LRA=1.50:measured_thresh=-27.35:offset=-0.01:linear=true,alimiter=limit=0.840:attack=5:release=50:level=false",
+            "calibration": [
+              {
+                "attempt": 1,
+                "probe": {
+                  "integrated_lufs": -17.8,
+                  "lra_lu": 1.6,
+                  "true_peak_dbfs": -2.1
+                },
+                "gain_db": 0.6
+              },
+              {
+                "attempt": 2,
+                "probe": {
+                  "integrated_lufs": -17.2,
+                  "lra_lu": 1.6,
+                  "true_peak_dbfs": -1.5
                 },
                 "gain_db": 0.0
               }
@@ -444,42 +570,34 @@
           "file": "speed/G_1_zheng_qinwen_振奋鼓舞__speed_0.96.mp3",
           "factor": 0.96,
           "processing_factor_vs_original": 1.056,
-          "wpm": 157.3,
-          "expected_duration_seconds": 59.148,
-          "encoded_duration_seconds": 59.208
-        },
-        "0.97": {
-          "file": "speed/G_1_zheng_qinwen_振奋鼓舞__speed_0.97.mp3",
-          "factor": 0.97,
-          "processing_factor_vs_original": 1.067,
-          "wpm": 159.0,
-          "expected_duration_seconds": 58.618,
-          "encoded_duration_seconds": 58.68,
+          "wpm": 158.5,
+          "expected_duration_seconds": 58.688,
+          "encoded_duration_seconds": 58.752,
           "loudness": {
             "integrated_lufs": -17.2,
-            "lra_lu": 1.9,
+            "lra_lu": 1.5,
             "true_peak_dbfs": -1.4
           },
           "speed_mastering": {
             "premaster_loudnorm_stats": {
-              "input_i": "-16.99",
-              "input_tp": "-0.03",
-              "input_lra": "1.80",
-              "input_thresh": "-27.23",
-              "output_i": "-17.22",
-              "output_tp": "-1.30",
-              "output_lra": "1.50",
-              "output_thresh": "-27.47",
+              "input_i": "-17.13",
+              "input_tp": "-0.69",
+              "input_lra": "1.60",
+              "input_thresh": "-27.36",
+              "output_i": "-17.40",
+              "output_tp": "-1.60",
+              "output_lra": "1.40",
+              "output_thresh": "-27.61",
               "normalization_type": "dynamic",
-              "target_offset": "0.02"
+              "target_offset": "-0.00"
             },
-            "filter_chain": "loudnorm=I=-17.40:TP=-1.60:LRA=7:measured_I=-16.99:measured_TP=-0.03:measured_LRA=1.80:measured_thresh=-27.23:offset=0.02:linear=true,alimiter=limit=0.840:attack=5:release=50:level=false",
+            "filter_chain": "loudnorm=I=-17.40:TP=-1.60:LRA=7:measured_I=-17.13:measured_TP=-0.69:measured_LRA=1.60:measured_thresh=-27.36:offset=-0.00:linear=true,alimiter=limit=0.840:attack=5:release=50:level=false",
             "calibration": [
               {
                 "attempt": 1,
                 "probe": {
                   "integrated_lufs": -17.8,
-                  "lra_lu": 1.9,
+                  "lra_lu": 1.5,
                   "true_peak_dbfs": -2.0
                 },
                 "gain_db": 0.6
@@ -488,7 +606,57 @@
                 "attempt": 2,
                 "probe": {
                   "integrated_lufs": -17.2,
-                  "lra_lu": 1.9,
+                  "lra_lu": 1.5,
+                  "true_peak_dbfs": -1.4
+                },
+                "gain_db": 0.0
+              }
+            ],
+            "target_lufs": -17.2,
+            "target_peak_ceiling_dbfs": -1.2
+          }
+        },
+        "0.97": {
+          "file": "speed/G_1_zheng_qinwen_振奋鼓舞__speed_0.97.mp3",
+          "factor": 0.97,
+          "processing_factor_vs_original": 1.067,
+          "wpm": 160.1,
+          "expected_duration_seconds": 58.158,
+          "encoded_duration_seconds": 58.224,
+          "loudness": {
+            "integrated_lufs": -17.2,
+            "lra_lu": 1.5,
+            "true_peak_dbfs": -1.4
+          },
+          "speed_mastering": {
+            "premaster_loudnorm_stats": {
+              "input_i": "-17.15",
+              "input_tp": "-0.44",
+              "input_lra": "1.60",
+              "input_thresh": "-27.36",
+              "output_i": "-17.41",
+              "output_tp": "-1.60",
+              "output_lra": "1.50",
+              "output_thresh": "-27.64",
+              "normalization_type": "dynamic",
+              "target_offset": "0.01"
+            },
+            "filter_chain": "loudnorm=I=-17.40:TP=-1.60:LRA=7:measured_I=-17.15:measured_TP=-0.44:measured_LRA=1.60:measured_thresh=-27.36:offset=0.01:linear=true,alimiter=limit=0.840:attack=5:release=50:level=false",
+            "calibration": [
+              {
+                "attempt": 1,
+                "probe": {
+                  "integrated_lufs": -17.8,
+                  "lra_lu": 1.5,
+                  "true_peak_dbfs": -2.0
+                },
+                "gain_db": 0.6
+              },
+              {
+                "attempt": 2,
+                "probe": {
+                  "integrated_lufs": -17.2,
+                  "lra_lu": 1.5,
                   "true_peak_dbfs": -1.4
                 },
                 "gain_db": 0.0
@@ -502,42 +670,84 @@
           "file": "speed/G_1_zheng_qinwen_振奋鼓舞__speed_0.98.mp3",
           "factor": 0.98,
           "processing_factor_vs_original": 1.078,
-          "wpm": 160.6,
-          "expected_duration_seconds": 58.099,
-          "encoded_duration_seconds": 58.152
-        },
-        "0.99": {
-          "file": "speed/G_1_zheng_qinwen_振奋鼓舞__speed_0.99.mp3",
-          "factor": 0.99,
-          "processing_factor_vs_original": 1.089,
-          "wpm": 162.3,
-          "expected_duration_seconds": 57.59,
-          "encoded_duration_seconds": 57.648,
+          "wpm": 161.8,
+          "expected_duration_seconds": 57.639,
+          "encoded_duration_seconds": 57.696,
           "loudness": {
             "integrated_lufs": -17.2,
-            "lra_lu": 1.7,
-            "true_peak_dbfs": -1.4
+            "lra_lu": 1.5,
+            "true_peak_dbfs": -1.5
           },
           "speed_mastering": {
             "premaster_loudnorm_stats": {
-              "input_i": "-16.93",
-              "input_tp": "0.95",
-              "input_lra": "1.60",
-              "input_thresh": "-27.17",
-              "output_i": "-17.27",
-              "output_tp": "-1.30",
-              "output_lra": "1.60",
-              "output_thresh": "-27.51",
+              "input_i": "-17.16",
+              "input_tp": "-0.77",
+              "input_lra": "1.50",
+              "input_thresh": "-27.38",
+              "output_i": "-17.41",
+              "output_tp": "-1.60",
+              "output_lra": "1.50",
+              "output_thresh": "-27.64",
               "normalization_type": "dynamic",
-              "target_offset": "0.07"
+              "target_offset": "0.01"
             },
-            "filter_chain": "loudnorm=I=-17.40:TP=-1.60:LRA=7:measured_I=-16.93:measured_TP=0.95:measured_LRA=1.60:measured_thresh=-27.17:offset=0.07:linear=true,alimiter=limit=0.840:attack=5:release=50:level=false",
+            "filter_chain": "loudnorm=I=-17.40:TP=-1.60:LRA=7:measured_I=-17.16:measured_TP=-0.77:measured_LRA=1.50:measured_thresh=-27.38:offset=0.01:linear=true,alimiter=limit=0.840:attack=5:release=50:level=false",
             "calibration": [
               {
                 "attempt": 1,
                 "probe": {
                   "integrated_lufs": -17.8,
-                  "lra_lu": 1.7,
+                  "lra_lu": 1.5,
+                  "true_peak_dbfs": -2.2
+                },
+                "gain_db": 0.6
+              },
+              {
+                "attempt": 2,
+                "probe": {
+                  "integrated_lufs": -17.2,
+                  "lra_lu": 1.5,
+                  "true_peak_dbfs": -1.5
+                },
+                "gain_db": 0.0
+              }
+            ],
+            "target_lufs": -17.2,
+            "target_peak_ceiling_dbfs": -1.2
+          }
+        },
+        "0.99": {
+          "file": "speed/G_1_zheng_qinwen_振奋鼓舞__speed_0.99.mp3",
+          "factor": 0.99,
+          "processing_factor_vs_original": 1.089,
+          "wpm": 163.4,
+          "expected_duration_seconds": 57.13,
+          "encoded_duration_seconds": 57.192,
+          "loudness": {
+            "integrated_lufs": -17.2,
+            "lra_lu": 1.5,
+            "true_peak_dbfs": -1.5
+          },
+          "speed_mastering": {
+            "premaster_loudnorm_stats": {
+              "input_i": "-17.17",
+              "input_tp": "0.08",
+              "input_lra": "1.60",
+              "input_thresh": "-27.39",
+              "output_i": "-17.41",
+              "output_tp": "-1.60",
+              "output_lra": "1.40",
+              "output_thresh": "-27.65",
+              "normalization_type": "dynamic",
+              "target_offset": "0.01"
+            },
+            "filter_chain": "loudnorm=I=-17.40:TP=-1.60:LRA=7:measured_I=-17.17:measured_TP=0.08:measured_LRA=1.60:measured_thresh=-27.39:offset=0.01:linear=true,alimiter=limit=0.840:attack=5:release=50:level=false",
+            "calibration": [
+              {
+                "attempt": 1,
+                "probe": {
+                  "integrated_lufs": -17.8,
+                  "lra_lu": 1.5,
                   "true_peak_dbfs": -2.1
                 },
                 "gain_db": 0.6
@@ -546,8 +756,8 @@
                 "attempt": 2,
                 "probe": {
                   "integrated_lufs": -17.2,
-                  "lra_lu": 1.7,
-                  "true_peak_dbfs": -1.4
+                  "lra_lu": 1.5,
+                  "true_peak_dbfs": -1.5
                 },
                 "gain_db": 0.0
               }
@@ -560,43 +770,85 @@
           "file": "speed/G_1_zheng_qinwen_振奋鼓舞__speed_1.00.mp3",
           "factor": 1.0,
           "processing_factor_vs_original": 1.1,
-          "wpm": 163.9,
-          "expected_duration_seconds": 57.092,
-          "encoded_duration_seconds": 57.144
+          "wpm": 165.1,
+          "expected_duration_seconds": 56.632,
+          "encoded_duration_seconds": 56.688,
+          "loudness": {
+            "integrated_lufs": -17.2,
+            "lra_lu": 1.5,
+            "true_peak_dbfs": -1.8
+          },
+          "speed_mastering": {
+            "premaster_loudnorm_stats": {
+              "input_i": "-17.16",
+              "input_tp": "-1.60",
+              "input_lra": "1.50",
+              "input_thresh": "-27.39",
+              "output_i": "-17.40",
+              "output_tp": "-1.89",
+              "output_lra": "1.40",
+              "output_thresh": "-27.64",
+              "normalization_type": "dynamic",
+              "target_offset": "0.00"
+            },
+            "filter_chain": "loudnorm=I=-17.40:TP=-1.60:LRA=7:measured_I=-17.16:measured_TP=-1.60:measured_LRA=1.50:measured_thresh=-27.39:offset=0.00:linear=true,alimiter=limit=0.840:attack=5:release=50:level=false",
+            "calibration": [
+              {
+                "attempt": 1,
+                "probe": {
+                  "integrated_lufs": -17.7,
+                  "lra_lu": 1.5,
+                  "true_peak_dbfs": -2.3
+                },
+                "gain_db": 0.5
+              },
+              {
+                "attempt": 2,
+                "probe": {
+                  "integrated_lufs": -17.2,
+                  "lra_lu": 1.5,
+                  "true_peak_dbfs": -1.8
+                },
+                "gain_db": 0.0
+              }
+            ],
+            "target_lufs": -17.2,
+            "target_peak_ceiling_dbfs": -1.2
+          }
         },
         "1.01": {
           "file": "speed/G_1_zheng_qinwen_振奋鼓舞__speed_1.01.mp3",
           "factor": 1.01,
           "processing_factor_vs_original": 1.111,
-          "wpm": 165.5,
-          "expected_duration_seconds": 56.604,
-          "encoded_duration_seconds": 56.664,
+          "wpm": 166.7,
+          "expected_duration_seconds": 56.144,
+          "encoded_duration_seconds": 56.208,
           "loudness": {
             "integrated_lufs": -17.2,
-            "lra_lu": 1.8,
-            "true_peak_dbfs": -1.4
+            "lra_lu": 1.5,
+            "true_peak_dbfs": -1.5
           },
           "speed_mastering": {
             "premaster_loudnorm_stats": {
-              "input_i": "-17.01",
-              "input_tp": "0.50",
-              "input_lra": "1.70",
-              "input_thresh": "-27.25",
-              "output_i": "-17.26",
-              "output_tp": "-1.30",
-              "output_lra": "1.70",
-              "output_thresh": "-27.50",
+              "input_i": "-17.19",
+              "input_tp": "-0.81",
+              "input_lra": "1.40",
+              "input_thresh": "-27.40",
+              "output_i": "-17.40",
+              "output_tp": "-1.60",
+              "output_lra": "1.40",
+              "output_thresh": "-27.65",
               "normalization_type": "dynamic",
-              "target_offset": "0.06"
+              "target_offset": "0.00"
             },
-            "filter_chain": "loudnorm=I=-17.40:TP=-1.60:LRA=7:measured_I=-17.01:measured_TP=0.50:measured_LRA=1.70:measured_thresh=-27.25:offset=0.06:linear=true,alimiter=limit=0.840:attack=5:release=50:level=false",
+            "filter_chain": "loudnorm=I=-17.40:TP=-1.60:LRA=7:measured_I=-17.19:measured_TP=-0.81:measured_LRA=1.40:measured_thresh=-27.40:offset=0.00:linear=true,alimiter=limit=0.840:attack=5:release=50:level=false",
             "calibration": [
               {
                 "attempt": 1,
                 "probe": {
                   "integrated_lufs": -17.8,
-                  "lra_lu": 1.8,
-                  "true_peak_dbfs": -2.0
+                  "lra_lu": 1.5,
+                  "true_peak_dbfs": -2.1
                 },
                 "gain_db": 0.6
               },
@@ -604,8 +856,8 @@
                 "attempt": 2,
                 "probe": {
                   "integrated_lufs": -17.2,
-                  "lra_lu": 1.8,
-                  "true_peak_dbfs": -1.4
+                  "lra_lu": 1.5,
+                  "true_peak_dbfs": -1.5
                 },
                 "gain_db": 0.0
               }
@@ -618,42 +870,34 @@
           "file": "speed/G_1_zheng_qinwen_振奋鼓舞__speed_1.02.mp3",
           "factor": 1.02,
           "processing_factor_vs_original": 1.122,
-          "wpm": 167.1,
-          "expected_duration_seconds": 56.125,
-          "encoded_duration_seconds": 56.184
-        },
-        "1.03": {
-          "file": "speed/G_1_zheng_qinwen_振奋鼓舞__speed_1.03.mp3",
-          "factor": 1.03,
-          "processing_factor_vs_original": 1.133,
-          "wpm": 168.8,
-          "expected_duration_seconds": 55.656,
-          "encoded_duration_seconds": 55.704,
+          "wpm": 168.4,
+          "expected_duration_seconds": 55.665,
+          "encoded_duration_seconds": 55.728,
           "loudness": {
             "integrated_lufs": -17.2,
-            "lra_lu": 1.7,
+            "lra_lu": 1.5,
             "true_peak_dbfs": -1.4
           },
           "speed_mastering": {
             "premaster_loudnorm_stats": {
-              "input_i": "-17.01",
-              "input_tp": "-0.13",
-              "input_lra": "1.50",
-              "input_thresh": "-27.25",
-              "output_i": "-17.27",
-              "output_tp": "-1.30",
-              "output_lra": "1.60",
-              "output_thresh": "-27.52",
+              "input_i": "-17.18",
+              "input_tp": "-0.94",
+              "input_lra": "1.40",
+              "input_thresh": "-27.41",
+              "output_i": "-17.41",
+              "output_tp": "-1.60",
+              "output_lra": "1.50",
+              "output_thresh": "-27.65",
               "normalization_type": "dynamic",
-              "target_offset": "0.07"
+              "target_offset": "0.01"
             },
-            "filter_chain": "loudnorm=I=-17.40:TP=-1.60:LRA=7:measured_I=-17.01:measured_TP=-0.13:measured_LRA=1.50:measured_thresh=-27.25:offset=0.07:linear=true,alimiter=limit=0.840:attack=5:release=50:level=false",
+            "filter_chain": "loudnorm=I=-17.40:TP=-1.60:LRA=7:measured_I=-17.18:measured_TP=-0.94:measured_LRA=1.40:measured_thresh=-27.41:offset=0.01:linear=true,alimiter=limit=0.840:attack=5:release=50:level=false",
             "calibration": [
               {
                 "attempt": 1,
                 "probe": {
                   "integrated_lufs": -17.8,
-                  "lra_lu": 1.7,
+                  "lra_lu": 1.5,
                   "true_peak_dbfs": -2.0
                 },
                 "gain_db": 0.6
@@ -662,8 +906,58 @@
                 "attempt": 2,
                 "probe": {
                   "integrated_lufs": -17.2,
-                  "lra_lu": 1.7,
+                  "lra_lu": 1.5,
                   "true_peak_dbfs": -1.4
+                },
+                "gain_db": 0.0
+              }
+            ],
+            "target_lufs": -17.2,
+            "target_peak_ceiling_dbfs": -1.2
+          }
+        },
+        "1.03": {
+          "file": "speed/G_1_zheng_qinwen_振奋鼓舞__speed_1.03.mp3",
+          "factor": 1.03,
+          "processing_factor_vs_original": 1.133,
+          "wpm": 170.0,
+          "expected_duration_seconds": 55.196,
+          "encoded_duration_seconds": 55.248,
+          "loudness": {
+            "integrated_lufs": -17.2,
+            "lra_lu": 1.5,
+            "true_peak_dbfs": -1.6
+          },
+          "speed_mastering": {
+            "premaster_loudnorm_stats": {
+              "input_i": "-17.19",
+              "input_tp": "-0.98",
+              "input_lra": "1.40",
+              "input_thresh": "-27.42",
+              "output_i": "-17.41",
+              "output_tp": "-1.60",
+              "output_lra": "1.40",
+              "output_thresh": "-27.65",
+              "normalization_type": "dynamic",
+              "target_offset": "0.01"
+            },
+            "filter_chain": "loudnorm=I=-17.40:TP=-1.60:LRA=7:measured_I=-17.19:measured_TP=-0.98:measured_LRA=1.40:measured_thresh=-27.42:offset=0.01:linear=true,alimiter=limit=0.840:attack=5:release=50:level=false",
+            "calibration": [
+              {
+                "attempt": 1,
+                "probe": {
+                  "integrated_lufs": -17.8,
+                  "lra_lu": 1.5,
+                  "true_peak_dbfs": -2.2
+                },
+                "gain_db": 0.6
+              },
+              {
+                "attempt": 2,
+                "probe": {
+                  "integrated_lufs": -17.2,
+                  "lra_lu": 1.5,
+                  "true_peak_dbfs": -1.6
                 },
                 "gain_db": 0.0
               }
@@ -676,43 +970,35 @@
           "file": "speed/G_1_zheng_qinwen_振奋鼓舞__speed_1.04.mp3",
           "factor": 1.04,
           "processing_factor_vs_original": 1.144,
-          "wpm": 170.4,
-          "expected_duration_seconds": 55.195,
-          "encoded_duration_seconds": 55.248
-        },
-        "1.05": {
-          "file": "speed/G_1_zheng_qinwen_振奋鼓舞__speed_1.05.mp3",
-          "factor": 1.05,
-          "processing_factor_vs_original": 1.155,
-          "wpm": 172.1,
-          "expected_duration_seconds": 54.743,
+          "wpm": 171.7,
+          "expected_duration_seconds": 54.735,
           "encoded_duration_seconds": 54.792,
           "loudness": {
             "integrated_lufs": -17.2,
-            "lra_lu": 1.7,
+            "lra_lu": 1.5,
             "true_peak_dbfs": -1.4
           },
           "speed_mastering": {
             "premaster_loudnorm_stats": {
-              "input_i": "-16.99",
-              "input_tp": "0.10",
-              "input_lra": "1.80",
-              "input_thresh": "-27.24",
-              "output_i": "-17.24",
-              "output_tp": "-1.30",
-              "output_lra": "1.90",
-              "output_thresh": "-27.50",
+              "input_i": "-17.20",
+              "input_tp": "-1.12",
+              "input_lra": "1.40",
+              "input_thresh": "-27.43",
+              "output_i": "-17.40",
+              "output_tp": "-1.60",
+              "output_lra": "1.40",
+              "output_thresh": "-27.64",
               "normalization_type": "dynamic",
-              "target_offset": "0.04"
+              "target_offset": "0.00"
             },
-            "filter_chain": "loudnorm=I=-17.40:TP=-1.60:LRA=7:measured_I=-16.99:measured_TP=0.10:measured_LRA=1.80:measured_thresh=-27.24:offset=0.04:linear=true,alimiter=limit=0.840:attack=5:release=50:level=false",
+            "filter_chain": "loudnorm=I=-17.40:TP=-1.60:LRA=7:measured_I=-17.20:measured_TP=-1.12:measured_LRA=1.40:measured_thresh=-27.43:offset=0.00:linear=true,alimiter=limit=0.840:attack=5:release=50:level=false",
             "calibration": [
               {
                 "attempt": 1,
                 "probe": {
                   "integrated_lufs": -17.8,
-                  "lra_lu": 1.7,
-                  "true_peak_dbfs": -2.1
+                  "lra_lu": 1.5,
+                  "true_peak_dbfs": -2.0
                 },
                 "gain_db": 0.6
               },
@@ -720,7 +1006,57 @@
                 "attempt": 2,
                 "probe": {
                   "integrated_lufs": -17.2,
-                  "lra_lu": 1.7,
+                  "lra_lu": 1.5,
+                  "true_peak_dbfs": -1.4
+                },
+                "gain_db": 0.0
+              }
+            ],
+            "target_lufs": -17.2,
+            "target_peak_ceiling_dbfs": -1.2
+          }
+        },
+        "1.05": {
+          "file": "speed/G_1_zheng_qinwen_振奋鼓舞__speed_1.05.mp3",
+          "factor": 1.05,
+          "processing_factor_vs_original": 1.155,
+          "wpm": 173.3,
+          "expected_duration_seconds": 54.283,
+          "encoded_duration_seconds": 54.336,
+          "loudness": {
+            "integrated_lufs": -17.2,
+            "lra_lu": 1.5,
+            "true_peak_dbfs": -1.4
+          },
+          "speed_mastering": {
+            "premaster_loudnorm_stats": {
+              "input_i": "-17.22",
+              "input_tp": "-1.09",
+              "input_lra": "1.40",
+              "input_thresh": "-27.44",
+              "output_i": "-17.41",
+              "output_tp": "-1.60",
+              "output_lra": "1.30",
+              "output_thresh": "-27.65",
+              "normalization_type": "dynamic",
+              "target_offset": "0.01"
+            },
+            "filter_chain": "loudnorm=I=-17.40:TP=-1.60:LRA=7:measured_I=-17.22:measured_TP=-1.09:measured_LRA=1.40:measured_thresh=-27.44:offset=0.01:linear=true,alimiter=limit=0.840:attack=5:release=50:level=false",
+            "calibration": [
+              {
+                "attempt": 1,
+                "probe": {
+                  "integrated_lufs": -17.8,
+                  "lra_lu": 1.5,
+                  "true_peak_dbfs": -2.0
+                },
+                "gain_db": 0.6
+              },
+              {
+                "attempt": 2,
+                "probe": {
+                  "integrated_lufs": -17.2,
+                  "lra_lu": 1.5,
                   "true_peak_dbfs": -1.4
                 },
                 "gain_db": 0.0
@@ -734,43 +1070,85 @@
           "file": "speed/G_1_zheng_qinwen_振奋鼓舞__speed_1.06.mp3",
           "factor": 1.06,
           "processing_factor_vs_original": 1.166,
-          "wpm": 173.7,
-          "expected_duration_seconds": 54.3,
-          "encoded_duration_seconds": 54.36
+          "wpm": 175.0,
+          "expected_duration_seconds": 53.84,
+          "encoded_duration_seconds": 53.904,
+          "loudness": {
+            "integrated_lufs": -17.2,
+            "lra_lu": 1.5,
+            "true_peak_dbfs": -1.6
+          },
+          "speed_mastering": {
+            "premaster_loudnorm_stats": {
+              "input_i": "-17.21",
+              "input_tp": "-1.42",
+              "input_lra": "1.50",
+              "input_thresh": "-27.44",
+              "output_i": "-17.42",
+              "output_tp": "-1.60",
+              "output_lra": "1.60",
+              "output_thresh": "-27.66",
+              "normalization_type": "dynamic",
+              "target_offset": "0.02"
+            },
+            "filter_chain": "loudnorm=I=-17.40:TP=-1.60:LRA=7:measured_I=-17.21:measured_TP=-1.42:measured_LRA=1.50:measured_thresh=-27.44:offset=0.02:linear=true,alimiter=limit=0.840:attack=5:release=50:level=false",
+            "calibration": [
+              {
+                "attempt": 1,
+                "probe": {
+                  "integrated_lufs": -17.7,
+                  "lra_lu": 1.5,
+                  "true_peak_dbfs": -2.1
+                },
+                "gain_db": 0.5
+              },
+              {
+                "attempt": 2,
+                "probe": {
+                  "integrated_lufs": -17.2,
+                  "lra_lu": 1.5,
+                  "true_peak_dbfs": -1.6
+                },
+                "gain_db": 0.0
+              }
+            ],
+            "target_lufs": -17.2,
+            "target_peak_ceiling_dbfs": -1.2
+          }
         },
         "1.07": {
           "file": "speed/G_1_zheng_qinwen_振奋鼓舞__speed_1.07.mp3",
           "factor": 1.07,
           "processing_factor_vs_original": 1.177,
-          "wpm": 175.4,
-          "expected_duration_seconds": 53.865,
-          "encoded_duration_seconds": 53.928,
+          "wpm": 176.7,
+          "expected_duration_seconds": 53.405,
+          "encoded_duration_seconds": 53.472,
           "loudness": {
             "integrated_lufs": -17.2,
-            "lra_lu": 1.8,
-            "true_peak_dbfs": -1.4
+            "lra_lu": 1.5,
+            "true_peak_dbfs": -1.5
           },
           "speed_mastering": {
             "premaster_loudnorm_stats": {
-              "input_i": "-17.02",
-              "input_tp": "-0.32",
-              "input_lra": "1.40",
-              "input_thresh": "-27.28",
-              "output_i": "-17.20",
-              "output_tp": "-1.30",
-              "output_lra": "1.60",
-              "output_thresh": "-27.45",
+              "input_i": "-17.21",
+              "input_tp": "-0.79",
+              "input_lra": "1.50",
+              "input_thresh": "-27.45",
+              "output_i": "-17.42",
+              "output_tp": "-1.60",
+              "output_lra": "1.50",
+              "output_thresh": "-27.67",
               "normalization_type": "dynamic",
-              "target_offset": "-0.00"
+              "target_offset": "0.02"
             },
-            "filter_chain": "loudnorm=I=-17.40:TP=-1.60:LRA=7:measured_I=-17.02:measured_TP=-0.32:measured_LRA=1.40:measured_thresh=-27.28:offset=-0.00:linear=true,alimiter=limit=0.840:attack=5:release=50:level=false",
+            "filter_chain": "loudnorm=I=-17.40:TP=-1.60:LRA=7:measured_I=-17.21:measured_TP=-0.79:measured_LRA=1.50:measured_thresh=-27.45:offset=0.02:linear=true,alimiter=limit=0.840:attack=5:release=50:level=false",
             "calibration": [
               {
                 "attempt": 1,
                 "probe": {
                   "integrated_lufs": -17.8,
-                  "lra_lu": 1.8,
-                  "true_peak_dbfs": -2.0
+                  "lra_lu": 1.5,
+                  "true_peak_dbfs": -2.1
                 },
                 "gain_db": 0.6
               },
@@ -778,8 +1156,8 @@
                 "attempt": 2,
                 "probe": {
                   "integrated_lufs": -17.2,
-                  "lra_lu": 1.8,
-                  "true_peak_dbfs": -1.4
+                  "lra_lu": 1.5,
+                  "true_peak_dbfs": -1.5
                 },
                 "gain_db": 0.0
               }
@@ -792,42 +1170,34 @@
           "file": "speed/G_1_zheng_qinwen_振奋鼓舞__speed_1.08.mp3",
           "factor": 1.08,
           "processing_factor_vs_original": 1.188,
-          "wpm": 177.0,
-          "expected_duration_seconds": 53.438,
-          "encoded_duration_seconds": 53.496
-        },
-        "1.09": {
-          "file": "speed/G_1_zheng_qinwen_振奋鼓舞__speed_1.09.mp3",
-          "factor": 1.09,
-          "processing_factor_vs_original": 1.199,
-          "wpm": 178.7,
-          "expected_duration_seconds": 53.019,
-          "encoded_duration_seconds": 53.088,
+          "wpm": 178.3,
+          "expected_duration_seconds": 52.978,
+          "encoded_duration_seconds": 53.04,
           "loudness": {
             "integrated_lufs": -17.2,
-            "lra_lu": 1.8,
-            "true_peak_dbfs": -1.4
+            "lra_lu": 1.5,
+            "true_peak_dbfs": -1.5
           },
           "speed_mastering": {
             "premaster_loudnorm_stats": {
-              "input_i": "-16.99",
-              "input_tp": "-0.14",
-              "input_lra": "1.80",
-              "input_thresh": "-27.26",
-              "output_i": "-17.26",
-              "output_tp": "-1.30",
-              "output_lra": "1.80",
-              "output_thresh": "-27.54",
+              "input_i": "-17.22",
+              "input_tp": "-1.16",
+              "input_lra": "1.30",
+              "input_thresh": "-27.46",
+              "output_i": "-17.41",
+              "output_tp": "-1.60",
+              "output_lra": "1.40",
+              "output_thresh": "-27.65",
               "normalization_type": "dynamic",
-              "target_offset": "0.06"
+              "target_offset": "0.01"
             },
-            "filter_chain": "loudnorm=I=-17.40:TP=-1.60:LRA=7:measured_I=-16.99:measured_TP=-0.14:measured_LRA=1.80:measured_thresh=-27.26:offset=0.06:linear=true,alimiter=limit=0.840:attack=5:release=50:level=false",
+            "filter_chain": "loudnorm=I=-17.40:TP=-1.60:LRA=7:measured_I=-17.22:measured_TP=-1.16:measured_LRA=1.30:measured_thresh=-27.46:offset=0.01:linear=true,alimiter=limit=0.840:attack=5:release=50:level=false",
             "calibration": [
               {
                 "attempt": 1,
                 "probe": {
                   "integrated_lufs": -17.8,
-                  "lra_lu": 1.8,
+                  "lra_lu": 1.5,
                   "true_peak_dbfs": -2.0
                 },
                 "gain_db": 0.6
@@ -836,8 +1206,58 @@
                 "attempt": 2,
                 "probe": {
                   "integrated_lufs": -17.2,
-                  "lra_lu": 1.8,
-                  "true_peak_dbfs": -1.4
+                  "lra_lu": 1.5,
+                  "true_peak_dbfs": -1.5
+                },
+                "gain_db": 0.0
+              }
+            ],
+            "target_lufs": -17.2,
+            "target_peak_ceiling_dbfs": -1.2
+          }
+        },
+        "1.09": {
+          "file": "speed/G_1_zheng_qinwen_振奋鼓舞__speed_1.09.mp3",
+          "factor": 1.09,
+          "processing_factor_vs_original": 1.199,
+          "wpm": 180.0,
+          "expected_duration_seconds": 52.559,
+          "encoded_duration_seconds": 52.608,
+          "loudness": {
+            "integrated_lufs": -17.2,
+            "lra_lu": 1.5,
+            "true_peak_dbfs": -1.7
+          },
+          "speed_mastering": {
+            "premaster_loudnorm_stats": {
+              "input_i": "-17.24",
+              "input_tp": "-1.63",
+              "input_lra": "1.40",
+              "input_thresh": "-27.47",
+              "output_i": "-17.41",
+              "output_tp": "-1.92",
+              "output_lra": "1.40",
+              "output_thresh": "-27.64",
+              "normalization_type": "dynamic",
+              "target_offset": "0.01"
+            },
+            "filter_chain": "loudnorm=I=-17.40:TP=-1.60:LRA=7:measured_I=-17.24:measured_TP=-1.63:measured_LRA=1.40:measured_thresh=-27.47:offset=0.01:linear=true,alimiter=limit=0.840:attack=5:release=50:level=false",
+            "calibration": [
+              {
+                "attempt": 1,
+                "probe": {
+                  "integrated_lufs": -17.7,
+                  "lra_lu": 1.5,
+                  "true_peak_dbfs": -2.2
+                },
+                "gain_db": 0.5
+              },
+              {
+                "attempt": 2,
+                "probe": {
+                  "integrated_lufs": -17.2,
+                  "lra_lu": 1.5,
+                  "true_peak_dbfs": -1.7
                 },
                 "gain_db": 0.0
               }
@@ -850,9 +1270,79 @@
           "file": "speed/G_1_zheng_qinwen_振奋鼓舞__speed_1.10.mp3",
           "factor": 1.1,
           "processing_factor_vs_original": 1.21,
-          "wpm": 180.3,
-          "expected_duration_seconds": 52.608,
-          "encoded_duration_seconds": 52.656
+          "wpm": 181.6,
+          "expected_duration_seconds": 52.148,
+          "encoded_duration_seconds": 52.2,
+          "loudness": {
+            "integrated_lufs": -17.2,
+            "lra_lu": 1.5,
+            "true_peak_dbfs": -1.5
+          },
+          "speed_mastering": {
+            "premaster_loudnorm_stats": {
+              "input_i": "-17.23",
+              "input_tp": "-0.97",
+              "input_lra": "1.50",
+              "input_thresh": "-27.48",
+              "output_i": "-17.42",
+              "output_tp": "-1.60",
+              "output_lra": "1.50",
+              "output_thresh": "-27.68",
+              "normalization_type": "dynamic",
+              "target_offset": "0.02"
+            },
+            "filter_chain": "loudnorm=I=-17.40:TP=-1.60:LRA=7:measured_I=-17.23:measured_TP=-0.97:measured_LRA=1.50:measured_thresh=-27.48:offset=0.02:linear=true,alimiter=limit=0.840:attack=5:release=50:level=false",
+            "calibration": [
+              {
+                "attempt": 1,
+                "probe": {
+                  "integrated_lufs": -17.8,
+                  "lra_lu": 1.5,
+                  "true_peak_dbfs": -2.0
+                },
+                "gain_db": 0.6
+              },
+              {
+                "attempt": 2,
+                "probe": {
+                  "integrated_lufs": -17.2,
+                  "lra_lu": 1.5,
+                  "true_peak_dbfs": -1.5
+                },
+                "gain_db": 0.0
+              }
+            ],
+            "target_lufs": -17.2,
+            "target_peak_ceiling_dbfs": -1.2
+          }
+        }
+      },
+      "gap_refinement": {
+        "target": "sentence_1_to_2",
+        "cut_seconds": [
+          14.74,
+          15.2
+        ],
+        "removed_silence_seconds": 0.4599999999999991,
+        "new_total_gap_seconds": 0.63,
+        "breath_donor": "V",
+        "breath_unchanged": true
+      },
+      "sibilance_control": {
+        "target_peak_band_hz": [
+          8400,
+          9400
+        ],
+        "filter": "equalizer=f=8700:t=q:w=1.2:g=-2.0,deesser=i=0.16:m=0.35:f=0.5:s=o",
+        "before": {
+          "sibilant_frames": 238,
+          "energy_7k_10k_fraction": 0.08136,
+          "energy_8_8k_9_4k_fraction": 0.02671
+        },
+        "after": {
+          "sibilant_frames": 177,
+          "energy_7k_10k_fraction": 0.0576,
+          "energy_8_8k_9_4k_fraction": 0.01856
         }
       }
     },
