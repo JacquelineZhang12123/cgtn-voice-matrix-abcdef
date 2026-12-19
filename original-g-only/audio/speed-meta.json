@@ -1503,12 +1503,12 @@
     },
     "story-3": {
       "source": "G_3_uefa_fifa_严肃审慎.mp3",
-      "baseline_duration_seconds": 40.279,
-      "baseline_wpm": 149.0,
+      "baseline_duration_seconds": 41.712,
+      "baseline_wpm": 143.8,
       "speech_segment_count": 13,
       "protected_pause_count": 12,
-      "speech_seconds": 34.02,
-      "preserved_non_speech_seconds": 6.259,
+      "speech_seconds": 35.35,
+      "preserved_non_speech_seconds": 6.294,
       "speech_segments": [
         [
           0.71,
@@ -1547,100 +1547,114 @@
           27.3
         ],
         [
-          27.7,
-          30.54
+          27.71,
+          31.89
         ],
         [
-          31.55,
-          36.27
+          32.91,
+          37.63
         ],
         [
-          36.61,
-          37.81
+          37.98,
+          39.18
         ],
         [
-          38.02,
-          39.93
+          39.39,
+          41.29
         ]
       ],
       "variants": {
         "0.90": {
           "file": "speed/G_3_uefa_fifa_严肃审慎__speed_0.90.mp3",
           "factor": 0.9,
-          "wpm": 134.1,
-          "expected_duration_seconds": 44.059,
-          "encoded_duration_seconds": 44.059
+          "wpm": 129.4,
+          "expected_duration_seconds": 45.572,
+          "encoded_duration_seconds": 45.624
         },
         "0.92": {
           "file": "speed/G_3_uefa_fifa_严肃审慎__speed_0.92.mp3",
           "factor": 0.92,
-          "wpm": 137.0,
-          "expected_duration_seconds": 43.237,
-          "encoded_duration_seconds": 43.237
+          "wpm": 132.3,
+          "expected_duration_seconds": 44.718,
+          "encoded_duration_seconds": 44.784
         },
         "0.94": {
           "file": "speed/G_3_uefa_fifa_严肃审慎__speed_0.94.mp3",
           "factor": 0.94,
-          "wpm": 140.0,
-          "expected_duration_seconds": 42.45,
-          "encoded_duration_seconds": 42.451
+          "wpm": 135.2,
+          "expected_duration_seconds": 43.9,
+          "encoded_duration_seconds": 43.968
         },
         "0.96": {
           "file": "speed/G_3_uefa_fifa_严肃审慎__speed_0.96.mp3",
           "factor": 0.96,
-          "wpm": 143.0,
-          "expected_duration_seconds": 41.697,
-          "encoded_duration_seconds": 41.697
+          "wpm": 138.0,
+          "expected_duration_seconds": 43.117,
+          "encoded_duration_seconds": 43.176
         },
         "0.98": {
           "file": "speed/G_3_uefa_fifa_严肃审慎__speed_0.98.mp3",
           "factor": 0.98,
-          "wpm": 146.0,
-          "expected_duration_seconds": 40.973,
-          "encoded_duration_seconds": 40.973
+          "wpm": 140.9,
+          "expected_duration_seconds": 42.365,
+          "encoded_duration_seconds": 42.432
         },
         "1.00": {
           "file": "G_3_uefa_fifa_严肃审慎.mp3",
           "factor": 1.0,
-          "wpm": 149.0,
-          "expected_duration_seconds": 40.279,
-          "encoded_duration_seconds": 40.279
+          "wpm": 143.8,
+          "expected_duration_seconds": 41.644,
+          "encoded_duration_seconds": 41.712
         },
         "1.02": {
           "file": "speed/G_3_uefa_fifa_严肃审慎__speed_1.02.mp3",
           "factor": 1.02,
-          "wpm": 151.9,
-          "expected_duration_seconds": 39.612,
-          "encoded_duration_seconds": 39.612
+          "wpm": 146.7,
+          "expected_duration_seconds": 40.951,
+          "encoded_duration_seconds": 41.016
         },
         "1.04": {
           "file": "speed/G_3_uefa_fifa_严肃审慎__speed_1.04.mp3",
           "factor": 1.04,
-          "wpm": 154.9,
-          "expected_duration_seconds": 38.971,
-          "encoded_duration_seconds": 38.97
+          "wpm": 149.6,
+          "expected_duration_seconds": 40.284,
+          "encoded_duration_seconds": 40.344
         },
         "1.06": {
           "file": "speed/G_3_uefa_fifa_严肃审慎__speed_1.06.mp3",
           "factor": 1.06,
-          "wpm": 157.9,
-          "expected_duration_seconds": 38.353,
-          "encoded_duration_seconds": 38.354
+          "wpm": 152.4,
+          "expected_duration_seconds": 39.643,
+          "encoded_duration_seconds": 39.696
         },
         "1.08": {
           "file": "speed/G_3_uefa_fifa_严肃审慎__speed_1.08.mp3",
           "factor": 1.08,
-          "wpm": 160.9,
-          "expected_duration_seconds": 37.759,
-          "encoded_duration_seconds": 37.759
+          "wpm": 155.3,
+          "expected_duration_seconds": 39.025,
+          "encoded_duration_seconds": 39.096
         },
         "1.10": {
           "file": "speed/G_3_uefa_fifa_严肃审慎__speed_1.10.mp3",
           "factor": 1.1,
-          "wpm": 163.9,
-          "expected_duration_seconds": 37.186,
-          "encoded_duration_seconds": 37.186
+          "wpm": 158.2,
+          "expected_duration_seconds": 38.43,
+          "encoded_duration_seconds": 38.496
         }
+      },
+      "sentence_2_final_clause_regeneration": {
+        "text": "with a twenty percent stake to be sold to private investors.",
+        "candidate": "S741",
+        "voice_id": "qwen-audio-3.1-tts-plus-cgtng2324-8c8d854c012546339e8a96851075a282",
+        "reason": "Only the final clause accelerated; regenerate it as a comma continuation at the approved opening pace while preserving the prefix and both approved breaths.",
+        "speech_rate": 0.74,
+        "pitch_rate": 1.09,
+        "volume": 48,
+        "seed": 9203,
+        "old_clause_seconds": 2.84,
+        "new_clause_seconds": 4.18,
+        "timeline_shift_seconds": 1.365,
+        "active_rms_gain_db": 0.671
       }
     }
   },
