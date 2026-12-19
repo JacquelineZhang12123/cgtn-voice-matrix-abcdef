@@ -1503,870 +1503,143 @@
     },
     "story-3": {
       "source": "G_3_uefa_fifa_严肃审慎.mp3",
-      "baseline_duration_seconds": 42.936,
-      "baseline_wpm": 139.7,
+      "baseline_duration_seconds": 40.279,
+      "baseline_wpm": 149.0,
       "speech_segment_count": 13,
       "protected_pause_count": 12,
-      "speech_seconds": 36.54,
-      "preserved_non_speech_seconds": 6.339,
+      "speech_seconds": 34.02,
+      "preserved_non_speech_seconds": 6.259,
       "speech_segments": [
         [
-          0.72,
-          3.5
+          0.71,
+          2.78
         ],
         [
-          3.84,
-          5.03
+          3.12,
+          3.89
         ],
         [
-          5.26,
-          6.41
+          4.31,
+          5.48
         ],
         [
-          6.59,
-          7.62
+          5.73,
+          6.91
         ],
         [
-          8.17,
-          13.58
+          7.09,
+          8.24
         ],
         [
-          14.605,
-          17.645
+          8.77,
+          14.31
         ],
         [
-          17.925,
-          21.845
+          15.3,
+          18.56
         ],
         [
-          22.125,
-          24.695
+          18.73,
+          22.36
         ],
         [
-          24.985,
-          26.545
+          22.72,
+          27.3
         ],
         [
-          26.97,
-          30.9
+          27.7,
+          30.54
         ],
         [
-          31.955,
-          37.755
+          31.55,
+          36.27
         ],
         [
-          38.065,
-          39.695
+          36.61,
+          37.81
         ],
         [
-          39.965,
-          42.495
+          38.02,
+          39.93
         ]
       ],
       "variants": {
         "0.90": {
           "file": "speed/G_3_uefa_fifa_严肃审慎__speed_0.90.mp3",
           "factor": 0.9,
-          "wpm": 125.7,
-          "expected_duration_seconds": 46.939,
-          "encoded_duration_seconds": 46.992,
-          "loudness": {
-            "integrated_lufs": -16.8,
-            "lra_lu": 2.6,
-            "true_peak_dbfs": -2.8
-          },
-          "speed_mastering": {
-            "filter_chain": "loudnorm=I=-16.40:TP=-2.50:LRA=7:linear=false",
-            "calibration": [
-              {
-                "attempt": 1,
-                "requested_i": -16.0,
-                "requested_tp": -2.5,
-                "probe": {
-                  "integrated_lufs": -16.5,
-                  "lra_lu": 2.5,
-                  "true_peak_dbfs": -2.9
-                },
-                "delta_lu": -0.3
-              },
-              {
-                "attempt": 2,
-                "requested_i": -16.3,
-                "requested_tp": -2.5,
-                "probe": {
-                  "integrated_lufs": -16.7,
-                  "lra_lu": 2.6,
-                  "true_peak_dbfs": -2.8
-                },
-                "delta_lu": -0.1
-              },
-              {
-                "attempt": 3,
-                "requested_i": -16.4,
-                "requested_tp": -2.5,
-                "probe": {
-                  "integrated_lufs": -16.8,
-                  "lra_lu": 2.6,
-                  "true_peak_dbfs": -2.8
-                },
-                "delta_lu": 0.0
-              }
-            ],
-            "target_lufs": -16.8,
-            "target_peak_ceiling_dbfs": -2.8,
-            "final": {
-              "integrated_lufs": -16.8,
-              "lra_lu": 2.6,
-              "true_peak_dbfs": -2.8
-            }
-          }
+          "wpm": 134.1,
+          "expected_duration_seconds": 44.059,
+          "encoded_duration_seconds": 44.059
         },
         "0.92": {
           "file": "speed/G_3_uefa_fifa_严肃审慎__speed_0.92.mp3",
           "factor": 0.92,
-          "wpm": 128.5,
-          "expected_duration_seconds": 46.056,
-          "encoded_duration_seconds": 46.128,
-          "loudness": {
-            "integrated_lufs": -16.8,
-            "lra_lu": 2.5,
-            "true_peak_dbfs": -2.9
-          },
-          "speed_mastering": {
-            "filter_chain": "loudnorm=I=-16.40:TP=-2.50:LRA=7:linear=false",
-            "calibration": [
-              {
-                "attempt": 1,
-                "requested_i": -16.0,
-                "requested_tp": -2.5,
-                "probe": {
-                  "integrated_lufs": -16.4,
-                  "lra_lu": 2.5,
-                  "true_peak_dbfs": -2.9
-                },
-                "delta_lu": -0.4
-              },
-              {
-                "attempt": 2,
-                "requested_i": -16.4,
-                "requested_tp": -2.5,
-                "probe": {
-                  "integrated_lufs": -16.8,
-                  "lra_lu": 2.5,
-                  "true_peak_dbfs": -2.9
-                },
-                "delta_lu": 0.0
-              }
-            ],
-            "target_lufs": -16.8,
-            "target_peak_ceiling_dbfs": -2.8,
-            "final": {
-              "integrated_lufs": -16.8,
-              "lra_lu": 2.5,
-              "true_peak_dbfs": -2.9
-            }
-          }
+          "wpm": 137.0,
+          "expected_duration_seconds": 43.237,
+          "encoded_duration_seconds": 43.237
         },
         "0.94": {
           "file": "speed/G_3_uefa_fifa_严肃审慎__speed_0.94.mp3",
           "factor": 0.94,
-          "wpm": 131.3,
-          "expected_duration_seconds": 45.211,
-          "encoded_duration_seconds": 45.264,
-          "loudness": {
-            "integrated_lufs": -16.8,
-            "lra_lu": 2.5,
-            "true_peak_dbfs": -2.8
-          },
-          "speed_mastering": {
-            "filter_chain": "loudnorm=I=-16.40:TP=-2.50:LRA=7:linear=false",
-            "calibration": [
-              {
-                "attempt": 1,
-                "requested_i": -16.0,
-                "requested_tp": -2.5,
-                "probe": {
-                  "integrated_lufs": -16.4,
-                  "lra_lu": 2.4,
-                  "true_peak_dbfs": -2.8
-                },
-                "delta_lu": -0.4
-              },
-              {
-                "attempt": 2,
-                "requested_i": -16.4,
-                "requested_tp": -2.5,
-                "probe": {
-                  "integrated_lufs": -16.8,
-                  "lra_lu": 2.5,
-                  "true_peak_dbfs": -2.8
-                },
-                "delta_lu": 0.0
-              }
-            ],
-            "target_lufs": -16.8,
-            "target_peak_ceiling_dbfs": -2.8,
-            "final": {
-              "integrated_lufs": -16.8,
-              "lra_lu": 2.5,
-              "true_peak_dbfs": -2.8
-            }
-          }
+          "wpm": 140.0,
+          "expected_duration_seconds": 42.45,
+          "encoded_duration_seconds": 42.451
         },
         "0.96": {
           "file": "speed/G_3_uefa_fifa_严肃审慎__speed_0.96.mp3",
           "factor": 0.96,
-          "wpm": 134.1,
-          "expected_duration_seconds": 44.401,
-          "encoded_duration_seconds": 44.472,
-          "loudness": {
-            "integrated_lufs": -16.8,
-            "lra_lu": 2.4,
-            "true_peak_dbfs": -2.8
-          },
-          "speed_mastering": {
-            "filter_chain": "loudnorm=I=-16.40:TP=-2.50:LRA=7:linear=false",
-            "calibration": [
-              {
-                "attempt": 1,
-                "requested_i": -16.0,
-                "requested_tp": -2.5,
-                "probe": {
-                  "integrated_lufs": -16.4,
-                  "lra_lu": 2.4,
-                  "true_peak_dbfs": -2.8
-                },
-                "delta_lu": -0.4
-              },
-              {
-                "attempt": 2,
-                "requested_i": -16.4,
-                "requested_tp": -2.5,
-                "probe": {
-                  "integrated_lufs": -16.8,
-                  "lra_lu": 2.4,
-                  "true_peak_dbfs": -2.8
-                },
-                "delta_lu": 0.0
-              }
-            ],
-            "target_lufs": -16.8,
-            "target_peak_ceiling_dbfs": -2.8,
-            "final": {
-              "integrated_lufs": -16.8,
-              "lra_lu": 2.4,
-              "true_peak_dbfs": -2.8
-            }
-          }
+          "wpm": 143.0,
+          "expected_duration_seconds": 41.697,
+          "encoded_duration_seconds": 41.697
         },
         "0.98": {
           "file": "speed/G_3_uefa_fifa_严肃审慎__speed_0.98.mp3",
           "factor": 0.98,
-          "wpm": 136.9,
-          "expected_duration_seconds": 43.625,
-          "encoded_duration_seconds": 43.68,
-          "loudness": {
-            "integrated_lufs": -16.8,
-            "lra_lu": 2.3,
-            "true_peak_dbfs": -2.8
-          },
-          "speed_mastering": {
-            "filter_chain": "loudnorm=I=-16.40:TP=-2.50:LRA=7:linear=false",
-            "calibration": [
-              {
-                "attempt": 1,
-                "requested_i": -16.0,
-                "requested_tp": -2.5,
-                "probe": {
-                  "integrated_lufs": -16.4,
-                  "lra_lu": 2.3,
-                  "true_peak_dbfs": -2.8
-                },
-                "delta_lu": -0.4
-              },
-              {
-                "attempt": 2,
-                "requested_i": -16.4,
-                "requested_tp": -2.5,
-                "probe": {
-                  "integrated_lufs": -16.8,
-                  "lra_lu": 2.3,
-                  "true_peak_dbfs": -2.8
-                },
-                "delta_lu": 0.0
-              }
-            ],
-            "target_lufs": -16.8,
-            "target_peak_ceiling_dbfs": -2.8,
-            "final": {
-              "integrated_lufs": -16.8,
-              "lra_lu": 2.3,
-              "true_peak_dbfs": -2.8
-            }
-          }
+          "wpm": 146.0,
+          "expected_duration_seconds": 40.973,
+          "encoded_duration_seconds": 40.973
         },
         "1.00": {
           "file": "G_3_uefa_fifa_严肃审慎.mp3",
           "factor": 1.0,
-          "wpm": 139.7,
-          "expected_duration_seconds": 42.879,
-          "encoded_duration_seconds": 42.936,
-          "loudness": {
-            "integrated_lufs": -16.3,
-            "lra_lu": 2.7,
-            "true_peak_dbfs": -2.4
-          }
+          "wpm": 149.0,
+          "expected_duration_seconds": 40.279,
+          "encoded_duration_seconds": 40.279
         },
         "1.02": {
           "file": "speed/G_3_uefa_fifa_严肃审慎__speed_1.02.mp3",
           "factor": 1.02,
-          "wpm": 142.5,
-          "expected_duration_seconds": 42.163,
-          "encoded_duration_seconds": 42.216,
-          "loudness": {
-            "integrated_lufs": -16.8,
-            "lra_lu": 2.5,
-            "true_peak_dbfs": -2.6
-          },
-          "speed_mastering": {
-            "filter_chain": "loudnorm=I=-16.40:TP=-2.50:LRA=7:linear=false",
-            "calibration": [
-              {
-                "attempt": 1,
-                "requested_i": -16.0,
-                "requested_tp": -2.5,
-                "probe": {
-                  "integrated_lufs": -16.4,
-                  "lra_lu": 2.5,
-                  "true_peak_dbfs": -2.7
-                },
-                "delta_lu": -0.4
-              },
-              {
-                "attempt": 2,
-                "requested_i": -16.4,
-                "requested_tp": -2.5,
-                "probe": {
-                  "integrated_lufs": -16.8,
-                  "lra_lu": 2.5,
-                  "true_peak_dbfs": -2.6
-                },
-                "delta_lu": 0.0
-              }
-            ],
-            "target_lufs": -16.8,
-            "target_peak_ceiling_dbfs": -2.8,
-            "final": {
-              "integrated_lufs": -16.8,
-              "lra_lu": 2.5,
-              "true_peak_dbfs": -2.6
-            }
-          }
+          "wpm": 151.9,
+          "expected_duration_seconds": 39.612,
+          "encoded_duration_seconds": 39.612
         },
         "1.04": {
           "file": "speed/G_3_uefa_fifa_严肃审慎__speed_1.04.mp3",
           "factor": 1.04,
-          "wpm": 145.3,
-          "expected_duration_seconds": 41.474,
-          "encoded_duration_seconds": 41.544,
-          "loudness": {
-            "integrated_lufs": -16.8,
-            "lra_lu": 2.5,
-            "true_peak_dbfs": -2.8
-          },
-          "speed_mastering": {
-            "filter_chain": "loudnorm=I=-16.40:TP=-2.50:LRA=7:linear=false",
-            "calibration": [
-              {
-                "attempt": 1,
-                "requested_i": -16.0,
-                "requested_tp": -2.5,
-                "probe": {
-                  "integrated_lufs": -16.4,
-                  "lra_lu": 2.4,
-                  "true_peak_dbfs": -2.8
-                },
-                "delta_lu": -0.4
-              },
-              {
-                "attempt": 2,
-                "requested_i": -16.4,
-                "requested_tp": -2.5,
-                "probe": {
-                  "integrated_lufs": -16.8,
-                  "lra_lu": 2.5,
-                  "true_peak_dbfs": -2.8
-                },
-                "delta_lu": 0.0
-              }
-            ],
-            "target_lufs": -16.8,
-            "target_peak_ceiling_dbfs": -2.8,
-            "final": {
-              "integrated_lufs": -16.8,
-              "lra_lu": 2.5,
-              "true_peak_dbfs": -2.8
-            }
-          }
+          "wpm": 154.9,
+          "expected_duration_seconds": 38.971,
+          "encoded_duration_seconds": 38.97
         },
         "1.06": {
           "file": "speed/G_3_uefa_fifa_严肃审慎__speed_1.06.mp3",
           "factor": 1.06,
-          "wpm": 148.1,
-          "expected_duration_seconds": 40.811,
-          "encoded_duration_seconds": 40.872,
-          "loudness": {
-            "integrated_lufs": -16.8,
-            "lra_lu": 2.4,
-            "true_peak_dbfs": -2.9
-          },
-          "speed_mastering": {
-            "filter_chain": "loudnorm=I=-16.40:TP=-2.50:LRA=7:linear=false",
-            "calibration": [
-              {
-                "attempt": 1,
-                "requested_i": -16.0,
-                "requested_tp": -2.5,
-                "probe": {
-                  "integrated_lufs": -16.4,
-                  "lra_lu": 2.4,
-                  "true_peak_dbfs": -2.8
-                },
-                "delta_lu": -0.4
-              },
-              {
-                "attempt": 2,
-                "requested_i": -16.4,
-                "requested_tp": -2.5,
-                "probe": {
-                  "integrated_lufs": -16.8,
-                  "lra_lu": 2.4,
-                  "true_peak_dbfs": -2.9
-                },
-                "delta_lu": 0.0
-              }
-            ],
-            "target_lufs": -16.8,
-            "target_peak_ceiling_dbfs": -2.8,
-            "final": {
-              "integrated_lufs": -16.8,
-              "lra_lu": 2.4,
-              "true_peak_dbfs": -2.9
-            }
-          }
+          "wpm": 157.9,
+          "expected_duration_seconds": 38.353,
+          "encoded_duration_seconds": 38.354
         },
         "1.08": {
           "file": "speed/G_3_uefa_fifa_严肃审慎__speed_1.08.mp3",
           "factor": 1.08,
-          "wpm": 150.9,
-          "expected_duration_seconds": 40.172,
-          "encoded_duration_seconds": 40.224,
-          "loudness": {
-            "integrated_lufs": -16.8,
-            "lra_lu": 2.4,
-            "true_peak_dbfs": -2.8
-          },
-          "speed_mastering": {
-            "filter_chain": "loudnorm=I=-16.50:TP=-2.50:LRA=7:linear=false",
-            "calibration": [
-              {
-                "attempt": 1,
-                "requested_i": -16.0,
-                "requested_tp": -2.5,
-                "probe": {
-                  "integrated_lufs": -16.4,
-                  "lra_lu": 2.3,
-                  "true_peak_dbfs": -2.8
-                },
-                "delta_lu": -0.4
-              },
-              {
-                "attempt": 2,
-                "requested_i": -16.4,
-                "requested_tp": -2.5,
-                "probe": {
-                  "integrated_lufs": -16.7,
-                  "lra_lu": 2.3,
-                  "true_peak_dbfs": -2.8
-                },
-                "delta_lu": -0.1
-              },
-              {
-                "attempt": 3,
-                "requested_i": -16.5,
-                "requested_tp": -2.5,
-                "probe": {
-                  "integrated_lufs": -16.8,
-                  "lra_lu": 2.4,
-                  "true_peak_dbfs": -2.8
-                },
-                "delta_lu": 0.0
-              }
-            ],
-            "target_lufs": -16.8,
-            "target_peak_ceiling_dbfs": -2.8,
-            "final": {
-              "integrated_lufs": -16.8,
-              "lra_lu": 2.4,
-              "true_peak_dbfs": -2.8
-            }
-          }
+          "wpm": 160.9,
+          "expected_duration_seconds": 37.759,
+          "encoded_duration_seconds": 37.759
         },
         "1.10": {
           "file": "speed/G_3_uefa_fifa_严肃审慎__speed_1.10.mp3",
           "factor": 1.1,
-          "wpm": 153.7,
-          "expected_duration_seconds": 39.557,
-          "encoded_duration_seconds": 39.624,
-          "loudness": {
-            "integrated_lufs": -16.8,
-            "lra_lu": 2.4,
-            "true_peak_dbfs": -2.9
-          },
-          "speed_mastering": {
-            "filter_chain": "loudnorm=I=-16.50:TP=-2.50:LRA=7:linear=false",
-            "calibration": [
-              {
-                "attempt": 1,
-                "requested_i": -16.0,
-                "requested_tp": -2.5,
-                "probe": {
-                  "integrated_lufs": -16.4,
-                  "lra_lu": 2.3,
-                  "true_peak_dbfs": -2.9
-                },
-                "delta_lu": -0.4
-              },
-              {
-                "attempt": 2,
-                "requested_i": -16.4,
-                "requested_tp": -2.5,
-                "probe": {
-                  "integrated_lufs": -16.7,
-                  "lra_lu": 2.4,
-                  "true_peak_dbfs": -2.9
-                },
-                "delta_lu": -0.1
-              },
-              {
-                "attempt": 3,
-                "requested_i": -16.5,
-                "requested_tp": -2.5,
-                "probe": {
-                  "integrated_lufs": -16.8,
-                  "lra_lu": 2.4,
-                  "true_peak_dbfs": -2.9
-                },
-                "delta_lu": 0.0
-              }
-            ],
-            "target_lufs": -16.8,
-            "target_peak_ceiling_dbfs": -2.8,
-            "final": {
-              "integrated_lufs": -16.8,
-              "lra_lu": 2.4,
-              "true_peak_dbfs": -2.9
-            }
-          }
-        }
-      },
-      "full_story_regeneration": {
-        "text": "All three sentences of the UEFA / FIFA story.",
-        "voice_id": "qwen-audio-3.1-tts-plus-cgtng2324-8c8d854c012546339e8a96851075a282",
-        "reason": "Regenerate every spoken sentence with the original G voice, retain the approved opening and two single-breath sentence gaps, and rebuild all local-speed variants. The final clause of sentence 2 uses a fresh normal-pace synthesis (S2BN_23) so it matches the surrounding paragraphs without a deliberately stretched ending.",
-        "selected": {
-          "s1": "S1_23",
-          "s2_prefix": "S2A_31",
-          "s2_clause": "S2BN_23",
-          "s3": "S3_13"
-        },
-        "parts": [
-          {
-            "unit": "s1",
-            "candidate": "S1_23",
-            "file": "/Users/zhangjieqiong/Documents/ChatGPT/CGTN/outputs/20261219_g3_full_story_regen/raw/G3_full_s1_S1_23.mp3",
-            "text": "European football's governing body, you-AY-fuh, has voted to boycott FEE-fuh competitions, including the World Cup, if FEE-fuh moves ahead with plans to sell a stake in a new commercial subsidiary to private investors.",
-            "speech_rate": 1.03,
-            "pitch_rate": 1.03,
-            "volume": 47,
-            "seed": 6753,
-            "label": "s1:S1_23",
-            "source_duration_seconds": 13.416,
-            "active_bounds_seconds": [
-              0.18,
-              13.06
-            ],
-            "trimmed_duration_seconds": 12.925,
-            "source_active_rms_dbfs": -16.354,
-            "target_active_rms_dbfs": -16.18,
-            "gain_db": 0.174,
-            "post_limit_active_rms_dbfs": -16.7,
-            "sample_peak_ceiling_dbfs": -4.4,
-            "speech_spans_seconds": [
-              [
-                0.03,
-                2.81
-              ],
-              [
-                3.15,
-                4.34
-              ],
-              [
-                4.57,
-                5.72
-              ],
-              [
-                5.9,
-                6.93
-              ],
-              [
-                7.48,
-                12.89
-              ]
-            ]
-          },
-          {
-            "unit": "s2_prefix",
-            "candidate": "S2A_31",
-            "file": "/Users/zhangjieqiong/Documents/ChatGPT/CGTN/outputs/20261219_g3_full_story_regen/raw/G3_full_s2_prefix_S2A_31.mp3",
-            "text": "The unanimous vote by you-AY-fuh's member federations comes in protest against FEE-fuh President Gianni Infantino's proposal to spin off the governing body's commercial operations in a twenty-billion-dollar deal,",
-            "speech_rate": 1.06,
-            "pitch_rate": 1.03,
-            "volume": 47,
-            "seed": 6781,
-            "label": "s2_prefix:S2A_31",
-            "source_duration_seconds": 12.504,
-            "active_bounds_seconds": [
-              0.17,
-              12.2
-            ],
-            "trimmed_duration_seconds": 12.075,
-            "source_active_rms_dbfs": -15.792,
-            "target_active_rms_dbfs": -16.18,
-            "gain_db": -0.388,
-            "post_limit_active_rms_dbfs": -16.662,
-            "sample_peak_ceiling_dbfs": -4.4,
-            "speech_spans_seconds": [
-              [
-                0.04,
-                3.08
-              ],
-              [
-                3.36,
-                7.28
-              ],
-              [
-                7.56,
-                10.13
-              ],
-              [
-                10.42,
-                11.98
-              ]
-            ]
-          },
-          {
-            "unit": "s2_clause",
-            "candidate": "S2BN_23",
-            "file": "/Users/zhangjieqiong/Documents/ChatGPT/CGTN/outputs/20261219_g3_full_story_regen/raw/G3_full_s2_clause_S2BN_23.mp3",
-            "text": "with a twenty percent stake to be sold to private investors.",
-            "speech_rate": 0.82,
-            "pitch_rate": 1.03,
-            "volume": 47,
-            "seed": 7953,
-            "label": "s2_clause:S2BN_23",
-            "source_duration_seconds": 4.656,
-            "active_bounds_seconds": [
-              0.3,
-              4.26
-            ],
-            "trimmed_duration_seconds": 4.005,
-            "source_active_rms_dbfs": -16.444,
-            "target_active_rms_dbfs": -16.18,
-            "gain_db": 0.264,
-            "post_limit_active_rms_dbfs": -16.755,
-            "sample_peak_ceiling_dbfs": -4.4,
-            "speech_spans_seconds": [
-              [
-                0.03,
-                3.96
-              ]
-            ]
-          },
-          {
-            "unit": "s3",
-            "candidate": "S3_13",
-            "file": "/Users/zhangjieqiong/Documents/ChatGPT/CGTN/outputs/20261219_g3_full_story_regen/raw/G3_full_s3_S3_13.mp3",
-            "text": "The proposed lead investor is a New York venture capital firm founded by Joshua Kushner, the brother of Jared Kushner, U.S. President Donald Trump's son-in-law.",
-            "speech_rate": 0.97,
-            "pitch_rate": 1.03,
-            "volume": 47,
-            "seed": 6847,
-            "label": "s3:S3_13",
-            "source_duration_seconds": 11.184,
-            "active_bounds_seconds": [
-              0.18,
-              10.77
-            ],
-            "trimmed_duration_seconds": 10.635,
-            "source_active_rms_dbfs": -16.374,
-            "target_active_rms_dbfs": -16.18,
-            "gain_db": 0.194,
-            "post_limit_active_rms_dbfs": -16.81,
-            "sample_peak_ceiling_dbfs": -4.4,
-            "speech_spans_seconds": [
-              [
-                0.04,
-                5.84
-              ],
-              [
-                6.15,
-                7.78
-              ],
-              [
-                8.05,
-                10.58
-              ]
-            ]
-          }
-        ],
-        "assembly": {
-          "reference_segments_seconds": [
-            [
-              0.71,
-              2.78
-            ],
-            [
-              3.12,
-              3.89
-            ],
-            [
-              4.31,
-              5.48
-            ],
-            [
-              5.73,
-              6.91
-            ],
-            [
-              7.09,
-              8.24
-            ],
-            [
-              8.77,
-              14.31
-            ],
-            [
-              15.3,
-              18.56
-            ],
-            [
-              18.73,
-              22.36
-            ],
-            [
-              22.72,
-              27.3
-            ],
-            [
-              27.7,
-              30.54
-            ],
-            [
-              31.55,
-              36.27
-            ],
-            [
-              36.61,
-              37.81
-            ],
-            [
-              38.02,
-              39.93
-            ]
-          ],
-          "preserved_slices_seconds": {
-            "opening": [
-              0.0,
-              0.69
-            ],
-            "gap_one": [
-              14.33,
-              15.28
-            ],
-            "gap_two": [
-              30.56,
-              31.53
-            ],
-            "final_tail": [
-              39.95,
-              40.279
-            ],
-            "comma_bridge_seconds": 0.3
-          },
-          "sentence_boundaries_seconds": {
-            "sentence_1_start": 0.72,
-            "sentence_1_end": 13.58,
-            "sentence_2_start": 14.605,
-            "sentence_2_clause_start": 26.97,
-            "sentence_2_end": 30.9,
-            "sentence_3_start": 31.955,
-            "sentence_3_end": 42.495
-          },
-          "protected_speech_spans_seconds": [
-            [
-              0.72,
-              3.5
-            ],
-            [
-              3.84,
-              5.03
-            ],
-            [
-              5.26,
-              6.41
-            ],
-            [
-              6.59,
-              7.62
-            ],
-            [
-              8.17,
-              13.58
-            ],
-            [
-              14.605,
-              17.645
-            ],
-            [
-              17.925,
-              21.845
-            ],
-            [
-              22.125,
-              24.695
-            ],
-            [
-              24.985,
-              26.545
-            ],
-            [
-              26.97,
-              30.9
-            ],
-            [
-              31.955,
-              37.755
-            ],
-            [
-              38.065,
-              39.695
-            ],
-            [
-              39.965,
-              42.495
-            ]
-          ]
+          "wpm": 163.9,
+          "expected_duration_seconds": 37.186,
+          "encoded_duration_seconds": 37.186
         }
       }
     }
