@@ -257,7 +257,7 @@
     .context-dialog {
       position: fixed;
       inset: 0 0 0 auto;
-      width: min(500px, 100vw);
+      width: min(var(--context-width, 500px), 100vw);
       max-width: 100vw;
       height: 100vh;
       max-height: none;
@@ -308,6 +308,38 @@
       padding: 11px 20px;
       border-bottom: 1px solid var(--line);
       background: #fbfcfd;
+    }
+    .context-size-bar {
+      display: grid;
+      grid-template-columns: auto minmax(110px, 1fr) 64px;
+      align-items: center;
+      gap: 10px;
+      min-height: 44px;
+      padding: 8px 20px;
+      border-bottom: 1px solid var(--line);
+      background: #f8fafc;
+    }
+    .context-size-label {
+      color: #344252;
+      font-size: 12px;
+      font-weight: 760;
+      white-space: nowrap;
+    }
+    .context-size-slider {
+      width: 100%;
+      height: 20px;
+      margin: 0;
+      accent-color: var(--blue);
+      cursor: pointer;
+    }
+    .context-size-slider:disabled { cursor: not-allowed; opacity: .55; }
+    .context-size-value {
+      color: var(--blue);
+      font-size: 12px;
+      font-variant-numeric: tabular-nums;
+      font-weight: 720;
+      text-align: right;
+      white-space: nowrap;
     }
     .context-tab {
       min-height: 34px;
@@ -598,6 +630,11 @@ The proposed lead investor is a New York venture capital firm founded by Joshua 
         </div>
         <button class="context-close" id="closeContext" type="button">关闭</button>
       </div>
+      <div class="context-size-bar">
+        <label class="context-size-label" for="contextWidthRange">上下文宽度</label>
+        <input class="context-size-slider" id="contextWidthRange" type="range" min="360" max="960" step="20" value="500" title="360–960 px；窄屏自动限制为屏幕宽度" aria-label="上下文面板宽度">
+        <output class="context-size-value" id="contextWidthValue" for="contextWidthRange">500 px</output>
+      </div>
       <div class="context-tabs" role="tablist" aria-label="选择新闻">
         <button class="context-tab" id="context-tab-story-1" type="button" role="tab" aria-selected="true" aria-controls="context-panel-story-1" data-context-tab="story-1">01 Zheng Qinwen</button>
         <button class="context-tab" id="context-tab-story-2" type="button" role="tab" aria-selected="false" aria-controls="context-panel-story-2" data-context-tab="story-2" tabindex="-1">02 Kiptum</button>
@@ -847,9 +884,36 @@ The proposed lead investor is a New York venture capital firm founded by Joshua 
         });
 
       const dialog = document.getElementById('contextDialog');
+      const contextWidthRange = document.getElementById('contextWidthRange');
+      const contextWidthValue = document.getElementById('contextWidthValue');
       const tabs = Array.from(document.querySelectorAll('[data-context-tab]'));
       const panels = Array.from(document.querySelectorAll('[data-context-panel]'));
+      const CONTEXT_WIDTH_MIN = 360;
+      const CONTEXT_WIDTH_MAX = 960;
+      const CONTEXT_WIDTH_DEFAULT = 500;
       let lastOpener = null;
+
+      function applyContextWidth(resetToDefault = false) {
+        const viewportWidth = Math.max(320, Math.floor(window.innerWidth));
+        const minimum = Math.min(CONTEXT_WIDTH_MIN, viewportWidth);
+        const maximum = Math.max(minimum, Math.min(CONTEXT_WIDTH_MAX, viewportWidth));
+        contextWidthRange.min = String(minimum);
+        contextWidthRange.max = String(maximum);
+        contextWidthRange.step = String(viewportWidth < 480 ? 5 : 20);
+        contextWidthRange.disabled = maximum === minimum;
+        if (resetToDefault) {
+          contextWidthRange.value = String(Math.min(CONTEXT_WIDTH_DEFAULT, maximum));
+        }
+        const width = Math.max(minimum, Math.min(Number(contextWidthRange.value) || CONTEXT_WIDTH_DEFAULT, maximum));
+        contextWidthRange.value = String(width);
+        dialog.style.setProperty('--context-width', `${width}px`);
+        contextWidthValue.textContent = `${width} px`;
+        contextWidthRange.setAttribute('aria-valuetext', `${width} 像素`);
+      }
+
+      contextWidthRange.addEventListener('input', () => applyContextWidth());
+      window.addEventListener('resize', () => applyContextWidth());
+      applyContextWidth(true);
 
       function selectTab(story, moveFocus = false) {
         tabs.forEach((tab) => {
